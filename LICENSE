@@ -1,0 +1,31 @@
+Jenerik
+Copyright (c) 2026 Jenerik. Tüm hakları saklıdır. / All rights reserved.
+
+TÜRKÇE
+
+Bu depodaki kaynak kod, tasarım, logo ve soru içerikleri (data/ klasörü dahil)
+Jenerik'e aittir ve 5846 sayılı Fikir ve Sanat Eserleri Kanunu ile korunur.
+Kodun herkese açık olarak görüntülenebilmesi, kullanım izni verildiği anlamına
+gelmez. Yazılı izin alınmadan kopyalanamaz, değiştirilemez, dağıtılamaz,
+başka bir sitede yayımlanamaz veya ticari amaçla kullanılamaz.
+
+İstisnalar:
+- fonts/ klasöründeki yazı tipleri (Alfa Slab One, Archivo) SIL Open Font
+  License 1.1 ile lisanslıdır; lisans metinleri aynı klasördedir.
+- Sorularda geçen film, karakter ve marka adları sahiplerine aittir ve
+  yalnızca bilgi amacıyla anılır. Jenerik bu kişi ve kuruluşlarla bağlantılı
+  değildir.
+
+ENGLISH
+
+The source code, design, logo and quiz content (including the data/ folder)
+in this repository are the property of Jenerik. Public visibility of this
+repository does not grant any license. No part may be copied, modified,
+distributed, republished or used commercially without prior written permission.
+
+Exceptions:
+- Fonts in fonts/ (Alfa Slab One, Archivo) are licensed under the SIL Open Font
+  License 1.1; license texts are included in that folder.
+- Film, character and brand names mentioned in questions belong to their
+  respective owners and are used for identification only. Jenerik is not
+  affiliated with or endorsed by them.

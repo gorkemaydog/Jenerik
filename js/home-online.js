@@ -50,7 +50,7 @@ async function renderBoard() {
   try {
     rows = await leaderboard(50);
   } catch (e) {
-    body.innerHTML = '';
+    body.replaceChildren();
     const tr = body.insertRow();
     const td = tr.insertCell();
     td.colSpan = 5;

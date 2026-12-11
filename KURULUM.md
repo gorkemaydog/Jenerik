@@ -72,3 +72,35 @@ Sonraki güncellemeler: değişiklikleri commit edip `git push` yapmak yeterli; 
 - Bir oyuncuyu silmek için: Supabase → **Table Editor → players** → satırı sil (puanları da silinir).
 - Bu bir arkadaş oyunu: sorular sitenin içinde durduğu için kararlı biri cevapları bulabilir ve puanlar
   belli sınırlar içinde kontrol edilir ama tam hile koruması yoktur.
+
+---
+
+## Güvenlik ve telif koruması
+
+### Sitede zaten olanlar
+- **Veritabanı kilitli:** Tablolara dışarıdan doğrudan okuma/yazma yoktur (RLS açık, tüm yetkiler kapalı).
+  Site yalnızca 5 kontrollü fonksiyonu çağırabilir; kurtarma kodları özet (hash) olarak tutulur.
+- **Deneme sınırı:** Aynı IP'den saatte en fazla 5 kayıt, 10 dakikada en fazla 10 kod denemesi; oyuncu başına
+  10 dakikada en fazla 30 puan gönderimi. IP adresi saklanmaz, yalnızca gizli bir tuzla özeti 1 gün tutulur.
+- **İçerik Güvenlik Politikası (CSP):** Sayfalar yalnızca kendi dosyalarını ve Supabase adresini yükleyebilir;
+  dışarıdan script enjekte edilemez. Fontlar da sitenin içinden gelir, Google'a ziyaretçi bilgisi gitmez.
+- **Çerçeve koruması:** Başka bir site Jenerik'i kendi sayfasında iframe ile gösterirse sayfa boş görünür.
+- **Telif:** `LICENSE` dosyası ve `hakkinda.html` sayfası kod ve soruların izinsiz kopyalanamayacağını,
+  film/marka adlarının sahiplerine ait olduğunu ve kaldırma taleplerinin nereye yapılacağını belirtir.
+
+### Senin yapman gerekenler (bir kerelik)
+1. **schema.sql'i tekrar çalıştır:** Supabase → SQL Editor → `supabase/schema.sql` içeriğini yapıştır → Run.
+   Deneme sınırı bu adımla devreye girer. Mevcut oyuncu ve puanlar silinmez.
+2. **Supabase kayıtlarını kapat:** Authentication → Sign In / Providers → **Allow new users to sign up** kapalı.
+   Site Supabase'in kendi üyelik sistemini kullanmadığı için açık kalması gereksiz bir kapıdır.
+3. **İki adımlı doğrulama (2FA) aç:** Hem GitHub (Settings → Password and authentication) hem Supabase
+   (Account → Security) hesabında. Siteyi çalmanın en kolay yolu hesabını ele geçirmektir.
+4. **Secret anahtarı asla paylaşma:** `config.js`'te yalnızca `sb_publishable_...` anahtarı olmalı.
+   Bir gün yanlışlıkla secret anahtar paylaşılırsa: Supabase → Project Settings → API Keys → anahtarı iptal et.
+
+### Dürüst bir not
+Herkese açık her web sitesinin HTML/JS kodu tarayıcıda görülebilir; bunu teknik olarak tamamen engellemek
+mümkün değildir (GitHub Pages ücretsiz planında depo da herkese açık olmak zorundadır). Asıl koruma:
+veritabanının kilitli olması (bilgilere erişilemez) ve hukuki olarak sahipliğin belgelenmesidir
+(`LICENSE`, `hakkinda.html`, commit geçmişi). Biri siteyi kopyalayıp yayınlarsa GitHub'a DMCA bildirimi
+(github.com/contact/dmca) ya da barındırma firmasına şikâyetle kaldırtabilirsin.

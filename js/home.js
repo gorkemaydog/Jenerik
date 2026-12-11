@@ -78,5 +78,8 @@ fetch('data/episodes/index.json')
   .then((r) => r.json())
   .then(renderEpisodes)
   .catch(() => {
-    container.innerHTML = '<p class="muted">Bölümler yüklenemedi. Siteyi yerel sunucuyla açtığından emin ol (README).</p>';
+    const p = document.createElement('p');
+    p.className = 'muted';
+    p.textContent = 'Bölümler yüklenemedi. Sayfayı yenilemeyi dene.';
+    container.replaceChildren(p);
   });

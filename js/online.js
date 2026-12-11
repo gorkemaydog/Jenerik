@@ -14,6 +14,7 @@ const MESSAGES = {
   name_bad: 'Bu isim uygun değil. Küfür ya da argo içermeyen bir isim seç.',
   invalid_code: 'Bu kurtarma kodu hiçbir isimle eşleşmedi.',
   invalid_score: 'Puan kaydedilemedi.',
+  rate_limited: 'Çok fazla deneme yapıldı. Biraz bekleyip tekrar dene.',
 };
 
 export class OnlineError extends Error {}
@@ -73,6 +74,7 @@ export async function login(code) {
   const clean = code.toUpperCase().replace(/[^0-9A-F]/g, '');
   if (clean.length !== 16) throw new OnlineError('Kurtarma kodu 16 karakter olmalı (ör. 1A2B-3C4D-5E6F-7A8B).');
   const r = await rpc('login_player', { p_code: clean });
+  if (r.error) throw new OnlineError(MESSAGES[r.error] || MESSAGES.invalid_code);
   const player = { name: r.name, code: clean };
   savePlayer(player);
   return player;
