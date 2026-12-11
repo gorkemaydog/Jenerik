@@ -225,7 +225,7 @@ function bindControls() {
 async function init() {
   document.body.dataset.mode = mode;
   try {
-    const res = await fetch(`data/episodes/${episodeId}.json`);
+    const res = await fetch(`data/episodes/${episodeId}.json`, { cache: 'no-cache' });
     if (!res.ok) throw new Error(res.status);
     const episode = await res.json();
     game = new Game(episode);

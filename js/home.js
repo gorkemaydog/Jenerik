@@ -90,7 +90,7 @@ function showModeHint(scroll) {
 }
 if (saved) showModeHint(false);
 
-fetch('data/episodes/index.json')
+fetch('data/episodes/index.json', { cache: 'no-cache' })
   .then((r) => r.json())
   .then(renderEpisodes)
   .catch(() => {

@@ -225,7 +225,7 @@ function bindControls() {
 
 async function findNextEpisode() {
   try {
-    const list = await (await fetch('data/episodes/index.json')).json();
+    const list = await (await fetch('data/episodes/index.json', { cache: 'no-cache' })).json();
     const ids = list.map((e) => e.id);
     const i = ids.indexOf(episodeId);
     nextEpisodeId = i >= 0 && i < ids.length - 1 ? ids[i + 1] : null;
@@ -235,7 +235,7 @@ async function findNextEpisode() {
 
 async function init() {
   try {
-    const res = await fetch(`data/episodes/${episodeId}.json`);
+    const res = await fetch(`data/episodes/${episodeId}.json`, { cache: 'no-cache' });
     if (!res.ok) throw new Error(res.status);
     game = new DuelGame(await res.json(), ['1. Oyuncu', '2. Oyuncu'], { turnSec: TURN_SEC, stealSec: STEAL_SEC });
   } catch {
