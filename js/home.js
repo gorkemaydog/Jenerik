@@ -71,8 +71,20 @@ document.querySelectorAll('input[name="mod"]').forEach((r) => {
   r.addEventListener('change', () => {
     localStorage.setItem(MODE_KEY, currentMode());
     updateLinks();
+    showModeHint(true);
   });
 });
+
+const MODE_NAMES = { tek: 'Tek oyuncu', sunucu: 'Sunucu modu', ikili: 'Düello' };
+
+// Mod seçilince hangi modda oynanacağını biletlerin üstünde göster ve biletlere kaydır.
+function showModeHint(scroll) {
+  const hint = document.getElementById('mode-hint');
+  hint.textContent = `${MODE_NAMES[currentMode()]} seçildi. Başlamak için aşağıdan bir bilet seç.`;
+  hint.hidden = false;
+  if (scroll) document.getElementById('episodes-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+if (saved) showModeHint(false);
 
 fetch('data/episodes/index.json')
   .then((r) => r.json())

@@ -586,3 +586,6 @@ body[data-mode="sunucu"] .player-controls { display: none; }
   .duel-score .ds { min-width: 3.2rem; }
   .duel-score .ds small { max-width: 4.5rem; }
 }
+
+/* Mod seçimi ipucu */
+.mode-hint { margin: -.6rem 0 1.3rem; display: inline-block; padding: .45rem .9rem; background: var(--ink); color: var(--mustard); font-weight: 800; border-radius: 4px; transform: rotate(-.6deg); }
