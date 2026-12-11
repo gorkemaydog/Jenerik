@@ -1,0 +1,280 @@
+{
+  "id": "002",
+  "title": "Vizyon Haftası",
+  "level": 2,
+  "levelName": "Kolay-Orta",
+  "description": "Yönetmenler, ikonik eşyalar, Bond ve romantik komediler.",
+  "timeLimitSec": 240,
+  "questions": [
+    {
+      "letter": "A",
+      "rule": "starts",
+      "question": "Goldfinger'da Q'nun Bond'a verdiği, fırlatma koltuklu ve makineli tüfekli otomobilin markası.",
+      "answers": [
+        "Aston Martin",
+        "Aston"
+      ],
+      "film": "Goldfinger (1964)"
+    },
+    {
+      "letter": "B",
+      "rule": "starts",
+      "question": "The Big Lebowski'de \"Dude\"un elinden düşürmediği votka, kahve likörü ve kremalı kokteyl (Türkçe adı).",
+      "answers": [
+        "Beyaz Rus"
+      ],
+      "film": "The Big Lebowski (Büyük Lebowski, 1998)"
+    },
+    {
+      "letter": "C",
+      "rule": "starts",
+      "question": "Howl's Moving Castle (Yürüyen Şato) filminde şatoyu hareket ettiren, şöminede yaşayan konuşkan ateş iblisi.",
+      "answers": [
+        "Calcifer"
+      ],
+      "film": "Howl's Moving Castle (Yürüyen Şato, 2004)"
+    },
+    {
+      "letter": "Ç",
+      "rule": "starts",
+      "question": "Oldboy'un tek planda çekilmiş efsanevi koridor dövüşünde Oh Dae-su'nun elindeki alet.",
+      "answers": [
+        "Çekiç"
+      ],
+      "film": "Oldboy (İhtiyar Delikanlı, 2003)"
+    },
+    {
+      "letter": "D",
+      "rule": "starts",
+      "question": "Nolan'ın The Prestige (Prestij) filminde mucit Nikola Tesla'yı canlandıran efsanevi müzisyen.",
+      "answers": [
+        "David Bowie"
+      ],
+      "film": "The Prestige (Prestij, 2006)"
+    },
+    {
+      "letter": "E",
+      "rule": "starts",
+      "question": "Back to the Future (Geleceğe Dönüş) filminde DeLorean ile zamanda yolculuk eden ilk canlı olan Doc'un köpeği.",
+      "answers": [
+        "Einstein"
+      ],
+      "film": "Back to the Future (Geleceğe Dönüş, 1985)"
+    },
+    {
+      "letter": "F",
+      "rule": "starts",
+      "question": "Donnie Darko'ya dünyanın 28 gün 6 saat 42 dakika 12 saniye sonra sona ereceğini söyleyen dev tavşan kostümlü figür.",
+      "answers": [
+        "Frank"
+      ],
+      "film": "Donnie Darko (2001)"
+    },
+    {
+      "letter": "G",
+      "rule": "starts",
+      "question": "American Beauty (Amerikan Güzeli) filminde Lester'ın hayallerinde Angela'nın etrafında hep ne uçuşur?",
+      "answers": [
+        "Gül yaprakları",
+        "Gül",
+        "Güller"
+      ],
+      "film": "American Beauty (Amerikan Güzeli, 1999)"
+    },
+    {
+      "letter": "H",
+      "rule": "starts",
+      "question": "Kill Bill'de Gelin'in, Okinawa'ya kadar gidip kendisine kılıç yapması için ikna ettiği efsanevi usta.",
+      "answers": [
+        "Hattori Hanzo",
+        "Hanzo"
+      ],
+      "film": "Kill Bill: Vol. 1 (2003)"
+    },
+    {
+      "letter": "I",
+      "rule": "starts",
+      "question": "Woody Allen'ın Annie Hall filminde Alvy ile Annie'nin mutfakta kaçışan hangi deniz canlılarını yakalamaya çalıştığı unutulmaz sahne?",
+      "answers": [
+        "Istakoz",
+        "Istakozlar"
+      ],
+      "film": "Annie Hall (1977)"
+    },
+    {
+      "letter": "İ",
+      "rule": "starts",
+      "question": "The Dark Knight (Kara Şövalye) filminde yüzünün yarısı yanan savcı Harvey Dent'in dönüştüğü kötü karakterin Türkçe adı.",
+      "answers": [
+        "İki Yüz",
+        "İki Yüzlü"
+      ],
+      "film": "The Dark Knight (Kara Şövalye, 2008)"
+    },
+    {
+      "letter": "J",
+      "rule": "starts",
+      "question": "Pulp Fiction'da Vincent ile Mia'nın twist yarışmasına katıldığı 50'ler temalı restoran.",
+      "answers": [
+        "Jack Rabbit Slim's",
+        "Jack Rabbit Slims",
+        "Jack Rabbit"
+      ],
+      "film": "Pulp Fiction (Ucuz Roman, 1994)"
+    },
+    {
+      "letter": "K",
+      "rule": "starts",
+      "question": "Interstellar'da Cooper, kara deliğin içindeki tesserakttan kızı Murph'e hangi mobilyanın arkasından mesaj gönderir?",
+      "answers": [
+        "Kitaplık",
+        "Kitaplığı",
+        "Kitaplıktan"
+      ],
+      "film": "Interstellar (Yıldızlararası, 2014)"
+    },
+    {
+      "letter": "L",
+      "rule": "starts",
+      "question": "Nightcrawler (Gece Vurgunu) filminde Jake Gyllenhaal'ın canlandırdığı, kaza ve suç mahallerini çekip haber kanallarına satan adam.",
+      "answers": [
+        "Lou Bloom",
+        "Lou",
+        "Louis Bloom"
+      ],
+      "film": "Nightcrawler (Gece Vurgunu, 2014)"
+    },
+    {
+      "letter": "M",
+      "rule": "starts",
+      "question": "Han Solo'nun, Kessel Rotası'nı 12 parsekten kısa sürede tamamladığıyla övündüğü gemi.",
+      "answers": [
+        "Millennium Falcon",
+        "Millenium Falcon"
+      ],
+      "film": "Star Wars (Yıldız Savaşları, 1977)"
+    },
+    {
+      "letter": "N",
+      "rule": "starts",
+      "question": "Apocalypse Now (Kıyamet) filminde Yarbay Kilgore'un \"Sabahları ... kokusunu severim\" dediği şey.",
+      "answers": [
+        "Napalm"
+      ],
+      "film": "Apocalypse Now (Kıyamet, 1979)"
+    },
+    {
+      "letter": "O",
+      "rule": "starts",
+      "question": "Reservoir Dogs'ta soyguncuların arasına sızan gizli polisin renk kod adı: \"Mr. ...\"",
+      "answers": [
+        "Orange",
+        "Mr. Orange"
+      ],
+      "film": "Reservoir Dogs (Rezervuar Köpekleri, 1992)"
+    },
+    {
+      "letter": "Ö",
+      "rule": "starts",
+      "question": "Cinema Paradiso (Cennet Sineması) filminde Alfredo'nun Toto'ya miras bıraktığı film makarasında, sansürden kesilmiş hangi sahneler vardır?",
+      "answers": [
+        "Öpüşme sahneleri",
+        "Öpüşme",
+        "Öpücük sahneleri"
+      ],
+      "film": "Cinema Paradiso (Cennet Sineması, 1988)"
+    },
+    {
+      "letter": "P",
+      "rule": "starts",
+      "question": "Memento (Akıl Defteri) filminde kısa süreli hafızasını kaybetmiş Leonard'ın, insanları ve yerleri hatırlamak için çektiği fotoğrafların türü.",
+      "answers": [
+        "Polaroid"
+      ],
+      "film": "Memento (Akıl Defteri, 2000)"
+    },
+    {
+      "letter": "R",
+      "rule": "starts",
+      "question": "Pretty Woman (Özel Bir Kadın) filminde Vivian'ın, kendisini dükkândan kovan satıcılara \"Büyük hata. Kocaman.\" dediği Beverly Hills caddesi.",
+      "answers": [
+        "Rodeo Drive",
+        "Rodeo"
+      ],
+      "film": "Pretty Woman (Özel Bir Kadın, 1990)"
+    },
+    {
+      "letter": "S",
+      "rule": "starts",
+      "question": "Léon: The Professional (Sevginin Gücü) filminde kiralık katil Léon'un alkol yerine sürekli içtiği şey.",
+      "answers": [
+        "Süt"
+      ],
+      "film": "Léon: The Professional (Sevginin Gücü, 1994)"
+    },
+    {
+      "letter": "Ş",
+      "rule": "starts",
+      "question": "Parasite (Parazit) filminde Kim ailesi, eski hizmetçinin alerjisini tetiklemek için hangi meyvenin tüylerini kullanır?",
+      "answers": [
+        "Şeftali"
+      ],
+      "film": "Parasite (Parazit, 2019)"
+    },
+    {
+      "letter": "T",
+      "rule": "starts",
+      "question": "Inception (Başlangıç) filminde Cobb'un rüyada olup olmadığını anlamak için çevirdiği totem.",
+      "answers": [
+        "Topaç"
+      ],
+      "film": "Inception (Başlangıç, 2010)"
+    },
+    {
+      "letter": "U",
+      "rule": "starts",
+      "question": "Nuri Bilge Ceylan'ın, İstanbul'daki fotoğrafçı Mahmut'un yanına taşradan iş aramaya gelen kuzeni Yusuf'u anlattığı film.",
+      "answers": [
+        "Uzak"
+      ],
+      "film": "Uzak (2002)"
+    },
+    {
+      "letter": "Ü",
+      "rule": "starts",
+      "question": "Inglourious Basterds (Soysuzlar Çetesi) filminde İngiliz ajan Hicox'un kimliğini ele veren şey, parmaklarıyla hangi sayıyı gösterme biçimidir?",
+      "answers": [
+        "Üç"
+      ],
+      "film": "Inglourious Basterds (Soysuzlar Çetesi, 2009)"
+    },
+    {
+      "letter": "V",
+      "rule": "starts",
+      "question": "Yılmaz Erdoğan'ın, Doğu Anadolu'da küçük bir kasabaya ilk televizyonun gelişini anlattığı 2001 komedisi.",
+      "answers": [
+        "Vizontele"
+      ],
+      "film": "Vizontele (2001)"
+    },
+    {
+      "letter": "Y",
+      "rule": "starts",
+      "question": "Raiders of the Lost Ark'ta Indiana Jones'un \"Neden hep ... olmak zorunda?\" diye yakındığı en büyük korkusu.",
+      "answers": [
+        "Yılan",
+        "Yılanlar"
+      ],
+      "film": "Raiders of the Lost Ark (Kutsal Hazine Avcıları, 1981)"
+    },
+    {
+      "letter": "Z",
+      "rule": "starts",
+      "question": "Whiplash'te Fletcher'ın anlattığı hikâyeye göre, Jo Jones genç Charlie Parker'ın kafasına ne fırlatmıştır?",
+      "answers": [
+        "Zil"
+      ],
+      "film": "Whiplash (2014)"
+    }
+  ]
+}

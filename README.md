@@ -1,0 +1,35 @@
+# Jenerik — Harf harf sinema
+
+Yayına almak için: [KURULUM.md](KURULUM.md)
+
+Alfabenin her harfine bir film sorusu. Statik site: HTML, CSS, JavaScript ve JSON; derleme adımı yok.
+
+## Yerelde çalıştırma
+Tarayıcılar JSON dosyalarını `file://` üzerinden yüklemez, bu yüzden küçük bir sunucu gerekir:
+
+```
+python -m http.server 8000
+```
+Sonra tarayıcıda: http://localhost:8000
+(VS Code kullanıyorsan "Live Server" eklentisi de olur.)
+
+## İçerik denetimi
+```
+node tools/validate.js
+```
+
+## Yapı
+| Yol | Ne işe yarar |
+| --- | --- |
+| `index.html`, `js/home.js` | Ana sayfa: mod seçimi, bölüm listesi |
+| `play.html`, `js/play.js` | Oyun ekranı (`?bolum=001&mod=tek` ya da `mod=sunucu`) |
+| `js/game.js` | Oyun motoru: sıra, pas turu, süre, puan |
+| `js/wheel.js` | Film şeridi harf çarkı (SVG) |
+| `js/answer-check.js` | Toleranslı cevap kontrolü |
+| `js/storage.js` | En iyi skorlar (localStorage) |
+| `js/config.js` | Site adı ve Supabase bağlantısı |
+| `js/online.js`, `js/home-online.js` | İsim alma, kurtarma kodu, puan gönderme, liderlik tablosu |
+| `supabase/schema.sql` | Veritabanı: tablolar ve fonksiyonlar |
+| `KURULUM.md` | Supabase + GitHub Pages ile yayına alma rehberi |
+| `data/episodes/` | Bölümler (`index.json` + `001.json` …) |
+| `docs/soru-yazim-rehberi.md` | Soru yazma kuralları |

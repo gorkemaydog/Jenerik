@@ -1,0 +1,82 @@
+// Ana sayfa: bölüm listesini çizer, seçilen modu bağlantılara ekler.
+
+import { getResult } from './storage.js';
+
+const container = document.getElementById('episodes');
+const MODE_KEY = 'jenerik.mode';
+
+function currentMode() {
+  return document.querySelector('input[name="mod"]:checked').value;
+}
+
+function renderEpisodes(episodes) {
+  container.replaceChildren();
+  episodes.forEach((ep) => {
+    const a = document.createElement('a');
+    a.className = `ticket level-${ep.level}`;
+    a.dataset.id = ep.id;
+
+    const main = document.createElement('div');
+    main.className = 'ticket-main';
+
+    const num = document.createElement('span');
+    num.className = 'ep-num';
+    num.textContent = `Bölüm ${ep.id}`;
+
+    const title = document.createElement('strong');
+    title.textContent = ep.title;
+
+    const desc = document.createElement('small');
+    desc.textContent = ep.description;
+
+    const level = document.createElement('span');
+    level.className = 'level';
+    level.textContent = `${'★'.repeat(ep.level)}${'☆'.repeat(5 - ep.level)} ${ep.levelName}`;
+
+    const best = document.createElement('span');
+    best.className = 'ep-best';
+    const result = getResult(ep.id);
+    best.textContent = result ? `En iyi: ${result.correct}/${result.total} · ${result.score} puan` : 'Henüz oynanmadı';
+    if (result) best.classList.add('played');
+
+    main.append(num, title, desc, level, best);
+
+    const stub = document.createElement('div');
+    stub.className = 'ticket-stub';
+    const label = document.createElement('span');
+    label.textContent = 'Seans';
+    const n = document.createElement('b');
+    n.textContent = Number(ep.id);
+    stub.append(label, n);
+
+    a.append(main, stub);
+    container.appendChild(a);
+  });
+  updateLinks();
+}
+
+function updateLinks() {
+  const mode = currentMode();
+  container.querySelectorAll('.ticket').forEach((a) => {
+    a.href = `play.html?bolum=${a.dataset.id}&mod=${mode}`;
+  });
+}
+
+const saved = localStorage.getItem(MODE_KEY);
+if (saved) {
+  const radio = document.querySelector(`input[name="mod"][value="${saved}"]`);
+  if (radio) radio.checked = true;
+}
+document.querySelectorAll('input[name="mod"]').forEach((r) => {
+  r.addEventListener('change', () => {
+    localStorage.setItem(MODE_KEY, currentMode());
+    updateLinks();
+  });
+});
+
+fetch('data/episodes/index.json')
+  .then((r) => r.json())
+  .then(renderEpisodes)
+  .catch(() => {
+    container.innerHTML = '<p class="muted">Bölümler yüklenemedi. Siteyi yerel sunucuyla açtığından emin ol (README).</p>';
+  });

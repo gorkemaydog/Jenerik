@@ -1,0 +1,42 @@
+[
+  {
+    "id": "001",
+    "title": "İlk Gösterim",
+    "level": 1,
+    "levelName": "Kolay",
+    "description": "Herkesin izlediği filmler, ama içlerindeki detaylar. Isınma turu.",
+    "questionCount": 28
+  },
+  {
+    "id": "002",
+    "title": "Vizyon Haftası",
+    "level": 2,
+    "levelName": "Kolay-Orta",
+    "description": "Yönetmenler, ikonik eşyalar, Bond ve romantik komediler.",
+    "questionCount": 28
+  },
+  {
+    "id": "003",
+    "title": "Gala Gecesi",
+    "level": 3,
+    "levelName": "Orta",
+    "description": "Kubrick, Hitchcock, Kurosawa, Ghibli ve Yeşilçam. Artık ısınma yok.",
+    "questionCount": 28
+  },
+  {
+    "id": "004",
+    "title": "Yönetmen Koltuğu",
+    "level": 4,
+    "levelName": "Zor",
+    "description": "Tarantino, Lynch, Kubrick, Kurosawa: filmin içine girmeden bilinmez.",
+    "questionCount": 28
+  },
+  {
+    "id": "005",
+    "title": "Sinefil",
+    "level": 5,
+    "levelName": "Çok Zor",
+    "description": "Sadece gerçek sinefiller için: Bergman'dan Bong'a, Lynch'ten Ceylan'a.",
+    "questionCount": 28
+  }
+]

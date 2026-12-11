@@ -1,0 +1,284 @@
+{
+  "id": "004",
+  "title": "Yönetmen Koltuğu",
+  "level": 4,
+  "levelName": "Zor",
+  "description": "Tarantino, Lynch, Kubrick, Kurosawa: filmin içine girmeden bilinmez.",
+  "timeLimitSec": 300,
+  "questions": [
+    {
+      "letter": "A",
+      "rule": "starts",
+      "question": "Oldboy'da 15 yıl sonra serbest kalan Oh Dae-su'nun bir suşi restoranında canlı canlı yediği deniz canlısı.",
+      "answers": [
+        "Ahtapot"
+      ],
+      "film": "Oldboy (İhtiyar Delikanlı, 2003)"
+    },
+    {
+      "letter": "B",
+      "rule": "starts",
+      "question": "Kill Bill'de baştan sona \"Gelin\" diye anılan kahramanın gerçek adı.",
+      "answers": [
+        "Beatrix Kiddo",
+        "Beatrix"
+      ],
+      "film": "Kill Bill: Vol. 2 (2004)"
+    },
+    {
+      "letter": "C",
+      "rule": "starts",
+      "question": "The Godfather'da Clemenza'nın, bir cinayetten sonra \"Silahı bırak, ...'yi al\" dediği tatlı.",
+      "answers": [
+        "Cannoli"
+      ],
+      "film": "The Godfather (Baba, 1972)"
+    },
+    {
+      "letter": "Ç",
+      "rule": "starts",
+      "question": "Pulp Fiction'da Vincent ile Jules'un Marsellus için geri getirdiği, açıldığında içinden altın bir ışık saçılan ama içi hiç gösterilmeyen nesne.",
+      "answers": [
+        "Çanta",
+        "Evrak çantası",
+        "Çantası"
+      ],
+      "film": "Pulp Fiction (Ucuz Roman, 1994)"
+    },
+    {
+      "letter": "D",
+      "rule": "starts",
+      "question": "The Shining (Cinnet) filminde Wendy, Jack'in aylardır yazdığı romanın aynı cümlenin binlerce kez tekrarından ibaret olduğunu görür. Jack bu sayfaları neyle yazmıştır?",
+      "answers": [
+        "Daktilo"
+      ],
+      "film": "The Shining (Cinnet, 1980)"
+    },
+    {
+      "letter": "E",
+      "rule": "starts",
+      "question": "David Lynch'in, Henry'nin sürekli ağlayan tuhaf bebeğiyle boğuştuğu siyah-beyaz ilk uzun metrajı.",
+      "answers": [
+        "Eraserhead"
+      ],
+      "film": "Eraserhead (1977)"
+    },
+    {
+      "letter": "F",
+      "rule": "starts",
+      "question": "Whiplash'te J.K. Simmons'a Oscar kazandıran, \"Tam benim tempom değil!\" diye bağıran acımasız caz şefinin soyadı.",
+      "answers": [
+        "Fletcher",
+        "Terence Fletcher"
+      ],
+      "film": "Whiplash (2014)"
+    },
+    {
+      "letter": "G",
+      "rule": "starts",
+      "question": "Zodiac'ta Jake Gyllenhaal'ın canlandırdığı, katilin şifreli mektuplarına takıntılı karikatürist Robert ...",
+      "answers": [
+        "Graysmith",
+        "Robert Graysmith"
+      ],
+      "film": "Zodiac (2007)"
+    },
+    {
+      "letter": "H",
+      "rule": "starts",
+      "question": "Inglourious Basterds (Soysuzlar Çetesi) filminde \"Yahudi Avcısı\" lakaplı SS albayı.",
+      "answers": [
+        "Hans Landa",
+        "Hans"
+      ],
+      "film": "Inglourious Basterds (Soysuzlar Çetesi, 2009)"
+    },
+    {
+      "letter": "I",
+      "rule": "starts",
+      "question": "Casablanca (Kazablanka) filminde Rick'in barına yıllar sonra giren ve piyanist Sam'den \"As Time Goes By\"ı çalmasını isteyen kadın.",
+      "answers": [
+        "Ilsa",
+        "Ilsa Lund"
+      ],
+      "film": "Casablanca (Kazablanka, 1942)"
+    },
+    {
+      "letter": "İ",
+      "rule": "starts",
+      "question": "Gladiator (Gladyatör) filminde General Maximus'un karısı ve oğlunun beklediği çiftliğinin bulunduğu memleketi.",
+      "answers": [
+        "İspanya"
+      ],
+      "film": "Gladiator (Gladyatör, 2000)"
+    },
+    {
+      "letter": "J",
+      "rule": "starts",
+      "question": "Donnie Darko'nun boş yatak odasına gökyüzünden düşen, kimsenin nereden geldiğini bilmediği şey.",
+      "answers": [
+        "Jet motoru",
+        "Jet"
+      ],
+      "film": "Donnie Darko (2001)"
+    },
+    {
+      "letter": "K",
+      "rule": "starts",
+      "question": "Your Name (Senin Adın) filminde Itomori kasabasının üzerine düşen gök cismi.",
+      "answers": [
+        "Kuyruklu yıldız",
+        "Kuyrukluyıldız"
+      ],
+      "film": "Your Name (Senin Adın, 2016)"
+    },
+    {
+      "letter": "L",
+      "rule": "starts",
+      "question": "David Lynch'in Twin Peaks evreninde, nehir kıyısında plastiğe sarılı cesedi bulunan lise kraliçesi.",
+      "answers": [
+        "Laura Palmer",
+        "Laura"
+      ],
+      "film": "Twin Peaks: Fire Walk with Me (1992)"
+    },
+    {
+      "letter": "M",
+      "rule": "starts",
+      "question": "2001: A Space Odyssey'de maymunlardan Ay'a kadar insanlığın her sıçrayışında beliren siyah, dikdörtgen nesne.",
+      "answers": [
+        "Monolit",
+        "Monolith"
+      ],
+      "film": "2001: A Space Odyssey (2001: Bir Uzay Destanı, 1968)"
+    },
+    {
+      "letter": "N",
+      "rule": "starts",
+      "question": "Die Hard (Zor Ölüm) filminde John McClane'in Noel partisinde teröristlerle savaştığı Los Angeles gökdeleninin adı.",
+      "answers": [
+        "Nakatomi",
+        "Nakatomi Plaza",
+        "Nakatomi Kulesi"
+      ],
+      "film": "Die Hard (Zor Ölüm, 1988)"
+    },
+    {
+      "letter": "O",
+      "rule": "starts",
+      "question": "Fargo'da Gaear'ın, ortağı Carl'ın cesedinden kurtulmak için kullandığı makine.",
+      "answers": [
+        "Odun öğütücü",
+        "Odun parçalama makinesi",
+        "Odun kırma makinesi"
+      ],
+      "film": "Fargo (1996)"
+    },
+    {
+      "letter": "Ö",
+      "rule": "starts",
+      "question": "Ali Atay'ın, gizlice kiralık katillik yapan Mermer ailesini anlattığı 2018 komedisi.",
+      "answers": [
+        "Ölümlü Dünya"
+      ],
+      "film": "Ölümlü Dünya (2018)"
+    },
+    {
+      "letter": "P",
+      "rule": "starts",
+      "question": "Goodfellas (Sıkı Dostlar) filminde \"Komik mi? Nasıl yani, komik mi?\" sahnesiyle Oscar kazanan oyuncu: Joe ...",
+      "answers": [
+        "Pesci",
+        "Joe Pesci"
+      ],
+      "film": "Goodfellas (Sıkı Dostlar, 1990)"
+    },
+    {
+      "letter": "R",
+      "rule": "starts",
+      "question": "Mulholland Drive (Mulholland Çıkmazı) filminde kazadan sonra hafızasını kaybeden kadın, kendine yeni adı duvardaki hangi yıldızın afişinden alır?",
+      "answers": [
+        "Rita Hayworth",
+        "Rita"
+      ],
+      "film": "Mulholland Drive (Mulholland Çıkmazı, 2001)"
+    },
+    {
+      "letter": "S",
+      "rule": "starts",
+      "question": "Drive My Car filminde tiyatro yönetmeni Yusuke'nin, şoförü Misaki'ye kullandırdığı kırmızı İsveç arabasının markası.",
+      "answers": [
+        "Saab"
+      ],
+      "film": "Drive My Car (2021)"
+    },
+    {
+      "letter": "Ş",
+      "rule": "starts",
+      "question": "Goldfinger'ın Koreli uşağı Oddjob'un fırlattığında heykelin kafasını koparan çelik kenarlı silahı.",
+      "answers": [
+        "Şapka",
+        "Melon şapka"
+      ],
+      "film": "Goldfinger (1964)"
+    },
+    {
+      "letter": "T",
+      "rule": "starts",
+      "question": "Kurosawa'nın Rashomon, Yedi Samuray ve Yojimbo filmlerinin yıldızı Japon oyuncu.",
+      "answers": [
+        "Toshiro Mifune",
+        "Toshiro"
+      ],
+      "film": "Yojimbo (1961)"
+    },
+    {
+      "letter": "U",
+      "rule": "starts",
+      "question": "O Brother, Where Art Thou? (Neredesin Be Birader?) filminde George Clooney'nin canlandırdığı, saçına düşkün kaçak mahkûmun ilk adı.",
+      "answers": [
+        "Ulysses",
+        "Ulysses Everett McGill"
+      ],
+      "film": "O Brother, Where Art Thou? (Neredesin Be Birader?, 2000)"
+    },
+    {
+      "letter": "Ü",
+      "rule": "starts",
+      "question": "Frances McDormand'a Oscar kazandıran, kızının çözülmemiş cinayetini kasaba girişindeki reklam panolarıyla gündeme getiren annenin filmi (Türkçe adı).",
+      "answers": [
+        "Üç Billboard Ebbing Missouri",
+        "Üç Billboard"
+      ],
+      "film": "Three Billboards Outside Ebbing, Missouri (Üç Billboard Ebbing Missouri, 2017)"
+    },
+    {
+      "letter": "V",
+      "rule": "starts",
+      "question": "Casino Royale'de Bond'un âşık olduğu ve icat ettiği martini kokteyline adını verdiği hazine ajanı.",
+      "answers": [
+        "Vesper",
+        "Vesper Lynd"
+      ],
+      "film": "Casino Royale (2006)"
+    },
+    {
+      "letter": "Y",
+      "rule": "starts",
+      "question": "Kurosawa'nın, bir köyü haydutlardan korumak için tutulan savaşçıları anlattığı 1954 destanı (Türkçe adı).",
+      "answers": [
+        "Yedi Samuray"
+      ],
+      "film": "Seven Samurai (Yedi Samuray, 1954)"
+    },
+    {
+      "letter": "Z",
+      "rule": "starts",
+      "question": "Şener Şen'in, toprağını kaybedip köyünden İstanbul'a göçmek zorunda kalan ağayı oynadığı 1985 filmi.",
+      "answers": [
+        "Züğürt Ağa"
+      ],
+      "film": "Züğürt Ağa (1985)"
+    }
+  ]
+}

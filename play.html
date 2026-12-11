@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jenerik</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="play">
+  <header class="topbar">
+    <a href="index.html" class="logo-small">JENERİK</a>
+    <span id="ep-title" class="ep-title"></span>
+    <span id="mode-label" class="mode-label"></span>
+  </header>
+
+  <main class="stage">
+    <section class="wheel-wrap" id="wheel-wrap">
+      <div class="wheel-center">
+        <span class="center-label">KALAN SÜRE</span>
+        <div class="timer" id="timer">0:00</div>
+        <div class="tally">
+          <span class="t-ok" title="Doğru"><b id="c-ok">0</b></span>
+          <span class="t-bad" title="Yanlış"><b id="c-bad">0</b></span>
+          <span class="t-pas" title="Pas"><b id="c-pas">0</b></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="q-card" id="q-card">
+        <div class="rule"><span class="badge" id="badge">A</span><span id="rule-text">ile başlar</span></div>
+        <p class="question" id="question">&nbsp;</p>
+      </div>
+
+      <form id="answer-form" class="player-controls" autocomplete="off">
+        <input id="answer-input" type="text" placeholder="Cevabını yaz…" aria-label="Cevap" spellcheck="false">
+        <div class="player-buttons">
+          <button type="submit" class="btn primary">Cevapla</button>
+          <button type="button" id="pass-btn" class="btn pas">Pas</button>
+          <button type="button" id="reveal-btn" class="btn reveal">Cevabı gör</button>
+        </div>
+      </form>
+
+      <div class="host-controls">
+        <div class="host-answer" id="host-answer-box">
+          <span class="label">Cevap</span>
+          <strong id="host-answer"></strong>
+          <small id="host-film"></small>
+        </div>
+        <div class="host-buttons">
+          <button type="button" id="h-ok" class="btn ok">Doğru <kbd>D</kbd></button>
+          <button type="button" id="h-bad" class="btn bad">Yanlış <kbd>Y</kbd></button>
+          <button type="button" id="h-pas" class="btn pas">Pas <kbd>P</kbd></button>
+        </div>
+        <button type="button" id="h-reveal" class="link-btn">Cevabı gizle (G)</button>
+      </div>
+
+      <p class="feedback" id="feedback" aria-live="polite"></p>
+      <button type="button" id="end-btn" class="link-btn end">Oyunu bitir</button>
+    </section>
+  </main>
+
+  <div class="overlay" id="start-overlay">
+    <div class="dialog">
+      <p class="eyebrow">Işıklar sönüyor</p>
+      <h1 id="start-title">Yükleniyor</h1>
+      <p id="start-text"></p>
+      <button type="button" id="start-btn" class="btn primary big">Başla</button>
+      <a href="index.html" class="link-btn">Bölümlere dön</a>
+    </div>
+  </div>
+
+  <div class="overlay" id="result-overlay" hidden>
+    <div class="dialog result">
+      <p class="eyebrow">Perde kapandı</p>
+      <div class="big-score"><span id="r-score">0</span><small>puan</small></div>
+      <p id="r-summary"></p>
+      <p id="r-record" class="record" hidden>Bu bölümdeki yeni rekorun!</p>
+      <p id="r-online" class="online-result" hidden></p>
+      <div class="result-actions">
+        <button type="button" id="share-btn" class="btn primary">Sonucu paylaş</button>
+        <button type="button" id="replay-btn" class="btn">Tekrar oyna</button>
+        <a href="index.html" class="btn">Bölümler</a>
+      </div>
+      <h2>Cevaplar</h2>
+      <ol class="review" id="r-list"></ol>
+    </div>
+  </div>
+
+  <script type="module" src="js/play.js"></script>
+</body>
+</html>

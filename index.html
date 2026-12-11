@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jenerik · Harf harf sinema</title>
+  <meta name="description" content="Alfabenin her harfine bir film sorusu. Sinema bilgini harf harf sına.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home">
+  <header class="poster">
+    <div class="poster-inner">
+      <p class="presents">Harf harf sinema bilgisi</p>
+      <h1 class="title">JENERİK</h1>
+      <p class="ribbon">A'dan Z'ye 28 harf · 28 film sorusu</p>
+      <div class="sticker" aria-hidden="true"><span>Yeni<br>bölümler<br>yolda!</span></div>
+    </div>
+  </header>
+
+  <main class="home-main">
+    <section id="player-section" aria-label="Oyuncu" hidden>
+      <h2>Sahnedeki adın</h2>
+      <div class="player-card">
+        <div id="player-anon">
+          <p class="card-note">Bir takma ad al, puanların liderlik tablosuna yazılsın. Şifre yok, ama aldığın ismi başkası kullanamaz.</p>
+          <form id="register-form" class="inline-form" autocomplete="off">
+            <input id="register-name" type="text" maxlength="20" placeholder="Takma adın" aria-label="Takma ad" spellcheck="false">
+            <button type="submit" class="btn primary">Adımı al</button>
+          </form>
+          <button type="button" id="show-login" class="link-btn">Başka cihazda adım var: kurtarma koduyla gir</button>
+          <form id="login-form" class="inline-form" autocomplete="off" hidden>
+            <input id="login-code" type="text" maxlength="19" placeholder="XXXX-XXXX-XXXX-XXXX" aria-label="Kurtarma kodu" spellcheck="false">
+            <button type="submit" class="btn">Giriş yap</button>
+          </form>
+        </div>
+        <div id="player-known" hidden>
+          <div class="player-head">
+            <span class="avatar" id="player-initial" aria-hidden="true">?</span>
+            <div class="player-id"><small>Sahnede</small><strong id="player-name"></strong></div>
+            <div class="player-stats" id="player-stats"></div>
+          </div>
+          <div class="code-box" id="code-box" hidden>
+            <p>Kurtarma kodun: <code id="player-code"></code></p>
+            <p class="card-note">Bu kodu bir yere not et. Başka cihazdan girerken ya da tarayıcı verilerin silinirse ismini geri almanın tek yolu bu.</p>
+          </div>
+          <div class="player-actions">
+            <button type="button" id="toggle-code" class="link-btn">Kurtarma kodumu göster</button>
+            <button type="button" id="logout-btn" class="link-btn">Çıkış yap</button>
+          </div>
+        </div>
+        <p class="form-msg" id="player-msg" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="mode-picker" aria-label="Oyun modu">
+      <h2>Nasıl oynayacaksın?</h2>
+      <div class="modes" role="radiogroup">
+        <label class="mode">
+          <input type="radio" name="mod" value="tek" checked>
+          <span class="mode-card">
+            <strong>Tek oyuncu</strong>
+            <small>Cevabı yaz, Enter'a bas. Küçük yazım hataları sorun değil.</small>
+          </span>
+        </label>
+        <label class="mode">
+          <input type="radio" name="mod" value="sunucu">
+          <span class="mode-card">
+            <strong>Sunucu modu</strong>
+            <small>Sen soruları oku, arkadaşın sesli cevaplasın. Doğru, Yanlış, Pas.</small>
+          </span>
+        </label>
+      </div>
+    </section>
+
+    <section aria-label="Bölümler">
+      <h2>Biletini seç</h2>
+      <p class="section-note">Bölümler kolaydan zora sıralı. İlk bölümler en bilinen filmlerden; ilerledikçe sorular zorlaşıyor.</p>
+      <div class="episodes" id="episodes"><p class="muted">Bölümler yükleniyor…</p></div>
+    </section>
+
+    <section id="leaderboard-section" aria-label="Liderlik tablosu" hidden>
+      <h2>Liderlik tablosu</h2>
+      <p class="section-note">Her bölümdeki en iyi puanlarının toplamı. Sadece tek oyuncu modunda oynanan bölümler sayılır.</p>
+      <div class="board">
+        <table>
+          <thead><tr><th>#</th><th>Oyuncu</th><th>Bölüm</th><th>Doğru</th><th>Puan</th></tr></thead>
+          <tbody id="board-body"><tr><td colspan="5" class="muted">Yükleniyor…</td></tr></tbody>
+        </table>
+      </div>
+      <button type="button" id="board-refresh" class="link-btn">Tabloyu yenile</button>
+    </section>
+
+    <section class="how">
+      <h2>Kurallar</h2>
+      <ul>
+        <li><span class="dot ok"></span>Her harfte bir soru var. Cevap her zaman o harfle <b>başlar</b>.</li>
+        <li><span class="dot pas"></span>Bilemediğin harfi <b>pas</b> geç; tur bitince ona geri dönersin.</li>
+        <li><span class="dot reveal"></span>Hiç aklına gelmiyorsa <b>cevabı gör</b>: puan alamazsın ama öğrenirsin.</li>
+        <li><span class="dot bad"></span>Her doğru <b>100 puan</b>. Bütün harfleri süre bitmeden bitirirsen kalan saniyeler bonus.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Jenerik bağımsız bir hayran projesidir. Sorular özgündür.</p>
+  </footer>
+
+  <script type="module" src="js/home.js"></script>
+  <script type="module" src="js/home-online.js"></script>
+</body>
+</html>
