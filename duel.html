@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Düello · Jenerik</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="no-referrer">
+  <script src="js/guard.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="play duel" data-mode="ikili">
+  <header class="topbar">
+    <a href="index.html" class="logo-small">JENERİK</a>
+    <span id="ep-title" class="ep-title"></span>
+    <span class="mode-label">Düello</span>
+  </header>
+
+  <main class="stage">
+    <section class="wheel-wrap" id="wheel-wrap">
+      <div class="wheel-center">
+        <span class="center-label" id="phase-label">HAMLE SÜRESİ</span>
+        <div class="timer" id="timer">0:30</div>
+        <div class="duel-score">
+          <span class="ds p1"><small id="n1">1. Oyuncu</small><b id="s1">0</b></span>
+          <span class="ds-sep">–</span>
+          <span class="ds p2"><small id="n2">2. Oyuncu</small><b id="s2">0</b></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <p class="turn p1" id="turn" aria-live="polite">Sıra: 1. Oyuncu</p>
+
+      <div class="q-card p1" id="q-card">
+        <div class="rule"><span class="badge" id="badge">A</span><span>ile başlar</span></div>
+        <p class="question" id="question">&nbsp;</p>
+      </div>
+
+      <form id="answer-form" class="player-controls" autocomplete="off">
+        <input id="answer-input" type="text" placeholder="Cevabını yaz…" aria-label="Cevap" spellcheck="false">
+        <div class="player-buttons">
+          <button type="submit" class="btn primary">Cevapla</button>
+          <button type="button" id="pass-btn" class="btn pas">Pas</button>
+        </div>
+      </form>
+
+      <p class="feedback" id="feedback" aria-live="polite"></p>
+      <button type="button" id="end-btn" class="link-btn end">Oyunu bitir</button>
+    </section>
+  </main>
+
+  <div class="overlay" id="start-overlay">
+    <form class="dialog" id="start-form" autocomplete="off">
+      <p class="eyebrow">Aynı ekranda düello</p>
+      <h1 id="start-title">Yükleniyor</h1>
+      <div class="duel-names">
+        <label class="dn p1"><span>Mavi köşe</span><input id="name1" type="text" maxlength="16" placeholder="1. Oyuncu" spellcheck="false"></label>
+        <span class="vs">VS</span>
+        <label class="dn p2"><span>Turuncu köşe</span><input id="name2" type="text" maxlength="16" placeholder="2. Oyuncu" spellcheck="false"></label>
+      </div>
+      <ul class="duel-rules">
+        <li>Harfler sırayla gelir: A mavi köşenin, B turuncu köşenin, C yine mavinin…</li>
+        <li>Her hamle için <b id="turn-sec">30</b> saniye var. Bilemezsen ya da pas dersen rakibin <b id="steal-sec">15</b> saniyede harfi <b>kapabilir</b>.</li>
+        <li>Her doğru cevap 1 harf. En çok harfi alan kazanır.</li>
+      </ul>
+      <button type="submit" id="start-btn" class="btn primary big">Düello başlasın</button>
+      <a href="index.html" class="link-btn">Bölümlere dön</a>
+    </form>
+  </div>
+
+  <div class="overlay" id="result-overlay" hidden>
+    <div class="dialog result">
+      <p class="eyebrow">Perde kapandı</p>
+      <h1 id="r-title">Kazanan</h1>
+      <div class="big-score duel-final"><span class="p1" id="r-s1">0</span><small>–</small><span class="p2" id="r-s2">0</span></div>
+      <p id="r-summary"></p>
+      <div class="result-actions">
+        <button type="button" id="share-btn" class="btn primary">Sonucu paylaş</button>
+        <button type="button" id="replay-btn" class="btn">Rövanş</button>
+        <a href="index.html" class="btn">Bölümler</a>
+      </div>
+      <h2>Cevaplar</h2>
+      <ol class="review" id="r-list"></ol>
+    </div>
+  </div>
+
+  <script type="module" src="js/duel.js"></script>
+</body>
+</html>

@@ -58,7 +58,7 @@ function renderEpisodes(episodes) {
 function updateLinks() {
   const mode = currentMode();
   container.querySelectorAll('.ticket').forEach((a) => {
-    a.href = `play.html?bolum=${a.dataset.id}&mod=${mode}`;
+    a.href = mode === 'ikili' ? `duel.html?bolum=${a.dataset.id}` : `play.html?bolum=${a.dataset.id}&mod=${mode}`;
   });
 }
 

@@ -24,6 +24,7 @@ node tools/validate.js
 | `index.html`, `js/home.js` | Ana sayfa: mod seçimi, bölüm listesi |
 | `play.html`, `js/play.js` | Oyun ekranı (`?bolum=001&mod=tek` ya da `mod=sunucu`) |
 | `js/game.js` | Oyun motoru: sıra, pas turu, süre, puan |
+| `duel.html`, `js/duel.js`, `js/duel-game.js` | Düello: aynı ekranda iki oyuncu, sırayla harf, kapma hakkı |
 | `js/wheel.js` | Film şeridi harf çarkı (SVG) |
 | `js/answer-check.js` | Toleranslı cevap kontrolü |
 | `js/storage.js` | En iyi skorlar (localStorage) |
