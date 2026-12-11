@@ -29,7 +29,7 @@ for (const entry of index) {
   if (ep.title !== entry.title) warn(`başlık uyuşmuyor: "${entry.title}" / "${ep.title}"`);
   if (ep.questions.length !== entry.questionCount) err(`questionCount ${entry.questionCount}, gerçek ${ep.questions.length}`);
   if (!(ep.timeLimitSec > 0)) err('timeLimitSec eksik');
-  if (!(entry.level >= 1 && entry.level <= 5)) err('index.json: level 1-5 arası olmalı');
+  if (!(entry.level >= 1 && entry.level <= 7)) err('index.json: level 1-7 arası olmalı');
   if (!entry.levelName || !entry.description) err('index.json: levelName ve description gerekli');
   if (ep.level !== entry.level) warn(`level uyuşmuyor: index ${entry.level}, dosya ${ep.level}`);
 

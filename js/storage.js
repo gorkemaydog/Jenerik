@@ -1,6 +1,6 @@
 // Tarayıcıda en iyi skorları saklar.
 
-const KEY = 'jenerik.results.v2';
+const KEY = 'jenerik.results.v3'; // v3: bölümler 7'ye çıktı ve yeniden numaralandı
 
 function readAll() {
   try {

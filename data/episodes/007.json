@@ -1,0 +1,283 @@
+{
+  "id": "007",
+  "title": "Sinefil",
+  "level": 7,
+  "levelName": "Çok Zor",
+  "description": "Festival salonlarının müdavimlerine: Bergman'dan Bong'a, Lynch'ten Ceylan'a.",
+  "timeLimitSec": 300,
+  "questions": [
+    {
+      "letter": "A",
+      "rule": "starts",
+      "question": "Neo-Tokyo'da Kaneda'nın kırmızı motosikletiyle tanınan, 1988 yapımı anime klasiği.",
+      "answers": [
+        "Akira"
+      ],
+      "film": "Akira (1988)"
+    },
+    {
+      "letter": "B",
+      "rule": "starts",
+      "question": "A Clockwork Orange (Otomatik Portakal) filminde Alex'in tapındığı ve Ludovico tedavisinden sonra dinleyemez hale geldiği besteci.",
+      "answers": [
+        "Beethoven",
+        "Betoven",
+        "Ludwig van Beethoven"
+      ],
+      "film": "A Clockwork Orange (Otomatik Portakal, 1971)"
+    },
+    {
+      "letter": "C",
+      "rule": "starts",
+      "question": "No Country for Old Men (İhtiyarlara Yer Yok) filminde Javier Bardem'in canlandırdığı, basınçlı hava tabancasıyla dolaşan tetikçi: Anton ...",
+      "answers": [
+        "Chigurh",
+        "Anton Chigurh"
+      ],
+      "film": "No Country for Old Men (İhtiyarlara Yer Yok, 2007)"
+    },
+    {
+      "letter": "Ç",
+      "rule": "starts",
+      "question": "Ahmet Kural ile Murat Cemcir'in, düğünlerde çalan iki müzisyeni oynadığı 2011 komedisi.",
+      "answers": [
+        "Çalgı Çengi"
+      ],
+      "film": "Çalgı Çengi (2011)"
+    },
+    {
+      "letter": "D",
+      "rule": "starts",
+      "question": "Hitchcock'un Spellbound filmindeki rüya sahnesini tasarlayan sürrealist ressam.",
+      "answers": [
+        "Dalí",
+        "Dali",
+        "Salvador Dalí"
+      ],
+      "film": "Spellbound (1945)"
+    },
+    {
+      "letter": "E",
+      "rule": "starts",
+      "question": "Brokeback Mountain'da Heath Ledger'ın canlandırdığı, duygularını kelimelere dökemeyen içine kapanık kovboy.",
+      "answers": [
+        "Ennis",
+        "Ennis Del Mar"
+      ],
+      "film": "Brokeback Mountain (Brokeback Dağı, 2005)"
+    },
+    {
+      "letter": "F",
+      "rule": "starts",
+      "question": "La Dolce Vita ve 8½ filmlerinin İtalyan yönetmeni.",
+      "answers": [
+        "Fellini",
+        "Federico Fellini"
+      ],
+      "film": "8½ (1963)"
+    },
+    {
+      "letter": "G",
+      "rule": "starts",
+      "question": "Donnie Darko'da Jake'in ablası Elizabeth'i, gerçek hayatta da ablası olan Maggie ... canlandırır.",
+      "answers": [
+        "Gyllenhaal",
+        "Maggie Gyllenhaal"
+      ],
+      "film": "Donnie Darko (2001)"
+    },
+    {
+      "letter": "H",
+      "rule": "starts",
+      "question": "Eraserhead'de, sürekli ağlayan tuhaf bebeğine bakmak zorunda kalan dik saçlı baş karakter.",
+      "answers": [
+        "Henry",
+        "Henry Spencer"
+      ],
+      "film": "Eraserhead (1977)"
+    },
+    {
+      "letter": "I",
+      "rule": "starts",
+      "question": "Wong Kar-wai'nin, eşlerinin kendilerini birbirleriyle aldattığını fark eden iki Hong Kong'lu komşuyu anlattığı 2000 filmi (İngilizce adı).",
+      "answers": [
+        "In the Mood for Love"
+      ],
+      "film": "In the Mood for Love (Aşk Zamanı, 2000)"
+    },
+    {
+      "letter": "İ",
+      "rule": "starts",
+      "question": "Onur Ünlü'nün, cemaatinden birinin cinayetini çözmeye girişen imam Selman'ı anlattığı 2014 filmi.",
+      "answers": [
+        "İtirazım Var"
+      ],
+      "film": "İtirazım Var (2014)"
+    },
+    {
+      "letter": "J",
+      "rule": "starts",
+      "question": "The Shining (Cinnet) filminde \"Here's Johnny!\" diyerek banyo kapısını baltayla kıran yazarın adı ve soyadı.",
+      "answers": [
+        "Jack Torrance",
+        "Jack"
+      ],
+      "film": "The Shining (Cinnet, 1980)"
+    },
+    {
+      "letter": "K",
+      "rule": "starts",
+      "question": "Blue Velvet (Mavi Kadife) filminde Jeffrey'nin çimenlerin arasında bulduğu ve bütün gizemi başlatan şey.",
+      "answers": [
+        "Kulak",
+        "Kesik kulak",
+        "İnsan kulağı"
+      ],
+      "film": "Blue Velvet (Mavi Kadife, 1986)"
+    },
+    {
+      "letter": "L",
+      "rule": "starts",
+      "question": "Oppenheimer'da atom bombası projesi için New Mexico çölünde sıfırdan kurulan gizli kasaba.",
+      "answers": [
+        "Los Alamos"
+      ],
+      "film": "Oppenheimer (2023)"
+    },
+    {
+      "letter": "M",
+      "rule": "starts",
+      "question": "2001: A Space Odyssey'de uzay mekiğinin istasyona kenetlendiği sahnede çalan Johann Strauss valsi (Türkçe adı).",
+      "answers": [
+        "Mavi Tuna",
+        "Güzel Mavi Tuna"
+      ],
+      "film": "2001: A Space Odyssey (2001: Bir Uzay Destanı, 1968)"
+    },
+    {
+      "letter": "N",
+      "rule": "starts",
+      "question": "Kış Uykusu ile Cannes'da Altın Palmiye kazanan Türk yönetmen.",
+      "answers": [
+        "Nuri Bilge Ceylan",
+        "Nuri Bilge"
+      ],
+      "film": "Kış Uykusu (2014)"
+    },
+    {
+      "letter": "O",
+      "rule": "starts",
+      "question": "Oldboy'da Oh Dae-su nedenini bilmeden kaç yıl boyunca bir otel odasında kilitli tutulur?",
+      "answers": [
+        "On beş",
+        "Onbeş",
+        "On beş yıl"
+      ],
+      "film": "Oldboy (İhtiyar Delikanlı, 2003)"
+    },
+    {
+      "letter": "Ö",
+      "rule": "starts",
+      "question": "Ingmar Bergman'ın The Seventh Seal (Yedinci Mühür) filminde şövalye Antonius Block'un sahilde satranç oynadığı rakip.",
+      "answers": [
+        "Ölüm"
+      ],
+      "film": "The Seventh Seal (Yedinci Mühür, 1957)"
+    },
+    {
+      "letter": "P",
+      "rule": "starts",
+      "question": "Kill Bill: Vol. 2'de Gelin'e dövüş sanatlarını ve \"Beş Noktadan Kalbi Patlatma\" tekniğini öğreten acımasız usta.",
+      "answers": [
+        "Pai Mei"
+      ],
+      "film": "Kill Bill: Vol. 2 (2004)"
+    },
+    {
+      "letter": "R",
+      "rule": "starts",
+      "question": "The Deer Hunter (Avcı) filminde Vietnam'da esir düşen askerlerin zorla oynatıldığı ölümcül oyun.",
+      "answers": [
+        "Rus ruleti"
+      ],
+      "film": "The Deer Hunter (Avcı, 1978)"
+    },
+    {
+      "letter": "S",
+      "rule": "starts",
+      "question": "Mulholland Drive (Mulholland Çıkmazı) filminde Betty ile Rita'nın gece yarısı gittiği, sahnede \"No hay banda\" denen gizemli kulüp.",
+      "answers": [
+        "Silencio",
+        "Club Silencio"
+      ],
+      "film": "Mulholland Drive (Mulholland Çıkmazı, 2001)"
+    },
+    {
+      "letter": "Ş",
+      "rule": "starts",
+      "question": "Rosemary's Baby (Rosemary'nin Bebeği) filminde Rosemary'nin taşıdığı bebeğin gerçek babası.",
+      "answers": [
+        "Şeytan"
+      ],
+      "film": "Rosemary's Baby (Rosemary'nin Bebeği, 1968)"
+    },
+    {
+      "letter": "T",
+      "rule": "starts",
+      "question": "The Prestige'de Angier'in Colorado Springs'te ziyaret ettiği, insan kopyalayan makineyi yapan mucit.",
+      "answers": [
+        "Tesla",
+        "Nikola Tesla"
+      ],
+      "film": "The Prestige (Prestij, 2006)"
+    },
+    {
+      "letter": "U",
+      "rule": "starts",
+      "question": "Clint Eastwood'a En İyi Film ve En İyi Yönetmen Oscar'larını getiren 1992 westerni (İngilizce adı).",
+      "answers": [
+        "Unforgiven"
+      ],
+      "film": "Unforgiven (Affedilmeyen, 1992)"
+    },
+    {
+      "letter": "Ü",
+      "rule": "starts",
+      "question": "Krzysztof Kieślowski'nin Mavi, Beyaz ve Kırmızı filmlerinden oluşan üçlemesinin Türkçe adı.",
+      "answers": [
+        "Üç Renk"
+      ],
+      "film": "Three Colours: Blue (Üç Renk: Mavi, 1993)"
+    },
+    {
+      "letter": "V",
+      "rule": "starts",
+      "question": "Ringu (Halka) filminde izleyeni yedi gün içinde öldüren lanetli nesne.",
+      "answers": [
+        "Videokaset",
+        "Video kaset",
+        "Video kasedi",
+        "Video"
+      ],
+      "film": "Ringu (Halka, 1998)"
+    },
+    {
+      "letter": "Y",
+      "rule": "starts",
+      "question": "Kurosawa'nın, kasabadaki iki düşman çeteyi birbirine kırdıran gezgin samurayı anlattığı ve A Fistful of Dollars'a ilham veren filmi.",
+      "answers": [
+        "Yojimbo"
+      ],
+      "film": "Yojimbo (1961)"
+    },
+    {
+      "letter": "Z",
+      "rule": "starts",
+      "question": "David Fincher'ın, San Francisco'yu korkutan ve gazetelere şifreli mektuplar gönderen gerçek seri katili anlattığı 2007 filmi.",
+      "answers": [
+        "Zodiac"
+      ],
+      "film": "Zodiac (2007)"
+    }
+  ]
+}

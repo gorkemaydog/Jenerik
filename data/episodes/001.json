@@ -1,277 +1,287 @@
 {
   "id": "001",
-  "title": "İlk Gösterim",
+  "title": "Fragman",
   "level": 1,
-  "levelName": "Kolay",
-  "description": "Herkesin izlediği filmler, ama içlerindeki detaylar. Isınma turu.",
+  "levelName": "Çok Kolay",
+  "description": "Isınma turu: çizgi filmler, süper kahramanlar ve herkesin en az bir kez izlediği filmler.",
   "timeLimitSec": 240,
   "questions": [
     {
       "letter": "A",
       "rule": "starts",
-      "question": "The Godfather (Baba) filminde rol vermeyi reddeden yapımcı Woltz, sabah uyandığında yatağında hangi hayvanın kesik başını bulur?",
+      "question": "James Cameron'ın, mavi tenli Na'vi'lerin yaşadığı Pandora gezegeninde geçen dev gişe filmi.",
       "answers": [
-        "At",
-        "At başı",
-        "At kafası"
+        "Avatar"
       ],
-      "film": "The Godfather (Baba, 1972)"
+      "film": "Avatar (2009)"
     },
     {
       "letter": "B",
       "rule": "starts",
-      "question": "Forrest Gump'ın, Vietnam'da kaybettiği arkadaşının hayalini gerçekleştirip kurduğu karides şirketi: \"... Gump\"",
+      "question": "Toy Story'de \"Sonsuzluğa ve ötesine!\" diye bağıran uzay kovboyu oyuncak: ... Lightyear",
       "answers": [
-        "Bubba",
-        "Bubba Gump"
-      ],
-      "film": "Forrest Gump (1994)"
-    },
-    {
-      "letter": "C",
-      "rule": "starts",
-      "question": "Inception (Başlangıç) filminde Leonardo DiCaprio'nun canlandırdığı, insanların rüyalarına sızan hırsızın soyadı.",
-      "answers": [
-        "Cobb",
-        "Dom Cobb"
-      ],
-      "film": "Inception (Başlangıç, 2010)"
-    },
-    {
-      "letter": "Ç",
-      "rule": "starts",
-      "question": "WALL-E'nin çöplerin arasında bulduğu küçük yeşil filizi koruyup sakladığı eski eşya.",
-      "answers": [
-        "Çizme",
-        "Çizmesi"
-      ],
-      "film": "WALL-E (2008)"
-    },
-    {
-      "letter": "D",
-      "rule": "starts",
-      "question": "Harry Potter'ın Hogwarts Ekspresi'ne binmek için King's Cross'ta duvarın içinden geçerek ulaştığı peronun numarası.",
-      "answers": [
-        "Dokuz üç çeyrek",
-        "Dokuz ve üç çeyrek"
-      ],
-      "film": "Harry Potter and the Philosopher's Stone (Harry Potter ve Felsefe Taşı, 2001)"
-    },
-    {
-      "letter": "E",
-      "rule": "starts",
-      "question": "Baran'ın 35 yıl hapis yattıktan sonra köyünden İstanbul'a, intikam ve aşk peşine geldiği Yavuz Turgul filmi.",
-      "answers": [
-        "Eşkıya"
-      ],
-      "film": "Eşkıya (1996)"
-    },
-    {
-      "letter": "F",
-      "rule": "starts",
-      "question": "Coen kardeşlerin, hamile polis şefi Marge Gunderson'ın karlı Minnesota'da bir fidye işini çözdüğü filmi.",
-      "answers": [
-        "Fargo"
-      ],
-      "film": "Fargo (1996)"
-    },
-    {
-      "letter": "G",
-      "rule": "starts",
-      "question": "Bond filmlerinden hangisinde bir kadın, tüm vücudu altınla boyanmış halde otel yatağında ölü bulunur?",
-      "answers": [
-        "Goldfinger"
-      ],
-      "film": "Goldfinger (1964)"
-    },
-    {
-      "letter": "H",
-      "rule": "starts",
-      "question": "The Lion King (Aslan Kral) filminde Timon ile Pumbaa'nın Simba'ya öğrettiği \"dertsiz yaşa\" felsefesi.",
-      "answers": [
-        "Hakuna Matata"
-      ],
-      "film": "The Lion King (Aslan Kral, 1994)"
-    },
-    {
-      "letter": "I",
-      "rule": "starts",
-      "question": "Bir gezegende geçirilen her saatin Dünya'da yedi yıla denk geldiği, Matthew McConaughey'li Christopher Nolan filmi (İngilizce adı).",
-      "answers": [
-        "Interstellar"
-      ],
-      "film": "Interstellar (Yıldızlararası, 2014)"
-    },
-    {
-      "letter": "İ",
-      "rule": "starts",
-      "question": "Skyfall'da Bond'un, M'yi korumak için götürdüğü ve çocukluğunun geçtiği malikânenin bulunduğu ülke.",
-      "answers": [
-        "İskoçya"
-      ],
-      "film": "Skyfall (2012)"
-    },
-    {
-      "letter": "J",
-      "rule": "starts",
-      "question": "Şef Brody'nin köpekbalığını ilk kez gördükten sonra \"Daha büyük bir tekneye ihtiyacımız olacak\" dediği Spielberg filmi.",
-      "answers": [
-        "Jaws"
-      ],
-      "film": "Jaws (1975)"
-    },
-    {
-      "letter": "K",
-      "rule": "starts",
-      "question": "Jurassic Park'ta dinozor DNA'sı, milyonlarca yıl boyunca neyin içinde hapsolmuş sivrisineklerden elde edilir?",
-      "answers": [
-        "Kehribar"
-      ],
-      "film": "Jurassic Park (1993)"
-    },
-    {
-      "letter": "L",
-      "rule": "starts",
-      "question": "Ratatouille'da fare Remy'nin, şapkasının altına saklanıp saçlarını çekerek yönettiği beceriksiz çırak.",
-      "answers": [
-        "Linguini",
-        "Alfredo Linguini"
-      ],
-      "film": "Ratatouille (2007)"
-    },
-    {
-      "letter": "M",
-      "rule": "starts",
-      "question": "Hababam Sınıfı'nda Münir Özkul'un canlandırdığı, sınıfın yaramazlarını sonunda kazanan sert ama şefkatli müdür yardımcısı.",
-      "answers": [
-        "Mahmut Hoca",
-        "Mahmut"
-      ],
-      "film": "Hababam Sınıfı (1975)"
-    },
-    {
-      "letter": "N",
-      "rule": "starts",
-      "question": "The Notebook (Not Defteri) filminde Ryan Gosling'in canlandırdığı, Allie için eski bir evi tek başına restore eden genç.",
-      "answers": [
-        "Noah",
-        "Noah Calhoun"
-      ],
-      "film": "The Notebook (Not Defteri, 2004)"
-    },
-    {
-      "letter": "O",
-      "rule": "starts",
-      "question": "Titanic'te yaşlı Rose'un yıllarca sakladığı ve filmin sonunda okyanusa attığı mavi elmas kolyenin adı (Türkçe).",
-      "answers": [
-        "Okyanusun Kalbi"
-      ],
-      "film": "Titanic (1997)"
-    },
-    {
-      "letter": "Ö",
-      "rule": "starts",
-      "question": "Braveheart (Cesur Yürek) filminin sonunda William Wallace'ın idam edilirken haykırdığı son kelime (Türkçe).",
-      "answers": [
-        "Özgürlük"
-      ],
-      "film": "Braveheart (Cesur Yürek, 1995)"
-    },
-    {
-      "letter": "P",
-      "rule": "starts",
-      "question": "Notting Hill'de William, sokakta çarpıştığı ünlü oyuncu Anna Scott'un üstüne ne döker?",
-      "answers": [
-        "Portakal suyu"
-      ],
-      "film": "Notting Hill (1999)"
-    },
-    {
-      "letter": "R",
-      "rule": "starts",
-      "question": "Casablanca (Kazablanka) filminde Humphrey Bogart'ın canlandırdığı, \"Café Américain\"in sahibi.",
-      "answers": [
-        "Rick",
-        "Rick Blaine"
-      ],
-      "film": "Casablanca (Kazablanka, 1942)"
-    },
-    {
-      "letter": "S",
-      "rule": "starts",
-      "question": "Shrek'e göre devler neye benzer, çünkü onların da katmanları vardır?",
-      "answers": [
-        "Soğan"
-      ],
-      "film": "Shrek (2001)"
-    },
-    {
-      "letter": "Ş",
-      "rule": "starts",
-      "question": "Groundhog Day (Bugün Aslında Dündü) filminde Phil'in her sabah tekrar tekrar uyandığı gün hangi ayın ikinci günüdür?",
-      "answers": [
-        "Şubat"
-      ],
-      "film": "Groundhog Day (Bugün Aslında Dündü, 1993)"
-    },
-    {
-      "letter": "T",
-      "rule": "starts",
-      "question": "The Wizard of Oz (Oz Büyücüsü) filminde Dorothy'nin kasırgayla birlikte Oz'a sürüklenen küçük köpeği.",
-      "answers": [
-        "Toto"
-      ],
-      "film": "The Wizard of Oz (Oz Büyücüsü, 1939)"
-    },
-    {
-      "letter": "U",
-      "rule": "starts",
-      "question": "Toy Story (Oyuncak Hikâyesi) filminde Buzz Lightyear başta kendini oyuncak değil, gerçek bir \"... korucusu\" sanır.",
-      "answers": [
-        "Uzay korucusu",
-        "Uzay"
+        "Buzz",
+        "Buzz Lightyear",
+        "Buzz Işıkyılı"
       ],
       "film": "Toy Story (Oyuncak Hikâyesi, 1995)"
     },
     {
+      "letter": "C",
+      "rule": "starts",
+      "question": "Willy Wonka'nın çikolata fabrikasına girmeyi sağlayan altın bileti bulan yoksul ama iyi kalpli çocuk.",
+      "answers": [
+        "Charlie",
+        "Charlie Bucket"
+      ],
+      "film": "Charlie and the Chocolate Factory (Charlie'nin Çikolata Fabrikası, 2005)"
+    },
+    {
+      "letter": "Ç",
+      "rule": "starts",
+      "question": "Timothée Chalamet'li Dune filminin Türkçe adı: \"Dune: ... Gezegeni\"",
+      "answers": [
+        "Çöl",
+        "Çöl Gezegeni"
+      ],
+      "film": "Dune (Dune: Çöl Gezegeni, 2021)"
+    },
+    {
+      "letter": "D",
+      "rule": "starts",
+      "question": "Kötü kalpli Cruella'nın kürkünü yapmak istediği, beyaz üstüne siyah benekli köpeklerin ırkı.",
+      "answers": [
+        "Dalmaçyalı",
+        "Dalmaçyalılar",
+        "Dalmaçya"
+      ],
+      "film": "101 Dalmatians (101 Dalmaçyalı, 1961)"
+    },
+    {
+      "letter": "E",
+      "rule": "starts",
+      "question": "Spielberg'in, bisikletiyle Ay'ın önünden uçan çocuk ve evini özleyen küçük uzaylı dostunun filmi.",
+      "answers": [
+        "E.T.",
+        "ET",
+        "E.T"
+      ],
+      "film": "E.T. the Extra-Terrestrial (E.T., 1982)"
+    },
+    {
+      "letter": "F",
+      "rule": "starts",
+      "question": "Shrek'in kurtarmaya gittiği ve sonunda âşık olduğu prenses.",
+      "answers": [
+        "Fiona",
+        "Prenses Fiona"
+      ],
+      "film": "Shrek (2001)"
+    },
+    {
+      "letter": "G",
+      "rule": "starts",
+      "question": "Cem Yılmaz'ın, uzaylılar tarafından kaçırılan halı satıcısı Arif'i oynadığı bilim kurgu komedisi.",
+      "answers": [
+        "GORA",
+        "G.O.R.A."
+      ],
+      "film": "G.O.R.A. (2004)"
+    },
+    {
+      "letter": "H",
+      "rule": "starts",
+      "question": "Bruce Banner sinirlendiğinde dönüştüğü, kocaman yeşil Avengers kahramanı.",
+      "answers": [
+        "Hulk"
+      ],
+      "film": "The Avengers (Yenilmezler, 2012)"
+    },
+    {
+      "letter": "I",
+      "rule": "starts",
+      "question": "Robert Downey Jr.'ın kırmızı-altın zırhlı süper kahramanı Tony Stark'ın İngilizce kahraman adı.",
+      "answers": [
+        "Iron Man",
+        "Ironman"
+      ],
+      "film": "Iron Man (Demir Adam, 2008)"
+    },
+    {
+      "letter": "İ",
+      "rule": "starts",
+      "question": "Hababam Sınıfı'nda Kemal Sunal'ın canlandırdığı, sınıfın en tembel ve en sevimli öğrencisi.",
+      "answers": [
+        "İnek Şaban",
+        "İnek"
+      ],
+      "film": "Hababam Sınıfı (1975)"
+    },
+    {
+      "letter": "J",
+      "rule": "starts",
+      "question": "Batman'in yeşil saçlı, kahkahası hiç dinmeyen baş düşmanı; Joaquin Phoenix ona kendi filmini kazandırdı.",
+      "answers": [
+        "Joker",
+        "Joker Arthur Fleck"
+      ],
+      "film": "Joker (2019)"
+    },
+    {
+      "letter": "K",
+      "rule": "starts",
+      "question": "New York'ta Empire State Binası'na tırmanan dev goril.",
+      "answers": [
+        "King Kong",
+        "Kong"
+      ],
+      "film": "King Kong (2005)"
+    },
+    {
+      "letter": "L",
+      "rule": "starts",
+      "question": "Yüzüklerin Efendisi'nde Orlando Bloom'un canlandırdığı, oku hiç ıskalamayan sarışın elf.",
+      "answers": [
+        "Legolas"
+      ],
+      "film": "The Lord of the Rings: The Fellowship of the Ring (Yüzüklerin Efendisi: Yüzük Kardeşliği, 2001)"
+    },
+    {
+      "letter": "M",
+      "rule": "starts",
+      "question": "Çılgın Hırsız Gru'nun, muz düşkünü küçük sarı yardımcıları.",
+      "answers": [
+        "Minyonlar",
+        "Minyon",
+        "Minions",
+        "Minion"
+      ],
+      "film": "Despicable Me (Çılgın Hırsız, 2010)"
+    },
+    {
+      "letter": "N",
+      "rule": "starts",
+      "question": "Babası Marlin'in okyanusun öbür ucuna kadar aradığı küçük palyaço balığı.",
+      "answers": [
+        "Nemo"
+      ],
+      "film": "Finding Nemo (Kayıp Balık Nemo, 2003)"
+    },
+    {
+      "letter": "O",
+      "rule": "starts",
+      "question": "Karlar Ülkesi'nde yazı ve sıcak sarılmaları çok seven, burnu havuçtan kardan adam.",
+      "answers": [
+        "Olaf"
+      ],
+      "film": "Frozen (Karlar Ülkesi, 2013)"
+    },
+    {
+      "letter": "Ö",
+      "rule": "starts",
+      "question": "Coco'da küçük Miguel'in, iskeletlerin yaşadığı rengârenk dünyaya verilen ad: ... Diyarı",
+      "answers": [
+        "Ölüler Diyarı",
+        "Ölüler",
+        "Ölüler Ülkesi"
+      ],
+      "film": "Coco (Koko, 2017)"
+    },
+    {
+      "letter": "P",
+      "rule": "starts",
+      "question": "Erişteci babasının dükkânından çıkıp Ejderha Savaşçısı olan, kung fu delisi panda.",
+      "answers": [
+        "Po"
+      ],
+      "film": "Kung Fu Panda (2008)"
+    },
+    {
+      "letter": "R",
+      "rule": "starts",
+      "question": "Şahan Gökbakar'ın canlandırdığı, kaba saba ama sevimli, eşofmanlı mahalle adamı.",
+      "answers": [
+        "Recep İvedik",
+        "Recep"
+      ],
+      "film": "Recep İvedik (2008)"
+    },
+    {
+      "letter": "S",
+      "rule": "starts",
+      "question": "Aslan Kral'da Mufasa'nın tahtın varisi olan yavru aslan.",
+      "answers": [
+        "Simba"
+      ],
+      "film": "The Lion King (Aslan Kral, 1994)"
+    },
+    {
+      "letter": "Ş",
+      "rule": "starts",
+      "question": "Arabalar filminin 95 numaralı kırmızı yarış arabası: ... McQueen",
+      "answers": [
+        "Şimşek",
+        "Şimşek McQueen"
+      ],
+      "film": "Cars (Arabalar, 2006)"
+    },
+    {
+      "letter": "T",
+      "rule": "starts",
+      "question": "1912'de bir buzdağına çarparak batan ve Jack ile Rose'un aşkına sahne olan dev transatlantik.",
+      "answers": [
+        "Titanic",
+        "Titanik"
+      ],
+      "film": "Titanic (1997)"
+    },
+    {
+      "letter": "U",
+      "rule": "starts",
+      "question": "Alaaddin'in Yasemin'i alıp \"Bambaşka bir dünya\"ya götürdüğü sihirli taşıt.",
+      "answers": [
+        "Uçan halı",
+        "Uçan"
+      ],
+      "film": "Aladdin (Alaaddin, 1992)"
+    },
+    {
       "letter": "Ü",
       "rule": "starts",
-      "question": "The Shining (Cinnet) filminde küçük Danny'nin, Overlook Oteli'nin boş koridorlarında dolaştığı araç.",
+      "question": "Ters Yüz'de Riley'nin kafasındaki mavi renkli, hep ağlamaklı duygu.",
       "answers": [
-        "Üç tekerlekli bisiklet",
-        "Üç teker",
-        "Üç tekerlekli"
+        "Üzüntü"
       ],
-      "film": "The Shining (Cinnet, 1980)"
+      "film": "Inside Out (Ters Yüz, 2015)"
     },
     {
       "letter": "V",
       "rule": "starts",
-      "question": "Roman Holiday (Roma Tatili) filminde Audrey Hepburn ile Gregory Peck'in Roma sokaklarında gezdiği scooter markası.",
+      "question": "Harry Potter'ın \"adı anılmaması gereken\", burnu olmayan baş düşmanı.",
       "answers": [
-        "Vespa"
+        "Voldemort",
+        "Lord Voldemort"
       ],
-      "film": "Roman Holiday (Roma Tatili, 1953)"
+      "film": "Harry Potter and the Philosopher's Stone (Harry Potter ve Felsefe Taşı, 2001)"
     },
     {
       "letter": "Y",
       "rule": "starts",
-      "question": "Rocky'nin sabah koşusuna çıkmadan önce bardağa kırıp çiğ çiğ içtiği şey.",
+      "question": "Star Wars'un cümleleri tersten kuran, küçük, yeşil ve 900 yaşındaki Jedi ustası.",
       "answers": [
-        "Yumurta"
+        "Yoda",
+        "Usta Yoda"
       ],
-      "film": "Rocky (1976)"
+      "film": "Star Wars: The Empire Strikes Back (Yıldız Savaşları: İmparatorun Saldırısı, 1980)"
     },
     {
       "letter": "Z",
       "rule": "starts",
-      "question": "Train to Busan (Busan'a Son Tren) filminde Seul'den Busan'a giden trenin yolcularını kimler tehdit eder?",
+      "question": "Siyah maskesi ve pelerinini takıp kılıcıyla her yere \"Z\" harfi çizen kahraman.",
       "answers": [
-        "Zombi",
-        "Zombiler",
-        "Zombie"
+        "Zorro"
       ],
-      "film": "Train to Busan (Busan'a Son Tren, 2016)"
+      "film": "The Mask of Zorro (Zorro'nun Maskesi, 1998)"
     }
   ]
 }

@@ -281,10 +281,13 @@ body.home { display: flex; flex-direction: column; }
   box-shadow: var(--shadow);
   transition: transform .12s ease, box-shadow .12s ease;
 }
-.ticket.level-2 { --stub: var(--orange); }
-.ticket.level-3 { --stub: var(--red); }
-.ticket.level-4 { --stub: #7a3fa0; }
-.ticket.level-5 { --stub: var(--ink); }
+.ticket.level-1 { --stub: var(--green); }
+.ticket.level-2 { --stub: var(--mustard); }
+.ticket.level-3 { --stub: var(--orange); }
+.ticket.level-4 { --stub: var(--red); }
+.ticket.level-5 { --stub: var(--blue); }
+.ticket.level-6 { --stub: #7a3fa0; }
+.ticket.level-7 { --stub: var(--ink); }
 .ticket:hover { transform: translate(-3px, -3px) rotate(-.6deg); box-shadow: 9px 9px 0 var(--ink); }
 /* bilet çentikleri */
 .ticket::before, .ticket::after {
@@ -302,6 +305,7 @@ body.home { display: flex; flex-direction: column; }
 .ticket strong { font: 400 1.75rem/1.1 var(--display); }
 .ticket small { color: var(--muted); line-height: 1.4; }
 .level { font-weight: 800; color: var(--red); letter-spacing: .05em; margin-top: .2rem; }
+.level .stars { display: block; font-size: .85rem; letter-spacing: .12em; margin-bottom: .1rem; }
 .ep-best { margin-top: .4rem; padding-top: .55rem; border-top: 2px dotted var(--ink); font-size: .85rem; color: var(--muted); }
 .ep-best.played { color: var(--green); font-weight: 800; }
 .ticket-stub {
@@ -311,7 +315,7 @@ body.home { display: flex; flex-direction: column; }
   background: var(--stub);
   border-radius: 0 3px 3px 0;
 }
-.ticket.level-3 .ticket-stub, .ticket.level-4 .ticket-stub, .ticket.level-5 .ticket-stub { color: var(--paper-light); }
+.ticket.level-1 .ticket-stub, .ticket.level-4 .ticket-stub, .ticket.level-5 .ticket-stub, .ticket.level-6 .ticket-stub, .ticket.level-7 .ticket-stub { color: var(--paper-light); }
 .ticket-stub span { font: 800 .7rem var(--body); letter-spacing: .2em; text-transform: uppercase; writing-mode: vertical-rl; transform: rotate(180deg); }
 .ticket-stub b { font: 400 2.4rem var(--display); }
 

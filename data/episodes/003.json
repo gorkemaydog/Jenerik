@@ -1,278 +1,277 @@
 {
   "id": "003",
-  "title": "Gala Gecesi",
+  "title": "İlk Gösterim",
   "level": 3,
-  "levelName": "Orta",
-  "description": "Kubrick, Hitchcock, Kurosawa, Ghibli ve Yeşilçam. Artık ısınma yok.",
+  "levelName": "Kolay-Orta",
+  "description": "Filmleri biliyorsun, peki ayrıntıları? Bilinen klasiklerin bilinmeyen anları.",
   "timeLimitSec": 240,
   "questions": [
     {
       "letter": "A",
       "rule": "starts",
-      "question": "Princess Mononoke (Prenses Mononoke) filminde, lanetlenen koluyla çaresini bulmak için batıya yolculuğa çıkan genç savaşçı.",
+      "question": "The Godfather (Baba) filminde rol vermeyi reddeden yapımcı Woltz, sabah uyandığında yatağında hangi hayvanın kesik başını bulur?",
       "answers": [
-        "Ashitaka"
+        "At",
+        "At başı",
+        "At kafası"
       ],
-      "film": "Princess Mononoke (Prenses Mononoke, 1997)"
+      "film": "The Godfather (Baba, 1972)"
     },
     {
       "letter": "B",
       "rule": "starts",
-      "question": "Psycho (Sapık) filminde Marion Crane'in yağmurlu bir gecede konakladığı, Norman'ın işlettiği motelin adı.",
+      "question": "Forrest Gump'ın, Vietnam'da kaybettiği arkadaşının hayalini gerçekleştirip kurduğu karides şirketi: \"... Gump\"",
       "answers": [
-        "Bates",
-        "Bates Motel"
+        "Bubba",
+        "Bubba Gump"
       ],
-      "film": "Psycho (Sapık, 1960)"
+      "film": "Forrest Gump (1994)"
     },
     {
       "letter": "C",
       "rule": "starts",
-      "question": "Hannibal Lecter'ın bir sayım memurunun ciğerini bakla ve hangi İtalyan şarabıyla yediğini anlattığı meşhur replik?",
+      "question": "Inception (Başlangıç) filminde Leonardo DiCaprio'nun canlandırdığı, insanların rüyalarına sızan hırsızın soyadı.",
       "answers": [
-        "Chianti"
-      ],
-      "film": "The Silence of the Lambs (Kuzuların Sessizliği, 1991)"
-    },
-    {
-      "letter": "Ç",
-      "rule": "starts",
-      "question": "Şener Şen ile İlyas Salman'ın başrolü paylaştığı, Sinan Çetin'in 1982 komedisi: \"... Abbas\"",
-      "answers": [
-        "Çiçek",
-        "Çiçek Abbas"
-      ],
-      "film": "Çiçek Abbas (1982)"
-    },
-    {
-      "letter": "D",
-      "rule": "starts",
-      "question": "Cüneyt Arkın'ın, Star Wars görüntülerini izinsiz kullanmasıyla \"Türk Star Wars'ı\" diye anılan 1982 filmi.",
-      "answers": [
-        "Dünyayı Kurtaran Adam"
-      ],
-      "film": "Dünyayı Kurtaran Adam (1982)"
-    },
-    {
-      "letter": "E",
-      "rule": "starts",
-      "question": "Inception'da ekibin rüyadan uyanma vaktinin geldiğini anlamak için dinlediği \"Non, je ne regrette rien\" şarkısının sahibi.",
-      "answers": [
-        "Edith Piaf"
+        "Cobb",
+        "Dom Cobb"
       ],
       "film": "Inception (Başlangıç, 2010)"
     },
     {
+      "letter": "Ç",
+      "rule": "starts",
+      "question": "WALL-E'nin çöplerin arasında bulduğu küçük yeşil filizi koruyup sakladığı eski eşya.",
+      "answers": [
+        "Çizme",
+        "Çizmesi"
+      ],
+      "film": "WALL-E (2008)"
+    },
+    {
+      "letter": "D",
+      "rule": "starts",
+      "question": "Harry Potter'ın Hogwarts Ekspresi'ne binmek için King's Cross'ta duvarın içinden geçerek ulaştığı peronun numarası.",
+      "answers": [
+        "Dokuz üç çeyrek",
+        "Dokuz ve üç çeyrek"
+      ],
+      "film": "Harry Potter and the Philosopher's Stone (Harry Potter ve Felsefe Taşı, 2001)"
+    },
+    {
+      "letter": "E",
+      "rule": "starts",
+      "question": "Baran'ın 35 yıl hapis yattıktan sonra köyünden İstanbul'a, intikam ve aşk peşine geldiği Yavuz Turgul filmi.",
+      "answers": [
+        "Eşkıya"
+      ],
+      "film": "Eşkıya (1996)"
+    },
+    {
       "letter": "F",
       "rule": "starts",
-      "question": "Kubrick'in son filmi Eyes Wide Shut'ta Bill'in maskeli gizli partiye girmek için söylediği şifre.",
+      "question": "Coen kardeşlerin, hamile polis şefi Marge Gunderson'ın karlı Minnesota'da bir fidye işini çözdüğü filmi.",
       "answers": [
-        "Fidelio"
+        "Fargo"
       ],
-      "film": "Eyes Wide Shut (Gözü Tamamen Kapalı, 1999)"
+      "film": "Fargo (1996)"
     },
     {
       "letter": "G",
       "rule": "starts",
-      "question": "Brokeback Mountain'ın finalinde Ennis, Jack'in eski odasındaki dolapta iç içe asılmış ne bulur?",
+      "question": "Bond filmlerinden hangisinde bir kadın, tüm vücudu altınla boyanmış halde otel yatağında ölü bulunur?",
       "answers": [
-        "Gömlek",
-        "Gömlekler",
-        "İki gömlek"
+        "Goldfinger"
       ],
-      "film": "Brokeback Mountain (Brokeback Dağı, 2005)"
+      "film": "Goldfinger (1964)"
     },
     {
       "letter": "H",
       "rule": "starts",
-      "question": "Pulp Fiction'da Jules'un birini vurmadan önce okuduğu İncil pasajı: \"... 25:17\"",
+      "question": "The Lion King (Aslan Kral) filminde Timon ile Pumbaa'nın Simba'ya öğrettiği \"dertsiz yaşa\" felsefesi.",
       "answers": [
-        "Hezekiel",
-        "Hezekiel 25:17"
+        "Hakuna Matata"
       ],
-      "film": "Pulp Fiction (Ucuz Roman, 1994)"
+      "film": "The Lion King (Aslan Kral, 1994)"
     },
     {
       "letter": "I",
       "rule": "starts",
-      "question": "(500) Days of Summer'da Tom ile Summer'ın evcilik oynayıp \"Bu bizim mutfağımız\" diye gezdiği mobilya mağazası.",
+      "question": "Bir gezegende geçirilen her saatin Dünya'da yedi yıla denk geldiği, Matthew McConaughey'li Christopher Nolan filmi (İngilizce adı).",
       "answers": [
-        "IKEA"
+        "Interstellar"
       ],
-      "film": "(500) Days of Summer (Aşkın 500 Günü, 2009)"
+      "film": "Interstellar (Yıldızlararası, 2014)"
     },
     {
       "letter": "İ",
       "rule": "starts",
-      "question": "The Prestige (Prestij) filminde sihirbaz Borden'ın \"Taşınan Adam\" numarasının ardındaki büyük sır: aslında bir ... kardeşi vardır.",
+      "question": "Skyfall'da Bond'un, M'yi korumak için götürdüğü ve çocukluğunun geçtiği malikânenin bulunduğu ülke.",
       "answers": [
-        "İkiz"
+        "İskoçya"
       ],
-      "film": "The Prestige (Prestij, 2006)"
+      "film": "Skyfall (2012)"
     },
     {
       "letter": "J",
       "rule": "starts",
-      "question": "David Lynch'in The Elephant Man (Fil Adam) filminde, Londra'da gösteri ucubesi olarak sergilenen kahramanın adı.",
+      "question": "Şef Brody'nin köpekbalığını ilk kez gördükten sonra \"Daha büyük bir tekneye ihtiyacımız olacak\" dediği Spielberg filmi.",
       "answers": [
-        "John Merrick",
-        "John"
+        "Jaws"
       ],
-      "film": "The Elephant Man (Fil Adam, 1980)"
+      "film": "Jaws (1975)"
     },
     {
       "letter": "K",
       "rule": "starts",
-      "question": "Citizen Kane'in son sahnesinde ortaya çıkan \"Rosebud\" aslında neyin üzerindeki yazıdır?",
+      "question": "Jurassic Park'ta dinozor DNA'sı, milyonlarca yıl boyunca neyin içinde hapsolmuş sivrisineklerden elde edilir?",
       "answers": [
-        "Kızak"
+        "Kehribar"
       ],
-      "film": "Citizen Kane (Yurttaş Kane, 1941)"
+      "film": "Jurassic Park (1993)"
     },
     {
       "letter": "L",
       "rule": "starts",
-      "question": "A Clockwork Orange (Otomatik Portakal) filminde Alex'i, gözleri zorla açık tutularak şiddet görüntüleri izletilerek \"iyileştiren\" yöntem.",
+      "question": "Ratatouille'da fare Remy'nin, şapkasının altına saklanıp saçlarını çekerek yönettiği beceriksiz çırak.",
       "answers": [
-        "Ludovico",
-        "Ludovico tekniği"
+        "Linguini",
+        "Alfredo Linguini"
       ],
-      "film": "A Clockwork Orange (Otomatik Portakal, 1971)"
+      "film": "Ratatouille (2007)"
     },
     {
       "letter": "M",
       "rule": "starts",
-      "question": "Crazy Rich Asians (Çılgın Zengin Asyalılar) filminin doruk noktasında Rachel'ın Eleanor'a karşı oynadığı ve bir taşı bilerek bıraktığı masa oyunu.",
+      "question": "Hababam Sınıfı'nda Münir Özkul'un canlandırdığı, sınıfın yaramazlarını sonunda kazanan sert ama şefkatli müdür yardımcısı.",
       "answers": [
-        "Mahjong",
-        "Mahjongg"
+        "Mahmut Hoca",
+        "Mahmut"
       ],
-      "film": "Crazy Rich Asians (Çılgın Zengin Asyalılar, 2018)"
+      "film": "Hababam Sınıfı (1975)"
     },
     {
       "letter": "N",
       "rule": "starts",
-      "question": "Ertem Eğilmez'in, Adile Naşit ile Münir Özkul'lu 1978 aile komedisi: \"... Günler\"",
+      "question": "The Notebook (Not Defteri) filminde Ryan Gosling'in canlandırdığı, Allie için eski bir evi tek başına restore eden genç.",
       "answers": [
-        "Neşeli",
-        "Neşeli Günler"
+        "Noah",
+        "Noah Calhoun"
       ],
-      "film": "Neşeli Günler (1978)"
+      "film": "The Notebook (Not Defteri, 2004)"
     },
     {
       "letter": "O",
       "rule": "starts",
-      "question": "Saving Private Ryan (Er Ryan'ı Kurtarmak) filminin unutulmaz açılış sahnesinde Amerikan askerlerinin çıkarma yaptığı plaj.",
+      "question": "Titanic'te yaşlı Rose'un yıllarca sakladığı ve filmin sonunda okyanusa attığı mavi elmas kolyenin adı (Türkçe).",
       "answers": [
-        "Omaha"
+        "Okyanusun Kalbi"
       ],
-      "film": "Saving Private Ryan (Er Ryan'ı Kurtarmak, 1998)"
+      "film": "Titanic (1997)"
     },
     {
       "letter": "Ö",
       "rule": "starts",
-      "question": "Denis Villeneuve'ün Enemy (Düşman) filminde Jake Gyllenhaal'ın odaya girdiğinde karşılaştığı, filmi bitiren dev yaratık.",
+      "question": "Braveheart (Cesur Yürek) filminin sonunda William Wallace'ın idam edilirken haykırdığı son kelime (Türkçe).",
       "answers": [
-        "Örümcek"
+        "Özgürlük"
       ],
-      "film": "Enemy (Düşman, 2013)"
+      "film": "Braveheart (Cesur Yürek, 1995)"
     },
     {
       "letter": "P",
       "rule": "starts",
-      "question": "Full Metal Jacket'te Çavuş Hartman'ın acımasızca \"Gomer ...\" diye lakap taktığı er.",
+      "question": "Notting Hill'de William, sokakta çarpıştığı ünlü oyuncu Anna Scott'un üstüne ne döker?",
       "answers": [
-        "Pyle",
-        "Gomer Pyle"
+        "Portakal suyu"
       ],
-      "film": "Full Metal Jacket (1987)"
+      "film": "Notting Hill (1999)"
     },
     {
       "letter": "R",
       "rule": "starts",
-      "question": "Kurosawa'nın, bir cinayeti birbiriyle çelişen tanık anlatımlarıyla anlatan 1950 filmi.",
+      "question": "Casablanca (Kazablanka) filminde Humphrey Bogart'ın canlandırdığı, \"Café Américain\"in sahibi.",
       "answers": [
-        "Rashomon",
-        "Raşomon"
+        "Rick",
+        "Rick Blaine"
       ],
-      "film": "Rashomon (Raşomon, 1950)"
+      "film": "Casablanca (Kazablanka, 1942)"
     },
     {
       "letter": "S",
       "rule": "starts",
-      "question": "The Truman Show'da Truman'ın, aslında dev bir stüdyo olduğunu bilmeden yaşadığı kasabanın adı.",
+      "question": "Shrek'e göre devler neye benzer, çünkü onların da katmanları vardır?",
       "answers": [
-        "Seahaven"
+        "Soğan"
       ],
-      "film": "The Truman Show (Truman Show, 1998)"
+      "film": "Shrek (2001)"
     },
     {
       "letter": "Ş",
       "rule": "starts",
-      "question": "Grave of the Fireflies (Ateş Böceklerinin Mezarı) filminde küçük Setsuko'nun teneke kutusundan çıkıp ağzına attığı şey.",
+      "question": "Groundhog Day (Bugün Aslında Dündü) filminde Phil'in her sabah tekrar tekrar uyandığı gün hangi ayın ikinci günüdür?",
       "answers": [
-        "Şeker",
-        "Meyve şekeri",
-        "Şekerleme"
+        "Şubat"
       ],
-      "film": "Grave of the Fireflies (Ateş Böceklerinin Mezarı, 1988)"
+      "film": "Groundhog Day (Bugün Aslında Dündü, 1993)"
     },
     {
       "letter": "T",
       "rule": "starts",
-      "question": "Life Is Beautiful (Hayat Güzeldir) filminde Guido, oğluna kamptaki \"oyunun\" büyük ödülünün gerçek bir ... olduğunu söyler.",
+      "question": "The Wizard of Oz (Oz Büyücüsü) filminde Dorothy'nin kasırgayla birlikte Oz'a sürüklenen küçük köpeği.",
       "answers": [
-        "Tank"
+        "Toto"
       ],
-      "film": "Life Is Beautiful (Hayat Güzeldir, 1997)"
+      "film": "The Wizard of Oz (Oz Büyücüsü, 1939)"
     },
     {
       "letter": "U",
       "rule": "starts",
-      "question": "The Little Mermaid (Küçük Deniz Kızı) filminde Ariel'e bacak karşılığında sesini aldıran deniz cadısı.",
+      "question": "Toy Story (Oyuncak Hikâyesi) filminde Buzz Lightyear başta kendini oyuncak değil, gerçek bir \"... korucusu\" sanır.",
       "answers": [
-        "Ursula"
+        "Uzay korucusu",
+        "Uzay"
       ],
-      "film": "The Little Mermaid (Küçük Deniz Kızı, 1989)"
+      "film": "Toy Story (Oyuncak Hikâyesi, 1995)"
     },
     {
       "letter": "Ü",
       "rule": "starts",
-      "question": "Nuri Bilge Ceylan'a Cannes'da En İyi Yönetmen ödülünü getiren 2008 filmi.",
+      "question": "The Shining (Cinnet) filminde küçük Danny'nin, Overlook Oteli'nin boş koridorlarında dolaştığı araç.",
       "answers": [
-        "Üç Maymun"
+        "Üç tekerlekli bisiklet",
+        "Üç teker",
+        "Üç tekerlekli"
       ],
-      "film": "Üç Maymun (2008)"
+      "film": "The Shining (Cinnet, 1980)"
     },
     {
       "letter": "V",
       "rule": "starts",
-      "question": "Hitchcock'un, yükseklik korkusu yüzünden polislikten ayrılan dedektif Scottie'yi anlatan filmi (İngilizce adı).",
+      "question": "Roman Holiday (Roma Tatili) filminde Audrey Hepburn ile Gregory Peck'in Roma sokaklarında gezdiği scooter markası.",
       "answers": [
-        "Vertigo"
+        "Vespa"
       ],
-      "film": "Vertigo (1958)"
+      "film": "Roman Holiday (Roma Tatili, 1953)"
     },
     {
       "letter": "Y",
       "rule": "starts",
-      "question": "No Country for Old Men (İhtiyarlara Yer Yok) filminde Anton Chigurh, benzin istasyonundaki adamın kaderini neyle belirler?",
+      "question": "Rocky'nin sabah koşusuna çıkmadan önce bardağa kırıp çiğ çiğ içtiği şey.",
       "answers": [
-        "Yazı tura",
-        "Yazı-tura",
-        "Yazı mı tura mı"
+        "Yumurta"
       ],
-      "film": "No Country for Old Men (İhtiyarlara Yer Yok, 2007)"
+      "film": "Rocky (1976)"
     },
     {
       "letter": "Z",
       "rule": "starts",
-      "question": "The Grand Budapest Hotel (Büyük Budapeşte Oteli) filminde Monsieur Gustave'ın yanında işe başlayan ve yıllar sonra otelin sahibi olan lobi çocuğu.",
+      "question": "Train to Busan (Busan'a Son Tren) filminde Seul'den Busan'a giden trenin yolcularını kimler tehdit eder?",
       "answers": [
-        "Zero",
-        "Zero Moustafa"
+        "Zombi",
+        "Zombiler",
+        "Zombie"
       ],
-      "film": "The Grand Budapest Hotel (Büyük Budapeşte Oteli, 2014)"
+      "film": "Train to Busan (Busan'a Son Tren, 2016)"
     }
   ]
 }

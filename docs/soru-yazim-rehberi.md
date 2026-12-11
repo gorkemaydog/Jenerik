@@ -11,10 +11,13 @@ Bölümler kolaydan zora gider; IMDb Top 250'nin tamamına bir anda girilmez.
 
 | Seviye | Ne sorulur |
 | --- | --- |
-| 1 · Kolay | Herkesin bildiği filmler ve en ünlü sahneler (Titanic, Aslan Kral, Hababam Sınıfı). |
-| 2 · Kolay-Orta | Yönetmenler, oyuncular, ikonik eşyalar (Bond'un Aston Martin'i, Casino Royale'deki Omega saat). |
-| 3 · Orta | Top 250 klasikleri, karakter detayları, Türk sinemasının ustaları. |
-| 4-5 · Zor | Yan karakterler, replikler, küçük detaylar. |
+| 1 · Çok Kolay | Çocukların da bildiği filmler: ana karakterin adı, filmin adı, en meşhur eşya (Nemo, Simba, Yoda, GORA). |
+| 2 · Kolay | Gişe filmlerinin yan karakterleri ve meşhur replikleri (Alfred, Chewbacca, "Hayat bir kutu çikolata gibidir"). |
+| 3 · Kolay-Orta | Bilinen klasiklerin akılda kalan ayrıntıları (Baba'daki at başı, Titanic'in kolyesi). |
+| 4 · Orta | Yönetmenler, oyuncular, ikonik eşyalar (Bond'un Aston Martin'i, Casino Royale'deki Omega saat). |
+| 5 · Orta-Zor | Top 250 klasikleri, karakter detayları, Ghibli, Hitchcock, Yeşilçam. |
+| 6 · Zor | Yönetmen imzaları, yan karakterler, küçük detaylar. |
+| 7 · Çok Zor | Festival ve sinefil filmleri, replikler, kamera arkası bilgileri. |
 
 ## Soru türleri (bir bölümde karışık olsun)
 - **Karakter:** "Aslan Kral'da Simba'nın babası" → Mufasa

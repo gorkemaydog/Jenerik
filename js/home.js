@@ -31,7 +31,11 @@ function renderEpisodes(episodes) {
 
     const level = document.createElement('span');
     level.className = 'level';
-    level.textContent = `${'★'.repeat(ep.level)}${'☆'.repeat(5 - ep.level)} ${ep.levelName}`;
+    const stars = document.createElement('span');
+    stars.className = 'stars';
+    stars.setAttribute('aria-hidden', 'true');
+    stars.textContent = `${'★'.repeat(ep.level)}${'☆'.repeat(Math.max(0, 7 - ep.level))}`;
+    level.append(stars, ep.levelName);
 
     const best = document.createElement('span');
     best.className = 'ep-best';
