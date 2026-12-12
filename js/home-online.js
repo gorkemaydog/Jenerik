@@ -2,7 +2,8 @@
 
 import {
   onlineEnabled, getPlayer, register, login, logout, summary, leaderboard, formatCode,
-} from './online.js?v=18';
+} from './online.js?v=19';
+import { mergeResults } from './storage.js?v=19';
 
 const $ = (id) => document.getElementById(id);
 
@@ -33,6 +34,7 @@ async function renderPlayer({ showCode = false } = {}) {
   try {
     const s = await summary();
     stats.textContent = s.rank ? `#${s.rank} · ${s.total} puan` : 'Henüz puan yok';
+    if (mergeResults(s.scores)) document.dispatchEvent(new Event('jenerik:results'));
   } catch (e) {
     stats.textContent = '';
     if (e.message.includes('eşleşmedi')) {

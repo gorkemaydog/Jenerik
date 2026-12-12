@@ -24,3 +24,21 @@ export function saveResult(episodeId, result) {
   }
   return false;
 }
+
+// Sunucudaki puanları (kurtarma koduyla girilen hesaptan) bu tarayıcıya işler.
+// Yerelde daha yüksek puan varsa o kalır. Bir şey değiştiyse true döner.
+export function mergeResults(list) {
+  if (!Array.isArray(list) || !list.length) return false;
+  const all = readAll();
+  let changed = false;
+  list.forEach((r) => {
+    if (!r || !r.episode) return;
+    const prev = all[r.episode];
+    if (!prev || r.score > prev.score) {
+      all[r.episode] = { correct: r.correct, total: r.total, score: r.score, date: new Date().toISOString() };
+      changed = true;
+    }
+  });
+  if (changed) localStorage.setItem(KEY, JSON.stringify(all));
+  return changed;
+}

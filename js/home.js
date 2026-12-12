@@ -1,6 +1,6 @@
 // Ana sayfa: bölüm listesini çizer, seçilen modu bağlantılara ekler.
 
-import { getResult } from './storage.js?v=18';
+import { getResult } from './storage.js?v=19';
 
 const container = document.getElementById('episodes');
 const MODE_KEY = 'jenerik.mode';
@@ -8,6 +8,17 @@ const MODE_KEY = 'jenerik.mode';
 function currentMode() {
   return document.querySelector('input[name="mod"]:checked').value;
 }
+
+function fillBest(el, id) {
+  const result = getResult(id);
+  el.textContent = result ? `En iyi: ${result.correct}/${result.total} · ${result.score} puan` : 'Henüz oynanmadı';
+  el.classList.toggle('played', Boolean(result));
+}
+
+// Kurtarma koduyla girilince sunucudaki puanlar gelir; biletlerdeki bilgiyi tazele.
+document.addEventListener('jenerik:results', () => {
+  container.querySelectorAll('.ticket').forEach((a) => fillBest(a.querySelector('.ep-best'), a.dataset.id));
+});
 
 function renderEpisodes(episodes) {
   container.replaceChildren();
@@ -40,9 +51,7 @@ function renderEpisodes(episodes) {
 
     const best = document.createElement('span');
     best.className = 'ep-best';
-    const result = getResult(ep.id);
-    best.textContent = result ? `En iyi: ${result.correct}/${result.total} · ${result.score} puan` : 'Henüz oynanmadı';
-    if (result) best.classList.add('played');
+    fillBest(best, ep.id);
 
     main.append(num, title, desc, level, best);
 

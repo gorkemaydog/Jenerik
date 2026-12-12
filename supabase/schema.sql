@@ -256,6 +256,7 @@ declare
   v_total  bigint;
   v_eps    int;
   v_rank   bigint;
+  v_scores json;
 begin
   select id, name into v_id, v_name from players where token_hash = jenerik_hash(p_code);
   if v_id is null then
@@ -272,7 +273,14 @@ begin
     where x.t > v_total;
   end if;
 
-  return json_build_object('name', v_name, 'total', v_total, 'episodes', v_eps, 'rank', v_rank);
+  -- Bölüm bölüm puanlar: başka cihazdan kodla girildiğinde "oynandı" bilgisi de gelsin.
+  select coalesce(json_agg(json_build_object(
+           'episode', episode_id, 'score', score, 'correct', correct, 'total', total
+         ) order by episode_id), '[]'::json)
+    into v_scores
+  from scores where player_id = v_id;
+
+  return json_build_object('name', v_name, 'total', v_total, 'episodes', v_eps, 'rank', v_rank, 'scores', v_scores);
 end;
 $$;
 
