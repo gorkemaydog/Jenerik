@@ -231,7 +231,8 @@
       "rule": "starts",
       "question": "Toy Story (Oyuncak Hikâyesi) filminde Buzz Lightyear başta kendini oyuncak değil, gerçek bir \"... korucusu\" sanır.",
       "answers": [
-        "Uzay korucusu"
+        "Uzay korucusu",
+        "Uzay"
       ],
       "film": "Toy Story (Oyuncak Hikâyesi, 1995)"
     },
