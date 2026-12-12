@@ -66,8 +66,10 @@ Yeni bölüm eklerken `data/episodes/index.json` dosyasına da satır ekle.
 - Sonrakiler alternatiftir (Türkçe okunuş, yaygın yanlış yazım, tam ad). Oyuncunun yazdığı cevap **her zaman
   sorunun harfiyle başlamalıdır**; harfle başlamayan alternatifler ("Linguini" için "Alfredo") kabul edilmez.
 - Oyun kendiliğinden şunları kabul eder: büyük/küçük harf, Türkçe karakter (ı/i, ş/s...), boşluklar
-  ("lalaland"), rakam/yazı ("3" = "üç"), küçük yazım hataları (5-9 harfte 1, 10+ harfte 2 hata) ve çok kelimeli
-  cevabın harfle başlayan ayırt edici kelimesi ("Uçan halı" için "uçan"). Sorunun içinde geçen kelimeler sayılmaz.
-- Tek kelimenin kabul edilmesi yanlış olacaksa soruya `"exact": true` ekle ("Dokuz üç çeyrek" için "çeyrek" gibi).
+  ("lalaland"), rakam/yazı ("3" = "üç") ve küçük yazım hataları (5-9 harfte 1, 10+ harfte 2 hata).
+- Cevabın bir parçası kendiliğinden kabul edilmez ("Portakal suyu" için "portakal" olmaz). Kısa biçim kabul
+  edilecekse ayrıca alternatif olarak yaz ("Mary Poppins" için "Mary"); anlamsız parçaları ("Uçan", "Üvey") ekleme.
+- Yazım hatası toleransının yanlış cevabı geçirdiği sorulara `"exact": true` ekle (o soruda tolerans kapanır;
+  "İtalyan İşi" sorusunun "İtalya"yı kabul etmemesi gibi).
 - Bölüm sırası `index.json`'daki sıradır; dosya numarası (`id`) puanlara bağlı olduğu için yayından sonra değiştirilmez.
 

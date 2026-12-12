@@ -115,8 +115,7 @@
       "rule": "starts",
       "question": "David Lynch'in The Elephant Man (Fil Adam) filminde, Londra'da gösteri ucubesi olarak sergilenen kahramanın adı.",
       "answers": [
-        "John Merrick",
-        "John"
+        "John Merrick"
       ],
       "film": "The Elephant Man (Fil Adam, 1980)"
     },
@@ -154,7 +153,6 @@
       "rule": "starts",
       "question": "Ertem Eğilmez'in, Adile Naşit ile Münir Özkul'lu 1978 aile komedisi: \"... Günler\"",
       "answers": [
-        "Neşeli",
         "Neşeli Günler"
       ],
       "film": "Neşeli Günler (1978)"

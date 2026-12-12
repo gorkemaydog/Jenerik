@@ -126,7 +126,10 @@ export function isCorrect(input, q) {
   if (!given) return false;
   if (!Array.isArray(q) && q.letter && !startsWithLetter(input, q.letter, answers[0])) return false;
   const givenRaw = normalizeRaw(input);
-  if (answers.some((a) => close(given, normalize(a)) || close(givenRaw, normalizeRaw(a)))) return true;
-  if (Array.isArray(q) || q.exact) return false;
-  return keyWords(answers, q.question).some((k) => close(given, k, keyTolerance));
+  // "exact": true olan sorularda yazım hatası toleransı yok, yalnızca listedeki cevaplar geçer.
+  const tol = !Array.isArray(q) && q.exact ? () => 0 : tolerance;
+  if (answers.some((a) => close(given, normalize(a), tol) || close(givenRaw, normalizeRaw(a), tol))) return true;
+  // Cevabın bir parçası kendiliğinden kabul edilmez ("Portakal suyu" için "portakal" olmaz);
+  // kabul edilecek kısa biçimler soruya ayrıca alternatif olarak yazılır ("Mary Poppins" için "Mary").
+  return false;
 }

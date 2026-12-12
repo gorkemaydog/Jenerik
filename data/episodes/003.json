@@ -15,18 +15,18 @@
         "At başı",
         "At kafası"
       ],
-      "film": "The Godfather (Baba, 1972)",
-      "exact": true
+      "film": "The Godfather (Baba, 1972)"
     },
     {
       "letter": "B",
       "rule": "starts",
-      "question": "Forrest Gump'ın, Vietnam'da kaybettiği arkadaşının hayalini gerçekleştirip kurduğu karides şirketi: \"... Gump\"",
+      "question": "The Shining (Cinnet) filminde küçük Danny, Overlook Oteli'nin boş koridorlarında halıdan parkeye geçerek üç tekerlekli neyini sürer?",
       "answers": [
-        "Bubba",
-        "Bubba Gump"
+        "Bisiklet",
+        "Bisikleti",
+        "Bisikletini"
       ],
-      "film": "Forrest Gump (1994)"
+      "film": "The Shining (Cinnet, 1980)"
     },
     {
       "letter": "C",
@@ -58,8 +58,7 @@
         "9 3/4",
         "Dokuz üç bölü dört"
       ],
-      "film": "Harry Potter and the Philosopher's Stone (Harry Potter ve Felsefe Taşı, 2001)",
-      "exact": true
+      "film": "Harry Potter and the Philosopher's Stone (Harry Potter ve Felsefe Taşı, 2001)"
     },
     {
       "letter": "E",
@@ -232,21 +231,18 @@
       "rule": "starts",
       "question": "Toy Story (Oyuncak Hikâyesi) filminde Buzz Lightyear başta kendini oyuncak değil, gerçek bir \"... korucusu\" sanır.",
       "answers": [
-        "Uzay korucusu",
-        "Uzay"
+        "Uzay korucusu"
       ],
       "film": "Toy Story (Oyuncak Hikâyesi, 1995)"
     },
     {
       "letter": "Ü",
       "rule": "starts",
-      "question": "The Shining (Cinnet) filminde küçük Danny'nin, Overlook Oteli'nin boş koridorlarında dolaştığı araç.",
+      "question": "Indiana Jones ve Son Macera'da Kutsal Kâse'nin saklandığı tapınak olarak kullanılan, kayaya oyulmuş Petra'daki Hazine Binası hangi ülkededir?",
       "answers": [
-        "Üç tekerlekli bisiklet",
-        "Üç teker",
-        "Üç tekerlekli"
+        "Ürdün"
       ],
-      "film": "The Shining (Cinnet, 1980)"
+      "film": "Indiana Jones and the Last Crusade (Indiana Jones ve Son Macera, 1989)"
     },
     {
       "letter": "V",

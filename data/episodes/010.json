@@ -42,8 +42,7 @@
       "rule": "starts",
       "question": "Bergman'ın, kıpkırmızı odalarda ölmekte olan Agnes ve iki kız kardeşini anlatan 1972 filminin Türkçe adı.",
       "answers": [
-        "Çığlıklar ve Fısıltılar",
-        "Çığlıklar"
+        "Çığlıklar ve Fısıltılar"
       ],
       "film": "Cries and Whispers (Çığlıklar ve Fısıltılar, 1972)"
     },
@@ -72,8 +71,7 @@
       "answers": [
         "Fanny ve Alexander",
         "Fanny and Alexander",
-        "Fanny och Alexander",
-        "Fanny"
+        "Fanny och Alexander"
       ],
       "film": "Fanny and Alexander (Fanny ve Alexander, 1982)"
     },
@@ -196,8 +194,7 @@
         "Paris, Texas",
         "Paris Texas"
       ],
-      "film": "Paris, Texas (1984)",
-      "exact": true
+      "film": "Paris, Texas (1984)"
     },
     {
       "letter": "R",
@@ -255,8 +252,7 @@
       "answers": [
         "Üçüncü Sayfa"
       ],
-      "film": "Üçüncü Sayfa (1999)",
-      "exact": true
+      "film": "Üçüncü Sayfa (1999)"
     },
     {
       "letter": "V",
@@ -264,8 +260,7 @@
       "question": "Bisiklet Hırsızları ile İtalyan Yeni Gerçekçiliği'nin simgesi olan yönetmen.",
       "answers": [
         "Vittorio De Sica",
-        "De Sica",
-        "Vittorio"
+        "De Sica"
       ],
       "film": "Bicycle Thieves (Bisiklet Hırsızları, 1948)"
     },
