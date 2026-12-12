@@ -216,7 +216,8 @@
       "question": "Schindler'in Listesi ile ilk yönetmenlik Oscar'ını kazanan, Jaws ve E.T.'nin yönetmeni.",
       "answers": [
         "Steven Spielberg",
-        "Spielberg"
+        "Spielberg",
+        "Steven"
       ],
       "film": "Schindler's List (Schindler'in Listesi, 1993)"
     },
@@ -236,7 +237,8 @@
       "question": "Forrest Gump, Cast Away ve Saving Private Ryan'ın yıldızı; Woody'ye de sesini verdi.",
       "answers": [
         "Tom Hanks",
-        "Hanks"
+        "Hanks",
+        "Tom"
       ],
       "film": "Cast Away (Yeni Hayat, 2000)"
     },

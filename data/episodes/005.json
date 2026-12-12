@@ -58,7 +58,8 @@
       "rule": "starts",
       "question": "Inception'da ekibin rüyadan uyanma vaktinin geldiğini anlamak için dinlediği \"Non, je ne regrette rien\" şarkısının sahibi.",
       "answers": [
-        "Edith Piaf"
+        "Edith Piaf",
+        "Edith"
       ],
       "film": "Inception (Başlangıç, 2010)"
     },
@@ -115,7 +116,8 @@
       "rule": "starts",
       "question": "David Lynch'in The Elephant Man (Fil Adam) filminde, Londra'da gösteri ucubesi olarak sergilenen kahramanın adı.",
       "answers": [
-        "John Merrick"
+        "John Merrick",
+        "John"
       ],
       "film": "The Elephant Man (Fil Adam, 1980)"
     },

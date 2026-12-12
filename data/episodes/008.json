@@ -152,7 +152,8 @@
       "rule": "starts",
       "question": "Kapıcılar Kralı, Tosun Paşa ve Şabaniye'nin unutulmaz oyuncusu.",
       "answers": [
-        "Kemal Sunal"
+        "Kemal Sunal",
+        "Kemal"
       ],
       "film": "Kapıcılar Kralı (1976)"
     },
@@ -310,7 +311,8 @@
       "rule": "starts",
       "question": "Vizontele, Neşeli Hayat ve Ekşi Elmalar'ın yönetmeni ve oyuncusu.",
       "answers": [
-        "Yılmaz Erdoğan"
+        "Yılmaz Erdoğan",
+        "Yılmaz"
       ],
       "film": "Ekşi Elmalar (2016)"
     },

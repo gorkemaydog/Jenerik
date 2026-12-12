@@ -48,7 +48,8 @@
       "rule": "starts",
       "question": "Nolan'ın The Prestige (Prestij) filminde mucit Nikola Tesla'yı canlandıran efsanevi müzisyen.",
       "answers": [
-        "David Bowie"
+        "David Bowie",
+        "David"
       ],
       "film": "The Prestige (Prestij, 2006)"
     },
@@ -87,7 +88,8 @@
       "question": "Kill Bill'de Gelin'in, Okinawa'ya kadar gidip kendisine kılıç yapması için ikna ettiği efsanevi usta.",
       "answers": [
         "Hattori Hanzo",
-        "Hanzo"
+        "Hanzo",
+        "Hattori"
       ],
       "film": "Kill Bill: Vol. 1 (2003)"
     },
