@@ -22,6 +22,7 @@
 
 /* ===== Jenerik teması: eski sinema afişi. Kâğıt, mürekkep, kırmızı, hardal. ===== */
 :root {
+  color-scheme: only light;
   --paper: #f3e8d2;
   --paper-light: #fff9ec;
   --paper-dark: #e3d3b3;
@@ -651,4 +652,27 @@ body[data-mode="sunucu"] .player-controls { display: none; }
 }
 @media (max-width: 380px) {
   .joker .j-icon { display: none; }
+}
+
+/* ===== Mobil oyun ekranı v2: süre şeridi yapışkan, her şey daha sıkı ===== */
+@media (max-width: 860px) {
+  .play .topbar { padding: .45rem .9rem; gap: .6rem; border-bottom-width: 3px; }
+  .play .logo-small { font-size: 1.25rem; }
+  .play .mode-label { font-size: .65rem; padding: .2rem .45rem; }
+  .play .stage { padding-top: .5rem; gap: .8rem; }
+  .play .panel { gap: .6rem; }
+  .m-status { position: sticky; top: 0; z-index: 20; padding: .35rem .75rem; box-shadow: 0 3px 0 var(--paper); }
+  .m-timer { font-size: 1.45rem; }
+  .q-card { padding: .75rem .9rem .9rem; }
+  .rule { margin-bottom: .45rem; gap: .6rem; font-size: .75rem; }
+  .badge { width: 2.2rem; height: 2.2rem; font-size: 1.25rem; box-shadow: 2px 2px 0 var(--ink); }
+  .question { font-size: 1rem; line-height: 1.42; }
+  .hint { margin-top: .6rem; padding: .4rem .6rem; font-size: 1rem; }
+  .player-controls { gap: .5rem; }
+  .player-controls input { padding: .6rem .8rem; }
+  .player-buttons { gap: .5rem; }
+  .player-buttons .btn { padding: .6rem .4rem; font-size: .95rem; }
+  .jokers { gap: .45rem; }
+  .joker { padding: .4rem .25rem; }
+  .turn { margin-bottom: -.1rem; }
 }

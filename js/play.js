@@ -1,11 +1,12 @@
 // Oyun ekranı: bölümü yükler, motoru arayüze bağlar. İki mod: tek (yazarak) ve sunucu (Doğru/Yanlış/Pas).
 
-import { SITE_NAME } from './config.js?v=17';
-import { Game, JOKER_SECONDS } from './game.js?v=17';
-import { createWheel } from './wheel.js?v=17';
-import { isCorrect } from './answer-check.js?v=17';
-import { saveResult } from './storage.js?v=17';
-import { onlineEnabled, getPlayer, submitScore } from './online.js?v=17';
+import { SITE_NAME } from './config.js?v=18';
+import { Game, JOKER_SECONDS } from './game.js?v=18';
+import { createWheel } from './wheel.js?v=18';
+import { isCorrect } from './answer-check.js?v=18';
+import { saveResult } from './storage.js?v=18';
+import { onlineEnabled, getPlayer, submitScore } from './online.js?v=18';
+import { setupMobileView } from './mobile-view.js?v=18';
 
 const $ = (id) => document.getElementById(id);
 
@@ -16,6 +17,7 @@ const mode = params.get('mod') === 'sunucu' ? 'sunucu' : 'tek';
 let game;
 let wheel;
 let timerId = null;
+let realign = () => {};
 
 function formatTime(sec) {
   const m = Math.floor(sec / 60);
@@ -58,6 +60,7 @@ function render() {
   const hint = game.hints[game.current];
   $('hint').hidden = !hint;
   $('hint').textContent = hint || '';
+  realign();
 }
 
 function feedback(kind, text) {
@@ -271,6 +274,7 @@ async function init() {
   $('timer').textContent = formatTime(game.timeLeft);
   wheel.update(game.status, game.current, false);
   bindControls();
+  realign = setupMobileView($('m-status'), $('answer-input'));
 }
 
 init();

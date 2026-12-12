@@ -6,8 +6,9 @@
   <title>Düello · Jenerik</title>
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="no-referrer">
-  <script src="js/guard.js?v=17"></script>
-  <link rel="stylesheet" href="css/style.css?v=17">
+  <meta name="color-scheme" content="only light">
+  <script src="js/guard.js?v=18"></script>
+  <link rel="stylesheet" href="css/style.css?v=18">
 </head>
 <body class="play duel" data-mode="ikili">
   <header class="topbar">
@@ -30,7 +31,7 @@
     </section>
 
     <section class="panel">
-      <div class="m-status" aria-hidden="true">
+      <div class="m-status" id="m-status" aria-hidden="true">
         <span class="m-timer" id="m-timer">0:30</span>
         <span class="m-duel"><b class="p1" id="m-s1">0</b> – <b class="p2" id="m-s2">0</b></span>
       </div>
@@ -96,6 +97,6 @@
     </div>
   </div>
 
-  <script type="module" src="js/duel.js?v=17"></script>
+  <script type="module" src="js/duel.js?v=18"></script>
 </body>
 </html>

@@ -1,10 +1,11 @@
 // Düello ekranı: aynı ekranda iki oyuncu, tek çark, sırayla harf, kapma hakkı.
 
-import { SITE_NAME } from './config.js?v=17';
-import { DuelGame } from './duel-game.js?v=17';
-import { JOKER_SECONDS } from './game.js?v=17';
-import { createWheel } from './wheel.js?v=17';
-import { isCorrect } from './answer-check.js?v=17';
+import { SITE_NAME } from './config.js?v=18';
+import { DuelGame } from './duel-game.js?v=18';
+import { JOKER_SECONDS } from './game.js?v=18';
+import { createWheel } from './wheel.js?v=18';
+import { isCorrect } from './answer-check.js?v=18';
+import { setupMobileView } from './mobile-view.js?v=18';
 
 const $ = (id) => document.getElementById(id);
 const NAMES_KEY = 'jenerik.duel.names.v1';
@@ -17,6 +18,7 @@ const episodeId = /^\d{3}$/.test(params.get('bolum') || '') ? params.get('bolum'
 let game;
 let wheel;
 let timerId = null;
+let realign = () => {};
 let nextEpisodeId = null;
 let nextTitle = '';
 
@@ -77,6 +79,7 @@ function render() {
   const hint = game.hints[game.current];
   $('hint').hidden = !hint;
   $('hint').textContent = hint || '';
+  realign();
 }
 
 function feedback(kind, text) {
@@ -289,6 +292,7 @@ async function init() {
   $('timer').textContent = formatTime(game.timeLeft);
   wheel.update(game.cellClasses(), game.current, false);
   bindControls();
+  realign = setupMobileView($('m-status'), $('answer-input'));
   findNextEpisode();
   $('name1').focus();
 }
