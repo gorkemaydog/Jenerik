@@ -114,12 +114,11 @@
     {
       "letter": "İ",
       "rule": "starts",
-      "question": "Süper güçlü Parr ailesini anlatan Pixar filmi The Incredibles'ın Türkçe adı.",
+      "question": "Pixar'ın Luca filminde, aslında deniz canavarı olan iki çocuğun yazı geçirdiği sahil kasabasının bulunduğu ülke.",
       "answers": [
-        "İnanılmaz Aile",
-        "İnanılmazlar"
+        "İtalya"
       ],
-      "film": "The Incredibles (İnanılmaz Aile, 2004)"
+      "film": "Luca (2021)"
     },
     {
       "letter": "J",
@@ -145,11 +144,13 @@
     {
       "letter": "L",
       "rule": "starts",
-      "question": "Ryan Gosling'in caz piyanisti, Emma Stone'un oyuncu adayı olduğu Los Angeles müzikali.",
+      "question": "Hawaii'de yaşayan küçük kızın, mavi uzaylı köpeği Stitch'le dostluğunu anlatan Disney filmi: ... ve Stitch",
       "answers": [
-        "La La Land"
+        "Lilo",
+        "Lilo ve Stitch",
+        "Lilo & Stitch"
       ],
-      "film": "La La Land (Aşıklar Şehri, 2016)"
+      "film": "Lilo & Stitch (Lilo ve Stitch, 2002)"
     },
     {
       "letter": "M",
@@ -183,11 +184,14 @@
     {
       "letter": "Ö",
       "rule": "starts",
-      "question": "Robin Williams'ın öğrencilerine \"Carpe diem\" dediği, sıralara çıkılan efsane okul filminin Türkçe adı.",
+      "question": "Prenses ve Kurbağa'da Tiana, kurbağa prense ne verince kendisi de kurbağaya dönüşür?",
       "answers": [
-        "Ölü Ozanlar Derneği"
+        "Öpücük",
+        "Öpmek",
+        "Öpüş",
+        "Öpücük verince"
       ],
-      "film": "Dead Poets Society (Ölü Ozanlar Derneği, 1989)"
+      "film": "The Princess and the Frog (Prenses ve Kurbağa, 2009)"
     },
     {
       "letter": "P",
@@ -211,12 +215,13 @@
     {
       "letter": "S",
       "rule": "starts",
-      "question": "Buz Devri'nde elindeki palamudu bir türlü saklayamayan, başına hep felaket gelen sincap.",
+      "question": "Gözlüklü gazeteci Clark Kent'in, pelerinini takınca dönüştüğü Kripton'lu süper kahraman.",
       "answers": [
-        "Scrat",
-        "Skrat"
+        "Superman",
+        "Süpermen",
+        "Süperman"
       ],
-      "film": "Ice Age (Buz Devri, 2002)"
+      "film": "Superman (Süpermen, 1978)"
     },
     {
       "letter": "Ş",
@@ -250,22 +255,24 @@
     {
       "letter": "Ü",
       "rule": "starts",
-      "question": "Mike ile Sulley'nin okul yıllarını anlatan Pixar filminin Türkçe adı: Sevimli Canavarlar ...",
+      "question": "Athos, Porthos ve Aramis'in, genç d'Artagnan'la birlikte \"Hepimiz birimiz, birimiz hepimiz için!\" diye kılıç salladığı macera.",
       "answers": [
-        "Üniversitesi",
-        "Üniversite"
+        "Üç Silahşörler",
+        "Üç Silahşorlar",
+        "Üç Silahşör",
+        "Üç Silahşor"
       ],
-      "film": "Monsters University (Sevimli Canavarlar Üniversitesi, 2013)"
+      "film": "The Three Musketeers (Üç Silahşörler, 1993)"
     },
     {
       "letter": "V",
       "rule": "starts",
-      "question": "Hızlı ve Öfkeli serisinde \"aile\"den başka bir şey konuşmayan Dominic Toretto'yu oynayan kaslı aktör.",
+      "question": "Otel Transilvanya'nın sahibi Drakula nasıl bir yaratıktır?",
       "answers": [
-        "Vin Diesel",
-        "Vin"
+        "Vampir",
+        "Vampire"
       ],
-      "film": "The Fast and the Furious (Hızlı ve Öfkeli, 2001)"
+      "film": "Hotel Transylvania (Otel Transilvanya, 2012)"
     },
     {
       "letter": "Y",
