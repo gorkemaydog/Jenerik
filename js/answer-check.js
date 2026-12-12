@@ -103,9 +103,9 @@ export function keyWords(answers, questionText = '') {
   answers.forEach((a) => {
     const w = words(a);
     if (w.length < 2) return; // tek kelimelik cevap zaten tam karşılaştırılıyor
-    w.forEach((x) => {
-      if (x.length >= 4 && !/^\d+$/.test(x) && !STOP.has(x) && !inQuestion.has(x)) keys.add(x);
-    });
+    // Yalnızca ilk kelime tek başına geçer ("Mary Poppins" → "mary"; "poppins" ya da "İtalyan İşi" → "işi" geçmez).
+    const x = w[0];
+    if (x.length >= 4 && !/^\d+$/.test(x) && !STOP.has(x) && !inQuestion.has(x)) keys.add(x);
   });
   return [...keys];
 }

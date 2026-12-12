@@ -1,6 +1,6 @@
 // Ana sayfa: bölüm listesini çizer, seçilen modu bağlantılara ekler.
 
-import { getResult } from './storage.js?v=9';
+import { getResult } from './storage.js?v=10';
 
 const container = document.getElementById('episodes');
 const MODE_KEY = 'jenerik.mode';
