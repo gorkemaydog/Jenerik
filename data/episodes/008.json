@@ -93,7 +93,11 @@
         "Hermione",
         "Hermione Granger",
         "Hermiyon",
-        "Hermayni"
+        "Hermayni",
+        "Granger",
+        "Hermiyoni",
+        "Hermoine",
+        "Hermione Grenjır"
       ],
       "film": "Harry Potter and the Prisoner of Azkaban (Harry Potter ve Azkaban Tutsağı, 2004)"
     },
@@ -103,7 +107,14 @@
       "question": "Yüzüklerin Efendisi'nde Gandalf'ı, X-Men'de Magneto'yu oynayan İngiliz aktör.",
       "answers": [
         "Ian McKellen",
-        "McKellen"
+        "McKellen",
+        "Ian Mckellan",
+        "Ian Mekelen",
+        "Ian Mekkelen",
+        "İan Makellen",
+        "Ian Makellen",
+        "Sir Ian McKellen",
+        "Ian"
       ],
       "film": "X-Men (2000)"
     },
@@ -112,16 +123,25 @@
       "rule": "starts",
       "question": "Mini Cooper'larla Los Angeles trafiğinde altın kaçırılan soygun filminin Türkçe adı.",
       "answers": [
-        "İtalyan İşi"
+        "İtalyan İşi",
+        "Italyan Isi",
+        "The Italian Job",
+        "Italian Job"
       ],
-      "film": "The Italian Job (İtalyan İşi, 2003)"
+      "film": "The Italian Job (İtalyan İşi, 2003)",
+      "exact": true
     },
     {
       "letter": "J",
       "rule": "starts",
       "question": "Oynamaya başlayınca evin içine filler, maymunlar ve aslanlar salan tahta oyunu.",
       "answers": [
-        "Jumanji"
+        "Jumanji",
+        "Cumanji",
+        "Jumanci",
+        "Jumangi",
+        "Cumanci",
+        "Jumanjı"
       ],
       "film": "Jumanji (1995)"
     },
@@ -153,7 +173,13 @@
       "question": "Şemsiyesiyle gökten süzülerek Banks ailesinin kapısına gelen sihirli dadı.",
       "answers": [
         "Mary Poppins",
-        "Mary"
+        "Mary",
+        "Meri Popins",
+        "Mary Popins",
+        "Meri Poppins",
+        "Mari Popins",
+        "Poppins",
+        "Popins"
       ],
       "film": "Mary Poppins (1964)"
     },
@@ -175,7 +201,13 @@
         "Obi-Wan",
         "Obi Wan",
         "Obi-Wan Kenobi",
-        "Ben Kenobi"
+        "Ben Kenobi",
+        "Obi Wan Kenobi",
+        "Obi",
+        "Obivan",
+        "Obi Van",
+        "Obiwan",
+        "Obi Van Kenobi"
       ],
       "film": "Star Wars (Yıldız Savaşları, 1977)"
     },

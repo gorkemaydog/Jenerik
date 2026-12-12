@@ -1,11 +1,11 @@
 // Oyun ekranı: bölümü yükler, motoru arayüze bağlar. İki mod: tek (yazarak) ve sunucu (Doğru/Yanlış/Pas).
 
-import { SITE_NAME } from './config.js?v=6';
-import { Game, JOKER_SECONDS } from './game.js?v=6';
-import { createWheel } from './wheel.js?v=6';
-import { isCorrect } from './answer-check.js?v=6';
-import { saveResult } from './storage.js?v=6';
-import { onlineEnabled, getPlayer, submitScore } from './online.js?v=6';
+import { SITE_NAME } from './config.js?v=7';
+import { Game, JOKER_SECONDS } from './game.js?v=7';
+import { createWheel } from './wheel.js?v=7';
+import { isCorrect } from './answer-check.js?v=7';
+import { saveResult } from './storage.js?v=7';
+import { onlineEnabled, getPlayer, submitScore } from './online.js?v=7';
 
 const $ = (id) => document.getElementById(id);
 

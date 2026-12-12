@@ -77,15 +77,24 @@ export function levenshtein(a, b) {
   return prev[b.length];
 }
 
+// Kaç harf hata kabul edilir: 1-4 harf → 0, 5-7 harf → 1, 8+ harf → 2.
+// (4 harfte tolerans "Bond"/"Bong", "Uzak"/"Uzay" gibi farklı cevapları karıştırıyor.)
 function tolerance(length) {
-  if (length >= 10) return 2;
+  if (length >= 8) return 2;
   if (length >= 5) return 1;
   return 0;
 }
 
+// Tek kelimeyle eşleşmede daha sıkı: 7+ harfte 1 hata, daha kısalarda tam eşleşme.
+function keyTolerance(length) {
+  return length >= 7 ? 1 : 0;
+}
+
 // Yazım hatası toleransı yalnızca harflere uygulanır; rakamlar ("Üç Renk" → "3renk") tam tutmalı.
-function close(given, expected) {
-  return levenshtein(given, expected) <= tolerance(expected.replace(/\d/g, '').length);
+function close(given, expected, tol = tolerance) {
+  const digits = (t) => t.replace(/\D/g, '');
+  if (digits(given) !== digits(expected)) return false;
+  return levenshtein(given, expected) <= tol(expected.replace(/\d/g, '').length);
 }
 
 // Cevabın tek başına kabul edilebilecek kelimeleri.
@@ -110,5 +119,5 @@ export function isCorrect(input, q) {
   const givenRaw = normalizeRaw(input);
   if (answers.some((a) => close(given, normalize(a)) || close(givenRaw, normalizeRaw(a)))) return true;
   if (Array.isArray(q) || q.exact) return false;
-  return keyWords(answers, q.question).some((k) => close(given, k));
+  return keyWords(answers, q.question).some((k) => close(given, k, keyTolerance));
 }
