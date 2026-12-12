@@ -89,7 +89,8 @@
       "rule": "starts",
       "question": "Inglourious Basterds (Soysuzlar Çetesi) filminde \"Yahudi Avcısı\" lakaplı SS albayı.",
       "answers": [
-        "Hans Landa"
+        "Hans Landa",
+        "Hans"
       ],
       "film": "Inglourious Basterds (Soysuzlar Çetesi, 2009)"
     },

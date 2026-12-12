@@ -2,7 +2,7 @@
 // Harfin sahibi bilemezse ya da pas derse rakip o harfi kapmayı dener.
 // Arayüzden bağımsızdır; her hamle, arayüzün ne göstereceğini anlatan bir olay döndürür.
 
-import { hintPattern, JOKER_SECONDS } from './game.js?v=13';
+import { hintPattern, JOKER_SECONDS } from './game.js?v=14';
 
 export class DuelGame {
   constructor(episode, names, { turnSec = 30, stealSec = 15 } = {}) {
