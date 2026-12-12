@@ -15,7 +15,8 @@
         "At başı",
         "At kafası"
       ],
-      "film": "The Godfather (Baba, 1972)"
+      "film": "The Godfather (Baba, 1972)",
+      "exact": true
     },
     {
       "letter": "B",
@@ -53,9 +54,12 @@
       "question": "Harry Potter'ın Hogwarts Ekspresi'ne binmek için King's Cross'ta duvarın içinden geçerek ulaştığı peronun numarası.",
       "answers": [
         "Dokuz üç çeyrek",
-        "Dokuz ve üç çeyrek"
+        "Dokuz ve üç çeyrek",
+        "9 3/4",
+        "Dokuz üç bölü dört"
       ],
-      "film": "Harry Potter and the Philosopher's Stone (Harry Potter ve Felsefe Taşı, 2001)"
+      "film": "Harry Potter and the Philosopher's Stone (Harry Potter ve Felsefe Taşı, 2001)",
+      "exact": true
     },
     {
       "letter": "E",

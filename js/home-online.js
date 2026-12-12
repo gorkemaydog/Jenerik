@@ -2,7 +2,7 @@
 
 import {
   onlineEnabled, getPlayer, register, login, logout, summary, leaderboard, formatCode,
-} from './online.js';
+} from './online.js?v=6';
 
 const $ = (id) => document.getElementById(id);
 

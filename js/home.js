@@ -1,6 +1,6 @@
 // Ana sayfa: bölüm listesini çizer, seçilen modu bağlantılara ekler.
 
-import { getResult } from './storage.js';
+import { getResult } from './storage.js?v=6';
 
 const container = document.getElementById('episodes');
 const MODE_KEY = 'jenerik.mode';
@@ -11,7 +11,8 @@ function currentMode() {
 
 function renderEpisodes(episodes) {
   container.replaceChildren();
-  episodes.forEach((ep) => {
+  // Gösterilen numara sitedeki sıradır; dosya numarası (ep.id) puanların bağlı olduğu kalıcı kimliktir.
+  episodes.forEach((ep, i) => {
     const a = document.createElement('a');
     a.className = `ticket level-${ep.level}`;
     a.dataset.id = ep.id;
@@ -21,7 +22,7 @@ function renderEpisodes(episodes) {
 
     const num = document.createElement('span');
     num.className = 'ep-num';
-    num.textContent = `Bölüm ${ep.id}`;
+    num.textContent = `Bölüm ${i + 1}`;
 
     const title = document.createElement('strong');
     title.textContent = ep.title;
@@ -50,7 +51,7 @@ function renderEpisodes(episodes) {
     const label = document.createElement('span');
     label.textContent = 'Seans';
     const n = document.createElement('b');
-    n.textContent = Number(ep.id);
+    n.textContent = i + 1;
     stub.append(label, n);
 
     a.append(main, stub);

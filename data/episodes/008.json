@@ -1,0 +1,293 @@
+{
+  "id": "008",
+  "title": "Matine",
+  "level": 2,
+  "levelName": "Kolay",
+  "description": "Cumartesi öğleden sonrası filmleri: büyücüler, Jedi'lar ve Yeşilçam'ın sevilen yüzleri.",
+  "timeLimitSec": 220,
+  "questions": [
+    {
+      "letter": "A",
+      "rule": "starts",
+      "question": "Darth Vader'ın, karanlık tarafa geçmeden önceki adı: ... Skywalker",
+      "answers": [
+        "Anakin",
+        "Anakin Skywalker"
+      ],
+      "film": "Star Wars: Episode III – Revenge of the Sith (Yıldız Savaşları: Bölüm III – Sith'in İntikamı, 2005)"
+    },
+    {
+      "letter": "B",
+      "rule": "starts",
+      "question": "Kendini hep \"Adım ..., James ...\" diye tanıtan, martinisini çalkalanmış seven ajan.",
+      "answers": [
+        "Bond",
+        "James Bond"
+      ],
+      "film": "Dr. No (1962)"
+    },
+    {
+      "letter": "C",
+      "rule": "starts",
+      "question": "Hokkabaz, GORA ve Arog'un hem yazarı hem yıldızı olan komedyen.",
+      "answers": [
+        "Cem Yılmaz",
+        "Cem"
+      ],
+      "film": "Hokkabaz (2006)"
+    },
+    {
+      "letter": "Ç",
+      "rule": "starts",
+      "question": "Babam ve Oğlum'un yönetmeni.",
+      "answers": [
+        "Çağan Irmak",
+        "Çağan"
+      ],
+      "film": "Babam ve Oğlum (2005)"
+    },
+    {
+      "letter": "D",
+      "rule": "starts",
+      "question": "Harry'nin hediye ettiği bir çorapla özgürlüğüne kavuşan ev cini.",
+      "answers": [
+        "Dobby",
+        "Dobi"
+      ],
+      "film": "Harry Potter and the Chamber of Secrets (Harry Potter ve Sırlar Odası, 2002)"
+    },
+    {
+      "letter": "E",
+      "rule": "starts",
+      "question": "Shrek'in hiç susmayan, ejderhayla evlenen geveze yol arkadaşı (Türkçe).",
+      "answers": [
+        "Eşek",
+        "Donkey"
+      ],
+      "film": "Shrek 2 (2004)"
+    },
+    {
+      "letter": "F",
+      "rule": "starts",
+      "question": "Birinci kuralı \"bu kulüp hakkında konuşulmaz\" olan Brad Pitt'li filmin İngilizce adı.",
+      "answers": [
+        "Fight Club"
+      ],
+      "film": "Fight Club (Dövüş Kulübü, 1999)"
+    },
+    {
+      "letter": "G",
+      "rule": "starts",
+      "question": "Russell Crowe'un, arenada dövüşen Romalı general Maximus'u oynadığı Ridley Scott filminin Türkçe adı.",
+      "answers": [
+        "Gladyatör",
+        "Gladiator"
+      ],
+      "film": "Gladiator (Gladyatör, 2000)"
+    },
+    {
+      "letter": "H",
+      "rule": "starts",
+      "question": "Azkaban Tutsağı'nda Zaman Çeviricisi'yle aynı anda iki derse giren çalışkan büyücü kız.",
+      "answers": [
+        "Hermione",
+        "Hermione Granger",
+        "Hermiyon",
+        "Hermayni"
+      ],
+      "film": "Harry Potter and the Prisoner of Azkaban (Harry Potter ve Azkaban Tutsağı, 2004)"
+    },
+    {
+      "letter": "I",
+      "rule": "starts",
+      "question": "Yüzüklerin Efendisi'nde Gandalf'ı, X-Men'de Magneto'yu oynayan İngiliz aktör.",
+      "answers": [
+        "Ian McKellen",
+        "McKellen"
+      ],
+      "film": "X-Men (2000)"
+    },
+    {
+      "letter": "İ",
+      "rule": "starts",
+      "question": "Mini Cooper'larla Los Angeles trafiğinde altın kaçırılan soygun filminin Türkçe adı.",
+      "answers": [
+        "İtalyan İşi"
+      ],
+      "film": "The Italian Job (İtalyan İşi, 2003)"
+    },
+    {
+      "letter": "J",
+      "rule": "starts",
+      "question": "Oynamaya başlayınca evin içine filler, maymunlar ve aslanlar salan tahta oyunu.",
+      "answers": [
+        "Jumanji"
+      ],
+      "film": "Jumanji (1995)"
+    },
+    {
+      "letter": "K",
+      "rule": "starts",
+      "question": "Kapıcılar Kralı, Tosun Paşa ve Şabaniye'nin unutulmaz oyuncusu.",
+      "answers": [
+        "Kemal Sunal",
+        "Kemal"
+      ],
+      "film": "Kapıcılar Kralı (1976)"
+    },
+    {
+      "letter": "L",
+      "rule": "starts",
+      "question": "The Revenant'ta ayıyla boğuştuktan sonra sonunda Oscar'ını alan aktör.",
+      "answers": [
+        "Leonardo DiCaprio",
+        "Leonardo",
+        "Leo",
+        "DiCaprio"
+      ],
+      "film": "The Revenant (Diriliş, 2015)"
+    },
+    {
+      "letter": "M",
+      "rule": "starts",
+      "question": "Şemsiyesiyle gökten süzülerek Banks ailesinin kapısına gelen sihirli dadı.",
+      "answers": [
+        "Mary Poppins",
+        "Mary"
+      ],
+      "film": "Mary Poppins (1964)"
+    },
+    {
+      "letter": "N",
+      "rule": "starts",
+      "question": "Matrix'te Keanu Reeves'in canlandırdığı, \"Seçilmiş Kişi\" olan hacker'ın lakabı.",
+      "answers": [
+        "Neo",
+        "Thomas Anderson"
+      ],
+      "film": "The Matrix (Matrix, 1999)"
+    },
+    {
+      "letter": "O",
+      "rule": "starts",
+      "question": "Luke Skywalker'a ışın kılıcını veren ilk Jedi ustası: ... Kenobi",
+      "answers": [
+        "Obi-Wan",
+        "Obi Wan",
+        "Obi-Wan Kenobi",
+        "Ben Kenobi"
+      ],
+      "film": "Star Wars (Yıldız Savaşları, 1977)"
+    },
+    {
+      "letter": "Ö",
+      "rule": "starts",
+      "question": "Altıncı His'te küçük Cole'un fısıldadığı ünlü itiraf: \"... görüyorum.\"",
+      "answers": [
+        "Ölü insanlar",
+        "Ölü insanları",
+        "Ölüleri",
+        "Ölü"
+      ],
+      "film": "The Sixth Sense (Altıncı His, 1999)"
+    },
+    {
+      "letter": "P",
+      "rule": "starts",
+      "question": "Aslan Kral'da Timon'un en yakın dostu olan, gaz sorunu yaşayan yaban domuzu.",
+      "answers": [
+        "Pumbaa",
+        "Pumba"
+      ],
+      "film": "The Lion King (Aslan Kral, 1994)"
+    },
+    {
+      "letter": "R",
+      "rule": "starts",
+      "question": "Titanic'te, kaptanın uyarısına rağmen geminin pruvasında \"uçan\" genç kadın.",
+      "answers": [
+        "Rose",
+        "Rose DeWitt Bukater"
+      ],
+      "film": "Titanic (1997)"
+    },
+    {
+      "letter": "S",
+      "rule": "starts",
+      "question": "Sevimli Canavarlar'da Boo'nun \"Kitty\" diye seslendiği, mavi-mor benekli iri canavar.",
+      "answers": [
+        "Sulley",
+        "Sully",
+        "Sullivan"
+      ],
+      "film": "Monsters, Inc. (Sevimli Canavarlar, 2001)"
+    },
+    {
+      "letter": "Ş",
+      "rule": "starts",
+      "question": "Nolan'ın Joker'li Batman filmi The Dark Knight'ın Türkçe adı: \"Kara ...\"",
+      "answers": [
+        "Şövalye"
+      ],
+      "film": "The Dark Knight (Kara Şövalye, 2008)"
+    },
+    {
+      "letter": "T",
+      "rule": "starts",
+      "question": "Çekici Mjölnir'i yalnızca \"layık olanın\" kaldırabildiği gök gürültüsü tanrısı.",
+      "answers": [
+        "Thor"
+      ],
+      "film": "Thor (2011)"
+    },
+    {
+      "letter": "U",
+      "rule": "starts",
+      "question": "Esaretin Bedeli'nde Andy'nin Red'e mektubunda \"iyi bir şey, belki de en iyisi\" dediği duygu.",
+      "answers": [
+        "Umut"
+      ],
+      "film": "The Shawshank Redemption (Esaretin Bedeli, 1994)"
+    },
+    {
+      "letter": "Ü",
+      "rule": "starts",
+      "question": "Külkedisi'ni iki kızıyla birlikte hizmetçi gibi çalıştıran kötü kalpli kadın.",
+      "answers": [
+        "Üvey anne",
+        "Üvey"
+      ],
+      "film": "Cinderella (Külkedisi, 1950)"
+    },
+    {
+      "letter": "V",
+      "rule": "starts",
+      "question": "Baba'da Marlon Brando'nun canlandırdığı, \"reddedemeyeceği bir teklif\" yapan aile reisi: Don ... Corleone",
+      "answers": [
+        "Vito",
+        "Vito Corleone"
+      ],
+      "film": "The Godfather (Baba, 1972)"
+    },
+    {
+      "letter": "Y",
+      "rule": "starts",
+      "question": "Vizontele, Neşeli Hayat ve Ekşi Elmalar'ın yönetmeni ve oyuncusu.",
+      "answers": [
+        "Yılmaz Erdoğan",
+        "Yılmaz"
+      ],
+      "film": "Ekşi Elmalar (2016)"
+    },
+    {
+      "letter": "Z",
+      "rule": "starts",
+      "question": "Geleceğe Dönüş'te Doc Brown'ın DeLorean'ı aslında bir ...",
+      "answers": [
+        "Zaman makinesi",
+        "Zaman"
+      ],
+      "film": "Back to the Future (Geleceğe Dönüş, 1985)"
+    }
+  ]
+}

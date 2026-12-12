@@ -4,7 +4,7 @@
   "level": 5,
   "levelName": "Orta-Zor",
   "description": "Hitchcock'un gerilimi, Ghibli'nin büyüsü, Yeşilçam'ın kahkahası.",
-  "timeLimitSec": 240,
+  "timeLimitSec": 300,
   "questions": [
     {
       "letter": "A",

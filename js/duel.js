@@ -1,9 +1,10 @@
 // Düello ekranı: aynı ekranda iki oyuncu, tek çark, sırayla harf, kapma hakkı.
 
-import { SITE_NAME } from './config.js';
-import { DuelGame } from './duel-game.js';
-import { createWheel } from './wheel.js';
-import { isCorrect } from './answer-check.js';
+import { SITE_NAME } from './config.js?v=6';
+import { DuelGame } from './duel-game.js?v=6';
+import { JOKER_SECONDS } from './game.js?v=6';
+import { createWheel } from './wheel.js?v=6';
+import { isCorrect } from './answer-check.js?v=6';
 
 const $ = (id) => document.getElementById(id);
 const NAMES_KEY = 'jenerik.duel.names.v1';
@@ -17,6 +18,7 @@ let game;
 let wheel;
 let timerId = null;
 let nextEpisodeId = null;
+let nextTitle = '';
 
 function formatTime(sec) {
   return `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`;
@@ -41,7 +43,23 @@ function render() {
   $('timer').classList.toggle('low', game.timeLeft <= 5 && !game.finished);
   $('s1').textContent = game.scores[0];
   $('s2').textContent = game.scores[1];
-  if (game.finished) return;
+  $('m-timer').textContent = formatTime(game.timeLeft);
+  $('m-timer').classList.toggle('low', game.timeLeft <= 5 && !game.finished);
+  $('m-s1').textContent = game.scores[0];
+  $('m-s2').textContent = game.scores[1];
+  if (game.finished) {
+    document.querySelectorAll('.joker').forEach((b) => { b.disabled = true; });
+    return;
+  }
+  const own = game.jokers[game.active];
+  document.querySelectorAll('.joker').forEach((b) => {
+    const k = b.dataset.joker;
+    const armed = k === 'sans' && game.chanceArmed;
+    b.disabled = !own[k];
+    b.classList.toggle('used', !own[k] && !armed);
+    b.classList.toggle('armed', armed);
+  });
+  $('jokers').className = `jokers p${game.active + 1}`;
 
   const p = game.active;
   const cls = `p${p + 1}`;
@@ -55,10 +73,10 @@ function render() {
   const q = game.question;
   $('badge').textContent = q.letter;
   $('question').textContent = q.question;
-  const card = $('q-card');
-  card.className = `q-card ${cls}`;
-  void card.offsetWidth; // animasyonu yeniden başlat
-  card.classList.add('enter');
+  $('q-card').className = `q-card ${cls}`;
+  const hint = game.hints[game.current];
+  $('hint').hidden = !hint;
+  $('hint').textContent = hint || '';
 }
 
 function feedback(kind, text) {
@@ -77,6 +95,8 @@ function describe(ev) {
   } else if (ev.type === 'steal') {
     const why = { wrong: 'bilemedi', pass: 'pas dedi', timeout: 'süresi doldu' }[ev.reason];
     feedback('pas', `${who(ev.from)} ${why}. ${who(ev.to)}, harfi kapmak için ${STEAL_SEC} saniyen var!`);
+  } else if (ev.type === 'retry') {
+    feedback('pas', `İkinci Şans işe yaradı, ${who(ev.player)}: bir hakkın daha var.`);
   } else if (ev.type === 'missed') {
     feedback('bad', `Kimse bilemedi. Cevap: ${q.answers[0]} (${q.film})`);
   }
@@ -162,7 +182,7 @@ function endGame() {
     }
     body.append(qt, ans, meta);
     game.given[i].forEach((g, p) => {
-      if (!g || isCorrect(g, q.answers)) return;
+      if (!g || isCorrect(g, q)) return;
       const gp = document.createElement('p');
       gp.className = 'given';
       gp.textContent = `${game.names[p]}: ${g}`;
@@ -209,13 +229,24 @@ function bindControls() {
       return;
     }
     input.value = '';
-    act(game.answer(isCorrect(typed, game.question.answers), typed));
+    act(game.answer(isCorrect(typed, game.question), typed));
   });
   $('pass-btn').addEventListener('click', () => {
     if (game.finished || timerId === null) return;
     $('answer-input').value = '';
     act(game.pass());
   });
+  document.querySelectorAll('.joker').forEach((b) => b.addEventListener('click', () => {
+    if (game.finished || timerId === null || timerId === -1) return;
+    const k = b.dataset.joker;
+    const name = game.names[game.active];
+    if (!game.useJoker(k)) return;
+    if (k === 'harf') feedback('hint', `${name} Harf Al jokerini kullandı: kalıp sorunun altında.`);
+    if (k === 'sure') feedback('hint', `${name} Ek Süre jokerini kullandı: +${JOKER_SECONDS} saniye.`);
+    if (k === 'sans') feedback('hint', `${name} İkinci Şans jokerini kullandı.`);
+    render();
+    $('answer-input').focus();
+  }));
   $('end-btn').addEventListener('click', () => {
     if (timerId !== null && timerId !== -1 && confirm('Düelloyu şimdi bitirmek istiyor musunuz?')) endGame();
   });
@@ -229,8 +260,9 @@ async function findNextEpisode() {
     const ids = list.map((e) => e.id);
     const i = ids.indexOf(episodeId);
     nextEpisodeId = i >= 0 && i < ids.length - 1 ? ids[i + 1] : null;
+    nextTitle = nextEpisodeId ? list[i + 1].title : '';
   } catch { nextEpisodeId = null; }
-  $('replay-btn').textContent = nextEpisodeId ? `Rövanş: Bölüm ${nextEpisodeId}` : 'Rövanş';
+  $('replay-btn').textContent = nextEpisodeId ? `Rövanş: ${nextTitle}` : 'Rövanş';
 }
 
 async function init() {
@@ -245,7 +277,7 @@ async function init() {
   }
 
   document.title = `Düello · ${game.episode.title} · ${SITE_NAME}`;
-  $('ep-title').textContent = `#${game.episode.id} · ${game.episode.title}`;
+  $('ep-title').textContent = game.episode.title;
   $('start-title').textContent = game.episode.title;
   $('turn-sec').textContent = TURN_SEC;
   $('steal-sec').textContent = STEAL_SEC;

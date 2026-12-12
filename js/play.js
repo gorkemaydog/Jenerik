@@ -1,11 +1,11 @@
 // Oyun ekranı: bölümü yükler, motoru arayüze bağlar. İki mod: tek (yazarak) ve sunucu (Doğru/Yanlış/Pas).
 
-import { SITE_NAME } from './config.js';
-import { Game } from './game.js';
-import { createWheel } from './wheel.js';
-import { isCorrect } from './answer-check.js';
-import { saveResult } from './storage.js';
-import { onlineEnabled, getPlayer, submitScore } from './online.js';
+import { SITE_NAME } from './config.js?v=6';
+import { Game, JOKER_SECONDS } from './game.js?v=6';
+import { createWheel } from './wheel.js?v=6';
+import { isCorrect } from './answer-check.js?v=6';
+import { saveResult } from './storage.js?v=6';
+import { onlineEnabled, getPlayer, submitScore } from './online.js?v=6';
 
 const $ = (id) => document.getElementById(id);
 
@@ -35,6 +35,18 @@ function render() {
   $('c-ok').textContent = c.correct;
   $('c-bad').textContent = c.wrong;
   $('c-pas').textContent = c.passed;
+  $('m-timer').textContent = formatTime(game.timeLeft);
+  $('m-timer').classList.toggle('low', game.timeLeft <= 30);
+  $('m-ok').textContent = c.correct;
+  $('m-bad').textContent = c.wrong;
+  $('m-pas').textContent = c.passed;
+  document.querySelectorAll('.joker').forEach((b) => {
+    const k = b.dataset.joker;
+    const armed = k === 'sans' && game.secondChance === game.current && !game.finished;
+    b.disabled = !game.jokers[k] || game.finished;
+    b.classList.toggle('used', !game.jokers[k] && !armed);
+    b.classList.toggle('armed', armed);
+  });
   if (game.finished) return;
 
   const q = game.question;
@@ -43,10 +55,9 @@ function render() {
   $('question').textContent = q.question;
   $('host-answer').textContent = q.answers[0];
   $('host-film').textContent = q.film;
-  const panel = $('q-card');
-  panel.classList.remove('enter');
-  void panel.offsetWidth; // animasyonu yeniden başlat
-  panel.classList.add('enter');
+  const hint = game.hints[game.current];
+  $('hint').hidden = !hint;
+  $('hint').textContent = hint || '';
 }
 
 function feedback(kind, text) {
@@ -67,8 +78,9 @@ function act(kind, typed = null) {
   } else if (kind === 'correct') {
     game.answer(true, typed);
     feedback('ok', `✓ Doğru! ${q.answers[0]}`);
+  } else if (game.answer(false, typed) === 'retry') {
+    feedback('pas', 'İkinci Şans işe yaradı: bu cevap yanlış ama bir hakkın daha var.');
   } else {
-    game.answer(false, typed);
     feedback('bad', `✗ Yanlış. Doğru cevap: ${q.answers[0]}`);
   }
   render();
@@ -182,7 +194,7 @@ function bindControls() {
       return;
     }
     input.value = '';
-    act(isCorrect(typed, game.question.answers) ? 'correct' : 'wrong', typed);
+    act(isCorrect(typed, game.question) ? 'correct' : 'wrong', typed);
   });
   $('pass-btn').addEventListener('click', () => {
     $('answer-input').value = '';
@@ -195,6 +207,17 @@ function bindControls() {
     act('reveal');
     $('answer-input').focus();
   });
+
+  document.querySelectorAll('.joker').forEach((b) => b.addEventListener('click', () => {
+    if (game.finished || timerId === null || timerId === -1) return;
+    const k = b.dataset.joker;
+    if (!game.useJoker(k)) return;
+    if (k === 'harf') feedback('hint', 'Harf Al: cevabın kalıbı sorunun altında.');
+    if (k === 'sure') feedback('hint', `Ek Süre: +${JOKER_SECONDS} saniye eklendi.`);
+    if (k === 'sans') feedback('hint', 'İkinci Şans: bu harfte yanlış cevap verirsen bir hakkın daha olacak.');
+    render();
+    if (mode === 'tek') $('answer-input').focus();
+  }));
 
   $('h-ok').addEventListener('click', () => act('correct'));
   $('h-bad').addEventListener('click', () => act('wrong'));
@@ -237,12 +260,12 @@ async function init() {
   }
 
   document.title = `${game.episode.title} · ${SITE_NAME}`;
-  $('ep-title').textContent = `#${game.episode.id} · ${game.episode.title}`;
+  $('ep-title').textContent = game.episode.title;
   $('mode-label').textContent = mode === 'sunucu' ? 'Sunucu modu' : 'Tek oyuncu';
   $('start-title').textContent = game.episode.title;
   $('start-text').textContent = mode === 'sunucu'
-    ? `${game.questions.length} harf, ${formatTime(game.episode.timeLimitSec)} süre. Soruları yüksek sesle oku; yarışmacı cevap verdikçe D (doğru), Y (yanlış) veya P (pas) tuşuna bas.`
-    : `${game.questions.length} harf, ${formatTime(game.episode.timeLimitSec)} süre. Cevabı yaz, Enter'a bas. Bilmiyorsan Pas'a bas, tur sonunda o harfe dönersin. Hiç bilemiyorsan "Cevabı gör".`;
+    ? `${game.questions.length} harf, ${formatTime(game.episode.timeLimitSec)} süre. Soruları yüksek sesle oku; yarışmacı cevap verdikçe D (doğru), Y (yanlış) veya P (pas) tuşuna bas. 3 jokerin var: Harf Al, Ek Süre, İkinci Şans.`
+    : `${game.questions.length} harf, ${formatTime(game.episode.timeLimitSec)} süre. Cevabı yaz, Enter'a bas. Bilmiyorsan Pas'a bas, tur sonunda o harfe dönersin. Takılırsan 3 jokerin var: Harf Al, Ek Süre, İkinci Şans.`;
 
   wheel = createWheel($('wheel-wrap'), game.questions.map((q) => q.letter));
   $('timer').textContent = formatTime(game.timeLeft);

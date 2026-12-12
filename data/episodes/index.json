@@ -16,11 +16,27 @@
     "questionCount": 28
   },
   {
+    "id": "008",
+    "title": "Matine",
+    "level": 2,
+    "levelName": "Kolay",
+    "description": "Cumartesi öğleden sonrası filmleri: büyücüler, Jedi'lar ve Yeşilçam'ın sevilen yüzleri.",
+    "questionCount": 28
+  },
+  {
     "id": "003",
     "title": "İlk Gösterim",
     "level": 3,
     "levelName": "Kolay-Orta",
     "description": "Filmleri biliyorsun, peki ayrıntıları? Bilinen klasiklerin bilinmeyen anları.",
+    "questionCount": 28
+  },
+  {
+    "id": "009",
+    "title": "Altyazı",
+    "level": 3,
+    "levelName": "Kolay-Orta",
+    "description": "Yönetmeni bul, oyuncuyu tanı: kameranın önünden ve arkasından sorular.",
     "questionCount": 28
   },
   {
@@ -45,6 +61,14 @@
     "level": 6,
     "levelName": "Zor",
     "description": "Kamera arkasına geç: yönetmenlerin imzası olan sahneler ve takıntılar.",
+    "questionCount": 28
+  },
+  {
+    "id": "010",
+    "title": "Gece Seansı",
+    "level": 6,
+    "levelName": "Zor",
+    "description": "Bergman'ın sessizliği, Kubrick'in mum ışığı, Viyana'da bir plakçı: ayrıntı avcılarına.",
     "questionCount": 28
   },
   {

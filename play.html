@@ -6,8 +6,8 @@
   <title>Jenerik</title>
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://ryzwvdrrckxxxhdnokrr.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="no-referrer">
-  <script src="js/guard.js?v=5"></script>
-  <link rel="stylesheet" href="css/style.css?v=5">
+  <script src="js/guard.js?v=6"></script>
+  <link rel="stylesheet" href="css/style.css?v=6">
 </head>
 <body class="play">
   <header class="topbar">
@@ -30,9 +30,14 @@
     </section>
 
     <section class="panel">
+      <div class="m-status" aria-hidden="true">
+        <span class="m-timer" id="m-timer">0:00</span>
+        <span class="m-tally"><i class="t-ok"></i><b id="m-ok">0</b><i class="t-bad"></i><b id="m-bad">0</b><i class="t-pas"></i><b id="m-pas">0</b></span>
+      </div>
       <div class="q-card" id="q-card">
         <div class="rule"><span class="badge" id="badge">A</span><span id="rule-text">ile başlar</span></div>
         <p class="question" id="question">&nbsp;</p>
+        <p class="hint" id="hint" hidden></p>
       </div>
 
       <form id="answer-form" class="player-controls" autocomplete="off">
@@ -58,6 +63,11 @@
         <button type="button" id="h-reveal" class="link-btn">Cevabı gizle (G)</button>
       </div>
 
+      <div class="jokers" id="jokers" aria-label="Jokerler">
+        <button type="button" class="joker" data-joker="harf" title="Cevabın harf sayısını, kelimelerin ilk harflerini ve son harfi gösterir"><span class="j-icon" aria-hidden="true">A_</span>Harf Al</button>
+        <button type="button" class="joker" data-joker="sure" title="Süreye 30 saniye ekler"><span class="j-icon" aria-hidden="true">+30</span>Ek Süre</button>
+        <button type="button" class="joker" data-joker="sans" title="Bu harfte yanlış cevap verirsen bir hakkın daha olur"><span class="j-icon" aria-hidden="true">×2</span>İkinci Şans</button>
+      </div>
       <p class="feedback" id="feedback" aria-live="polite"></p>
       <button type="button" id="end-btn" class="link-btn end">Oyunu bitir</button>
     </section>
@@ -90,6 +100,6 @@
     </div>
   </div>
 
-  <script type="module" src="js/play.js?v=5"></script>
+  <script type="module" src="js/play.js?v=6"></script>
 </body>
 </html>

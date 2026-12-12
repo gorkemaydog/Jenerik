@@ -1,0 +1,287 @@
+{
+  "id": "009",
+  "title": "Altyazı",
+  "level": 3,
+  "levelName": "Kolay-Orta",
+  "description": "Yönetmeni bul, oyuncuyu tanı: kameranın önünden ve arkasından sorular.",
+  "timeLimitSec": 260,
+  "questions": [
+    {
+      "letter": "A",
+      "rule": "starts",
+      "question": "Montmartre'daki bir kafede garsonluk yapan, insanları gizlice mutlu etmeye çalışan Fransız kız.",
+      "answers": [
+        "Amélie",
+        "Amelie Poulain"
+      ],
+      "film": "Amélie (Amelie, 2001)"
+    },
+    {
+      "letter": "B",
+      "rule": "starts",
+      "question": "Parasite ile hem Altın Palmiye'yi hem En İyi Film Oscar'ını kazanan Güney Koreli yönetmen.",
+      "answers": [
+        "Bong Joon-ho",
+        "Bong"
+      ],
+      "film": "Parasite (Parazit, 2019)"
+    },
+    {
+      "letter": "C",
+      "rule": "starts",
+      "question": "Memento, Inception ve Oppenheimer'ın yönetmeni.",
+      "answers": [
+        "Christopher Nolan",
+        "Nolan"
+      ],
+      "film": "Oppenheimer (2023)"
+    },
+    {
+      "letter": "Ç",
+      "rule": "starts",
+      "question": "Şevket Çoruh, İlker Ayrık ve Murat Akkoyunlu'nun başını çektiği, seri hâline gelen 2010 yapımı Türk komedisi.",
+      "answers": [
+        "Çakallarla Dans"
+      ],
+      "film": "Çakallarla Dans (2010)"
+    },
+    {
+      "letter": "D",
+      "rule": "starts",
+      "question": "Training Day'deki yozlaşmış narkotik polisi Alonzo rolüyle Oscar alan aktör.",
+      "answers": [
+        "Denzel Washington",
+        "Denzel"
+      ],
+      "film": "Training Day (2001)"
+    },
+    {
+      "letter": "E",
+      "rule": "starts",
+      "question": "Elleri yerine makas olan, çalıları heykel gibi budayan Tim Burton kahramanı.",
+      "answers": [
+        "Edward",
+        "Edward Scissorhands"
+      ],
+      "film": "Edward Scissorhands (Makas Eller, 1990)"
+    },
+    {
+      "letter": "F",
+      "rule": "starts",
+      "question": "Okulu kırıp Chicago'yu gezen, kameraya dönüp seyirciyle konuşan lise öğrencisi: ... Bueller",
+      "answers": [
+        "Ferris",
+        "Ferris Bueller"
+      ],
+      "film": "Ferris Bueller's Day Off (1986)"
+    },
+    {
+      "letter": "G",
+      "rule": "starts",
+      "question": "Lady Bird, Little Women ve Barbie'nin yönetmeni.",
+      "answers": [
+        "Greta Gerwig",
+        "Gerwig",
+        "Greta"
+      ],
+      "film": "Barbie (2023)"
+    },
+    {
+      "letter": "H",
+      "rule": "starts",
+      "question": "Inception'ın \"BRAAAM\"ını ve Interstellar'ın org müziğini besteleyen Alman besteci.",
+      "answers": [
+        "Hans Zimmer",
+        "Zimmer"
+      ],
+      "film": "Interstellar (Yıldızlararası, 2014)"
+    },
+    {
+      "letter": "I",
+      "rule": "starts",
+      "question": "Scorsese'nin De Niro, Pacino ve Pesci'yi yıllar sonra buluşturduğu, gençleştirme efektli 2019 filmi.",
+      "answers": [
+        "Irishman",
+        "The Irishman"
+      ],
+      "film": "The Irishman (2019)"
+    },
+    {
+      "letter": "İ",
+      "rule": "starts",
+      "question": "Park Chan-wook'un, sebebini bilmeden yıllarca bir odaya kapatılan adamı anlatan Oldboy filminin Türkçe adı.",
+      "answers": [
+        "İhtiyar Delikanlı"
+      ],
+      "film": "Oldboy (İhtiyar Delikanlı, 2003)"
+    },
+    {
+      "letter": "J",
+      "rule": "starts",
+      "question": "Ace Ventura, The Mask ve The Truman Show'un yıldızı.",
+      "answers": [
+        "Jim Carrey",
+        "Carrey"
+      ],
+      "film": "The Truman Show (Truman Show, 1998)"
+    },
+    {
+      "letter": "K",
+      "rule": "starts",
+      "question": "Tiffany'de Kahvaltı'da Holly Golightly'nin isim bile koymadığı, sadece ... diye seslendiği turuncu tekir.",
+      "answers": [
+        "Kedi",
+        "Cat"
+      ],
+      "film": "Breakfast at Tiffany's (Tiffany'de Kahvaltı, 1961)"
+    },
+    {
+      "letter": "L",
+      "rule": "starts",
+      "question": "Bill Murray ile Scarlett Johansson'ın Tokyo'daki bir otelde tanıştığı Sofia Coppola filminin İngilizce adı.",
+      "answers": [
+        "Lost in Translation"
+      ],
+      "film": "Lost in Translation (Bir Konuşabilsek, 2003)"
+    },
+    {
+      "letter": "M",
+      "rule": "starts",
+      "question": "Taxi Driver, Goodfellas ve The Departed'ın yönetmeni.",
+      "answers": [
+        "Martin Scorsese",
+        "Scorsese"
+      ],
+      "film": "Taxi Driver (Taksi Şoförü, 1976)"
+    },
+    {
+      "letter": "N",
+      "rule": "starts",
+      "question": "Hugh Grant'in kitapçı, Julia Roberts'ın dünyaca ünlü oyuncu olduğu, adını Londra'nın bir semtinden alan film.",
+      "answers": [
+        "Notting Hill"
+      ],
+      "film": "Notting Hill (1999)"
+    },
+    {
+      "letter": "O",
+      "rule": "starts",
+      "question": "Citizen Kane'i 25 yaşında hem yöneten hem başrolünü oynayan dâhi.",
+      "answers": [
+        "Orson Welles",
+        "Welles",
+        "Orson"
+      ],
+      "film": "Citizen Kane (Yurttaş Kane, 1941)"
+    },
+    {
+      "letter": "Ö",
+      "rule": "starts",
+      "question": "Ters Yüz'de başından alevler fışkıran kırmızı duygu.",
+      "answers": [
+        "Öfke"
+      ],
+      "film": "Inside Out (Ters Yüz, 2015)"
+    },
+    {
+      "letter": "P",
+      "rule": "starts",
+      "question": "American Psycho'da kartvizit kıskançlığından cinayete uzanan Wall Street yatırımcısı.",
+      "answers": [
+        "Patrick Bateman",
+        "Patrick",
+        "Bateman"
+      ],
+      "film": "American Psycho (Amerikan Sapığı, 2000)"
+    },
+    {
+      "letter": "R",
+      "rule": "starts",
+      "question": "Alien, Blade Runner ve Gladiator'ın yönetmeni.",
+      "answers": [
+        "Ridley Scott",
+        "Ridley"
+      ],
+      "film": "Alien (Yaratık, 1979)"
+    },
+    {
+      "letter": "S",
+      "rule": "starts",
+      "question": "Schindler'in Listesi ile ilk yönetmenlik Oscar'ını kazanan, Jaws ve E.T.'nin yönetmeni.",
+      "answers": [
+        "Steven Spielberg",
+        "Spielberg"
+      ],
+      "film": "Schindler's List (Schindler'in Listesi, 1993)"
+    },
+    {
+      "letter": "Ş",
+      "rule": "starts",
+      "question": "Charlie Chaplin'in melon şapkalı, bastonlu serserisinin Türkiye'de bilinen adı.",
+      "answers": [
+        "Şarlo",
+        "Charlot"
+      ],
+      "film": "Modern Times (Asri Zamanlar, 1936)"
+    },
+    {
+      "letter": "T",
+      "rule": "starts",
+      "question": "Forrest Gump, Cast Away ve Saving Private Ryan'ın yıldızı; Woody'ye de sesini verdi.",
+      "answers": [
+        "Tom Hanks",
+        "Hanks"
+      ],
+      "film": "Cast Away (Yeni Hayat, 2000)"
+    },
+    {
+      "letter": "U",
+      "rule": "starts",
+      "question": "Kill Bill'in Gelin'i, Pulp Fiction'ın Mia Wallace'ı olan aktris.",
+      "answers": [
+        "Uma Thurman",
+        "Uma"
+      ],
+      "film": "Pulp Fiction (Ucuz Roman, 1994)"
+    },
+    {
+      "letter": "Ü",
+      "rule": "starts",
+      "question": "Viyana'nın kanalizasyonlarındaki kovalamaca ve dönme dolap sahnesiyle bilinen 1949 Carol Reed filminin Türkçe adı.",
+      "answers": [
+        "Üçüncü Adam"
+      ],
+      "film": "The Third Man (Üçüncü Adam, 1949)"
+    },
+    {
+      "letter": "V",
+      "rule": "starts",
+      "question": "Guy Fawkes maskeli, kendine tek harfli bir isim veren anarşistin filmi (İngilizce adı).",
+      "answers": [
+        "V for Vendetta",
+        "Vendetta",
+        "V"
+      ],
+      "film": "V for Vendetta (2005)"
+    },
+    {
+      "letter": "Y",
+      "rule": "starts",
+      "question": "İdam mahkûmu John Coffey'nin mucizeler gösterdiği hapishane koridorunun adını taşıyan film (Türkçe).",
+      "answers": [
+        "Yeşil Yol"
+      ],
+      "film": "The Green Mile (Yeşil Yol, 1999)"
+    },
+    {
+      "letter": "Z",
+      "rule": "starts",
+      "question": "Forrest Gump ve Geleceğe Dönüş'ün yönetmeni: Robert ...",
+      "answers": [
+        "Zemeckis",
+        "Robert Zemeckis"
+      ],
+      "film": "Forrest Gump (1994)"
+    }
+  ]
+}

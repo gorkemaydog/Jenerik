@@ -47,11 +47,9 @@ for (const entry of index) {
     const L = lower(q.letter);
     q.answers.forEach((a, i) => {
       const A = lower(a);
-      // İlk (resmi) cevap kurala tam uymalı. Alternatiflerde bir kelimenin o harfle başlaması yeter
-      // ("Cameron" için "James Cameron" gibi).
-      const words = A.split(/[\s\-.]+/).filter(Boolean);
-      const ok = A.startsWith(L) || (i > 0 && words.some((w) => w.startsWith(L)));
-      if (!ok) err(`${tag} "${a}" kurala uymuyor (${q.rule})`);
+      // İlk (resmi, ekranda gösterilen) cevap o harfle başlamalı. Alternatifler serbesttir:
+      // oyuncunun yazabileceği soyad, takma ad ya da İngilizce karşılık olabilir ("Linguini" için "Alfredo").
+      if (i === 0 && !A.startsWith(L)) err(`${tag} "${a}" kurala uymuyor (${q.rule})`);
       if (lower(q.question).includes(A) && A.length > 3) warn(`${tag} cevap "${a}" soru metninde geçiyor`);
     });
 

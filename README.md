@@ -35,6 +35,7 @@ node tools/validate.js
 | `hakkinda.html` | Hakkında, telif, gizlilik ve kaldırma talepleri |
 | `js/guard.js` | Başka sitelerin Jenerik'i iframe içinde göstermesini engeller |
 | `fonts/` | Siteyle birlikte gelen fontlar (SIL OFL 1.1) |
+| `tools/bump-version.sh` | Yayından sonra tarayıcıların eski dosyaları kullanmaması için sürüm etiketini artırır |
 | `LICENSE` | Tüm hakları saklıdır (fontlar hariç) |
 | `data/episodes/` | Bölümler (`index.json` + `001.json` …) |
 | `docs/soru-yazim-rehberi.md` | Soru yazma kuralları |

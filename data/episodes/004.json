@@ -4,7 +4,7 @@
   "level": 4,
   "levelName": "Orta",
   "description": "İkonik arabalar, kokteyller, silahlar: perdeden akılda kalan eşyalar.",
-  "timeLimitSec": 240,
+  "timeLimitSec": 280,
   "questions": [
     {
       "letter": "A",

@@ -1,0 +1,292 @@
+{
+  "id": "010",
+  "title": "Gece Seansı",
+  "level": 6,
+  "levelName": "Zor",
+  "description": "Bergman'ın sessizliği, Kubrick'in mum ışığı, Viyana'da bir plakçı: ayrıntı avcılarına.",
+  "timeLimitSec": 340,
+  "questions": [
+    {
+      "letter": "A",
+      "rule": "starts",
+      "question": "Before Sunrise'da Jesse ile Céline'in dinleme kabininde sessizce bakıştığı Viyana plakçısının adı.",
+      "answers": [
+        "Alt & Neu",
+        "Alt und Neu",
+        "Alt Neu",
+        "Alt and Neu"
+      ],
+      "film": "Before Sunrise (Gün Doğmadan, 1995)"
+    },
+    {
+      "letter": "B",
+      "rule": "starts",
+      "question": "Kubrick'in, sahneleri yalnızca mum ışığıyla çekebilmek için NASA'nın Zeiss lenslerini kullandığı 18. yüzyıl filmi.",
+      "answers": [
+        "Barry Lyndon"
+      ],
+      "film": "Barry Lyndon (1975)"
+    },
+    {
+      "letter": "C",
+      "rule": "starts",
+      "question": "Before Sunset'te, Jesse'nin dokuz yıl sonra Paris'te bir kitapçıda yeniden karşılaştığı Fransız kadın.",
+      "answers": [
+        "Céline",
+        "Celine"
+      ],
+      "film": "Before Sunset (Gün Batmadan, 2004)"
+    },
+    {
+      "letter": "Ç",
+      "rule": "starts",
+      "question": "Bergman'ın, kıpkırmızı odalarda ölmekte olan Agnes ve iki kız kardeşini anlatan 1972 filminin Türkçe adı.",
+      "answers": [
+        "Çığlıklar ve Fısıltılar",
+        "Çığlıklar"
+      ],
+      "film": "Cries and Whispers (Çığlıklar ve Fısıltılar, 1972)"
+    },
+    {
+      "letter": "D",
+      "rule": "starts",
+      "question": "Lars von Trier'in, evlerin yere tebeşirle çizildiği çıplak bir sahnede geçen Nicole Kidman'lı filmi.",
+      "answers": [
+        "Dogville"
+      ],
+      "film": "Dogville (2003)"
+    },
+    {
+      "letter": "E",
+      "rule": "starts",
+      "question": "Gus Van Sant'ın, bir lisedeki katliam gününü uzun takip çekimleriyle anlatıp Altın Palmiye aldığı filmin İngilizce adı.",
+      "answers": [
+        "Elephant"
+      ],
+      "film": "Elephant (Fil, 2003)"
+    },
+    {
+      "letter": "F",
+      "rule": "starts",
+      "question": "Bergman'ın, Ekdahl ailesinin iki çocuğu üzerinden sinemaya veda ettiği 1982 filmi.",
+      "answers": [
+        "Fanny ve Alexander",
+        "Fanny and Alexander",
+        "Fanny och Alexander",
+        "Fanny"
+      ],
+      "film": "Fanny and Alexander (Fanny ve Alexander, 1982)"
+    },
+    {
+      "letter": "G",
+      "rule": "starts",
+      "question": "Serseri Aşıklar (À bout de souffle) ile Fransız Yeni Dalgası'nı başlatan yönetmen: Jean-Luc ...",
+      "answers": [
+        "Godard",
+        "Jean-Luc Godard"
+      ],
+      "film": "Breathless (Serseri Aşıklar, 1960)"
+    },
+    {
+      "letter": "H",
+      "rule": "starts",
+      "question": "Funny Games, Caché ve Amour'un Avusturyalı yönetmeni.",
+      "answers": [
+        "Haneke",
+        "Michael Haneke"
+      ],
+      "film": "Amour (Aşk, 2012)"
+    },
+    {
+      "letter": "I",
+      "rule": "starts",
+      "question": "Güz Sonatı'nda ünlü piyanist anneyi oynayan, adaşı olan yönetmenle tek filmini çeken Casablanca yıldızı.",
+      "answers": [
+        "Ingrid Bergman",
+        "Ingrid"
+      ],
+      "film": "Autumn Sonata (Güz Sonatı, 1978)"
+    },
+    {
+      "letter": "İ",
+      "rule": "starts",
+      "question": "Nuri Bilge Ceylan'ın, kendisi ve eşi Ebru Ceylan'ı bir çiftin ayrılığında başrole koyduğu 2006 filmi.",
+      "answers": [
+        "İklimler"
+      ],
+      "film": "İklimler (2006)"
+    },
+    {
+      "letter": "J",
+      "rule": "starts",
+      "question": "Paterson, Dead Man ve Coffee and Cigarettes'in yönetmeni: Jim ...",
+      "answers": [
+        "Jarmusch",
+        "Jim Jarmusch"
+      ],
+      "film": "Paterson (2016)"
+    },
+    {
+      "letter": "K",
+      "rule": "starts",
+      "question": "On Emir'i Varşova'daki bir sitenin sakinleri üzerinden on filmde anlatan Dekalog'un yönetmeni.",
+      "answers": [
+        "Kieslowski",
+        "Krzysztof Kieslowski",
+        "Kieślowski"
+      ],
+      "film": "Dekalog (1989)"
+    },
+    {
+      "letter": "L",
+      "rule": "starts",
+      "question": "Persona'da konuşmayı reddeden aktris Elisabet Vogler'i oynayan Norveçli oyuncu.",
+      "answers": [
+        "Liv Ullmann",
+        "Ullmann"
+      ],
+      "film": "Persona (1966)"
+    },
+    {
+      "letter": "M",
+      "rule": "starts",
+      "question": "Yedinci Mühür'de Ölüm'le satranç oynayan şövalyeyi canlandıran, sonra The Exorcist'te rahip olan İsveçli aktör.",
+      "answers": [
+        "Max von Sydow",
+        "von Sydow",
+        "Sydow"
+      ],
+      "film": "The Seventh Seal (Yedinci Mühür, 1957)"
+    },
+    {
+      "letter": "N",
+      "rule": "starts",
+      "question": "Bir Zamanlar Amerika'da Robert De Niro'nun oynadığı, 35 yıl sonra New York'a dönen gangsterin lakabı.",
+      "answers": [
+        "Noodles"
+      ],
+      "film": "Once Upon a Time in America (Bir Zamanlar Amerika, 1984)"
+    },
+    {
+      "letter": "O",
+      "rule": "starts",
+      "question": "Kill Bill'de Gelin'in sarı tulumunun altına giydiği, sarı-siyah ikonik ayakkabıların Japon markası.",
+      "answers": [
+        "Onitsuka Tiger",
+        "Onitsuka",
+        "Asics Onitsuka Tiger"
+      ],
+      "film": "Kill Bill: Vol. 1 (2003)"
+    },
+    {
+      "letter": "Ö",
+      "rule": "starts",
+      "question": "Kasabadaki otelin katibi Zebercet'in yalnızlığını anlatan Anayurt Oteli'nin yönetmeni.",
+      "answers": [
+        "Ömer Kavur",
+        "Kavur"
+      ],
+      "film": "Anayurt Oteli (1987)"
+    },
+    {
+      "letter": "P",
+      "rule": "starts",
+      "question": "Wim Wenders'ın, Travis'in çölde amaçsızca yürüdüğü sahneyle açılan, adını bir Teksas kasabasından alan filmi.",
+      "answers": [
+        "Paris, Texas",
+        "Paris Texas"
+      ],
+      "film": "Paris, Texas (1984)",
+      "exact": true
+    },
+    {
+      "letter": "R",
+      "rule": "starts",
+      "question": "Blade Runner'da \"Yağmurdaki gözyaşları gibi\" monoloğunu söyleyen replikant: ... Batty",
+      "answers": [
+        "Roy",
+        "Roy Batty"
+      ],
+      "film": "Blade Runner (Bıçak Sırtı, 1982)"
+    },
+    {
+      "letter": "S",
+      "rule": "starts",
+      "question": "Tarkovski'nin, insanları en derin arzularının gerçekleştiği \"Bölge\"ye götüren rehberin filmi.",
+      "answers": [
+        "Stalker"
+      ],
+      "film": "Stalker (1979)"
+    },
+    {
+      "letter": "Ş",
+      "rule": "starts",
+      "question": "Yılmaz Güney cezaevindeyken onun senaryosuyla Yol'u çeken yönetmen.",
+      "answers": [
+        "Şerif Gören",
+        "Gören"
+      ],
+      "film": "Yol (1982)"
+    },
+    {
+      "letter": "T",
+      "rule": "starts",
+      "question": "Ozu'nun, Tokyo'daki çocuklarını ziyaret eden ama ilgi göremeyen yaşlı çifti anlatan 1953 filminin Türkçe adı.",
+      "answers": [
+        "Tokyo Hikâyesi",
+        "Tokyo Story"
+      ],
+      "film": "Tokyo Story (Tokyo Hikâyesi, 1953)"
+    },
+    {
+      "letter": "U",
+      "rule": "starts",
+      "question": "Mizoguchi'nin, savaş yıllarında hayalet bir soyluya kapılan çömlekçiyi anlattığı 1953 filmi.",
+      "answers": [
+        "Ugetsu",
+        "Ugetsu Monogatari"
+      ],
+      "film": "Ugetsu (1953)"
+    },
+    {
+      "letter": "Ü",
+      "rule": "starts",
+      "question": "Zeki Demirkubuz'un, borç batağındaki figüran İsa'nın hikâyesini anlattığı 1999 filmi.",
+      "answers": [
+        "Üçüncü Sayfa"
+      ],
+      "film": "Üçüncü Sayfa (1999)",
+      "exact": true
+    },
+    {
+      "letter": "V",
+      "rule": "starts",
+      "question": "Bisiklet Hırsızları ile İtalyan Yeni Gerçekçiliği'nin simgesi olan yönetmen.",
+      "answers": [
+        "Vittorio De Sica",
+        "De Sica",
+        "Vittorio"
+      ],
+      "film": "Bicycle Thieves (Bisiklet Hırsızları, 1948)"
+    },
+    {
+      "letter": "Y",
+      "rule": "starts",
+      "question": "Umut, Sürü ve Yol'un senaristi; Yol ile Cannes'da Altın Palmiye kazanan sinemacı.",
+      "answers": [
+        "Yılmaz Güney",
+        "Güney"
+      ],
+      "film": "Umut (1970)"
+    },
+    {
+      "letter": "Z",
+      "rule": "starts",
+      "question": "Takeshi Kitano'nun sarı saçlı, kör kılıç ustası olarak oynadığı 2003 samuray filmi.",
+      "answers": [
+        "Zatoichi"
+      ],
+      "film": "Zatoichi (2003)"
+    }
+  ]
+}

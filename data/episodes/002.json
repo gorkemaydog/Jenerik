@@ -4,7 +4,7 @@
   "level": 2,
   "levelName": "Kolay",
   "description": "Hafta sonu filmleri: Hogwarts'tan Narnia'ya, Karayipler'den Galaksi'ye.",
-  "timeLimitSec": 240,
+  "timeLimitSec": 200,
   "questions": [
     {
       "letter": "A",
@@ -32,7 +32,10 @@
       "question": "Han Solo'nun Millennium Falcon'daki iki metrelik, tüylü yardımcı pilotu.",
       "answers": [
         "Chewbacca",
-        "Chewie"
+        "Chewie",
+        "Çubaka",
+        "Chewbaka",
+        "Çubakka"
       ],
       "film": "Star Wars (Yıldız Savaşları, 1977)"
     },
@@ -91,7 +94,9 @@
       "question": "Sahibi öldükten sonra da yıllarca her akşam tren istasyonunda onu bekleyen sadık Akita köpeği.",
       "answers": [
         "Hachiko",
-        "Hachi"
+        "Hachi",
+        "Haçiko",
+        "Haçi"
       ],
       "film": "Hachi: A Dog's Tale (Hachiko: Bir Köpeğin Hikâyesi, 2009)"
     },
@@ -208,7 +213,8 @@
       "rule": "starts",
       "question": "Buz Devri'nde elindeki palamudu bir türlü saklayamayan, başına hep felaket gelen sincap.",
       "answers": [
-        "Scrat"
+        "Scrat",
+        "Skrat"
       ],
       "film": "Ice Age (Buz Devri, 2002)"
     },

@@ -60,3 +60,14 @@ Soru metninde de yabancı filmler önce İngilizce, parantez içinde Türkçe ya
 }
 ```
 Yeni bölüm eklerken `data/episodes/index.json` dosyasına da satır ekle.
+
+## Cevaplar ve alternatifler
+- `answers` listesindeki **ilk** cevap ekranda gösterilir ve o harfle başlamak zorundadır.
+- Sonrakiler alternatiftir, harfle başlamaları gerekmez: soyad, takma ad, İngilizce karşılık, Türkçe okunuş
+  ("Linguini" için "Alfredo", "Chewbacca" için "Çubaka").
+- Oyun kendiliğinden şunları kabul eder: büyük/küçük harf, Türkçe karakter (ı/i, ş/s...), boşluklar
+  ("lalaland"), rakam/yazı ("3" = "üç"), küçük yazım hataları ve çok kelimeli bir cevabın ayırt edici tek kelimesi
+  ("Uçan halı" için "halı"). Sorunun içinde zaten geçen kelimeler tek başına kabul edilmez.
+- Tek kelimenin kabul edilmesi yanlış olacaksa soruya `"exact": true` ekle ("Dokuz üç çeyrek" için "çeyrek" gibi).
+- Bölüm sırası `index.json`'daki sıradır; dosya numarası (`id`) puanlara bağlı olduğu için yayından sonra değiştirilmez.
+

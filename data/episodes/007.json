@@ -4,7 +4,7 @@
   "level": 7,
   "levelName": "Çok Zor",
   "description": "Festival salonlarının müdavimlerine: Bergman'dan Bong'a, Lynch'ten Ceylan'a.",
-  "timeLimitSec": 300,
+  "timeLimitSec": 360,
   "questions": [
     {
       "letter": "A",

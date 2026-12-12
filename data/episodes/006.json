@@ -4,7 +4,7 @@
   "level": 6,
   "levelName": "Zor",
   "description": "Kamera arkasına geç: yönetmenlerin imzası olan sahneler ve takıntılar.",
-  "timeLimitSec": 300,
+  "timeLimitSec": 320,
   "questions": [
     {
       "letter": "A",

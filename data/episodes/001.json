@@ -4,7 +4,7 @@
   "level": 1,
   "levelName": "Çok Kolay",
   "description": "Isınma turu: çizgi filmler, süper kahramanlar ve herkesin en az bir kez izlediği filmler.",
-  "timeLimitSec": 240,
+  "timeLimitSec": 180,
   "questions": [
     {
       "letter": "A",

@@ -6,8 +6,8 @@
   <title>Düello · Jenerik</title>
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="no-referrer">
-  <script src="js/guard.js?v=5"></script>
-  <link rel="stylesheet" href="css/style.css?v=5">
+  <script src="js/guard.js?v=6"></script>
+  <link rel="stylesheet" href="css/style.css?v=6">
 </head>
 <body class="play duel" data-mode="ikili">
   <header class="topbar">
@@ -30,11 +30,16 @@
     </section>
 
     <section class="panel">
+      <div class="m-status" aria-hidden="true">
+        <span class="m-timer" id="m-timer">0:30</span>
+        <span class="m-duel"><b class="p1" id="m-s1">0</b> – <b class="p2" id="m-s2">0</b></span>
+      </div>
       <p class="turn p1" id="turn" aria-live="polite">Sıra: 1. Oyuncu</p>
 
       <div class="q-card p1" id="q-card">
         <div class="rule"><span class="badge" id="badge">A</span><span>ile başlar</span></div>
         <p class="question" id="question">&nbsp;</p>
+        <p class="hint" id="hint" hidden></p>
       </div>
 
       <form id="answer-form" class="player-controls" autocomplete="off">
@@ -45,6 +50,11 @@
         </div>
       </form>
 
+      <div class="jokers" id="jokers" aria-label="Jokerler">
+        <button type="button" class="joker" data-joker="harf" title="Cevabın harf sayısını, kelimelerin ilk harflerini ve son harfi gösterir"><span class="j-icon" aria-hidden="true">A_</span>Harf Al</button>
+        <button type="button" class="joker" data-joker="sure" title="Bu hamleye 30 saniye ekler"><span class="j-icon" aria-hidden="true">+30</span>Ek Süre</button>
+        <button type="button" class="joker" data-joker="sans" title="Bu harfte yanlış cevap verirsen bir hakkın daha olur"><span class="j-icon" aria-hidden="true">×2</span>İkinci Şans</button>
+      </div>
       <p class="feedback" id="feedback" aria-live="polite"></p>
       <button type="button" id="end-btn" class="link-btn end">Oyunu bitir</button>
     </section>
@@ -62,6 +72,7 @@
       <ul class="duel-rules">
         <li>Harfler sırayla gelir: A mavi köşenin, B turuncu köşenin, C yine mavinin…</li>
         <li>Her hamle için <b id="turn-sec">30</b> saniye var. Bilemezsen ya da pas dersen rakibin <b id="steal-sec">15</b> saniyede harfi <b>kapabilir</b>.</li>
+        <li>Her oyuncunun 3 jokeri var: Harf Al, Ek Süre, İkinci Şans.</li>
         <li>Her doğru cevap 1 harf. En çok harfi alan kazanır.</li>
       </ul>
       <button type="submit" id="start-btn" class="btn primary big">Düello başlasın</button>
@@ -85,6 +96,6 @@
     </div>
   </div>
 
-  <script type="module" src="js/duel.js?v=5"></script>
+  <script type="module" src="js/duel.js?v=6"></script>
 </body>
 </html>
