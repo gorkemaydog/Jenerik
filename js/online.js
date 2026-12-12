@@ -1,7 +1,7 @@
 // Çevrim içi özellikler: isim alma, kurtarma koduyla giriş, puan gönderme, liderlik tablosu.
 // Supabase'in REST arayüzü (RPC) doğrudan fetch ile çağrılır; ek kütüphane yok.
 
-import { SUPABASE_URL, SUPABASE_KEY } from './config.js?v=14';
+import { SUPABASE_URL, SUPABASE_KEY } from './config.js?v=15';
 
 export const onlineEnabled = Boolean(SUPABASE_URL && SUPABASE_KEY);
 
