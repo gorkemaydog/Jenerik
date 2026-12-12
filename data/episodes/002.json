@@ -71,7 +71,7 @@
     {
       "letter": "F",
       "rule": "starts",
-      "question": "Tek Yüzük'ü yok etmek için Hüküm Dağı'na kadar yürüyen hobbit.",
+      "question": "Tek Yüzüğü yok etmek için Hüküm Dağı'na kadar yürüyen hobbit.",
       "answers": [
         "Frodo",
         "Frodo Baggins"
@@ -184,7 +184,7 @@
     {
       "letter": "Ö",
       "rule": "starts",
-      "question": "Prenses ve Kurbağa'da Tiana, kurbağa prense ne verince kendisi de kurbağaya dönüşür?",
+      "question": "Prenses ve Kurbağa'da Tiana, kurbağaya dönüşmüş Prens Naveen'i kurtarmak için ona bir şey verir; ama büyü bozulmaz, Tiana da kurbağaya dönüşür. Tiana prense ne vermiştir?",
       "answers": [
         "Öpücük",
         "Öpmek",
@@ -246,7 +246,7 @@
     {
       "letter": "U",
       "rule": "starts",
-      "question": "Bir iğe parmağını batırıp yüz yıllık uykuya dalan Aurora'nın Disney filminin Türkçe adı.",
+      "question": "Büyülü bir çıkrığın iğine parmağını batırınca derin bir uykuya dalan Prenses Aurora'yı anlatan Disney filminin Türkçe adı.",
       "answers": [
         "Uyuyan Güzel"
       ],
