@@ -1,10 +1,10 @@
 // Düello ekranı: aynı ekranda iki oyuncu, tek çark, sırayla harf, kapma hakkı.
 
-import { SITE_NAME } from './config.js?v=7';
-import { DuelGame } from './duel-game.js?v=7';
-import { JOKER_SECONDS } from './game.js?v=7';
-import { createWheel } from './wheel.js?v=7';
-import { isCorrect } from './answer-check.js?v=7';
+import { SITE_NAME } from './config.js?v=8';
+import { DuelGame } from './duel-game.js?v=8';
+import { JOKER_SECONDS } from './game.js?v=8';
+import { createWheel } from './wheel.js?v=8';
+import { isCorrect } from './answer-check.js?v=8';
 
 const $ = (id) => document.getElementById(id);
 const NAMES_KEY = 'jenerik.duel.names.v1';

@@ -77,10 +77,9 @@ export function levenshtein(a, b) {
   return prev[b.length];
 }
 
-// Kaç harf hata kabul edilir: 1-4 harf → 0, 5-7 harf → 1, 8+ harf → 2.
-// (4 harfte tolerans "Bond"/"Bong", "Uzak"/"Uzay" gibi farklı cevapları karıştırıyor.)
+// Kaç harf hata kabul edilir: 1-4 harf → 0, 5-9 harf → 1, 10+ harf → 2.
 function tolerance(length) {
-  if (length >= 8) return 2;
+  if (length >= 10) return 2;
   if (length >= 5) return 1;
   return 0;
 }
@@ -111,11 +110,21 @@ export function keyWords(answers, questionText = '') {
   return [...keys];
 }
 
-// q: soru nesnesi ({ answers, question, exact }) ya da sadece cevap listesi.
+// Yazılan cevap sorunun harfiyle başlamalı ("Uçan halı" için "uçan" olur, "halı" olmaz).
+// Rakamla başlayan cevap, resmi cevap da aynı sayıyla başlıyorsa geçer ("3" = "Üç").
+function startsWithLetter(input, letter, firstAnswer) {
+  const raw = normalizeRaw(input);
+  if (raw.startsWith(fold(letter))) return true;
+  const first = words(input)[0] || '';
+  return /^\d+$/.test(first) && words(firstAnswer)[0] === first;
+}
+
+// q: soru nesnesi ({ letter, answers, question, exact }) ya da sadece cevap listesi.
 export function isCorrect(input, q) {
   const answers = Array.isArray(q) ? q : q.answers;
   const given = normalize(input);
   if (!given) return false;
+  if (!Array.isArray(q) && q.letter && !startsWithLetter(input, q.letter, answers[0])) return false;
   const givenRaw = normalizeRaw(input);
   if (answers.some((a) => close(given, normalize(a)) || close(givenRaw, normalizeRaw(a)))) return true;
   if (Array.isArray(q) || q.exact) return false;
