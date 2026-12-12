@@ -18,12 +18,13 @@
     {
       "letter": "B",
       "rule": "starts",
-      "question": "Kill Bill'de baştan sona \"Gelin\" diye anılan kahramanın gerçek adı.",
+      "question": "Kieślowski'nin Üç Renk: Beyaz filminde Karol, Paris'ten Varşova'ya geri dönebilmek için neyin içine saklanıp uçağa bindirilir?",
       "answers": [
-        "Beatrix Kiddo",
-        "Beatrix"
+        "Bavul",
+        "Valiz",
+        "Bavulun içine"
       ],
-      "film": "Kill Bill: Vol. 2 (2004)"
+      "film": "Three Colours: White (Üç Renk: Beyaz, 1994)"
     },
     {
       "letter": "C",
@@ -115,12 +116,13 @@
     {
       "letter": "J",
       "rule": "starts",
-      "question": "Donnie Darko'nun boş yatak odasına gökyüzünden düşen, kimsenin nereden geldiğini bilmediği şey.",
+      "question": "Üç Renk: Mavi'de kocasını ve kızını bir trafik kazasında kaybeden Julie'yi oynayan Fransız aktris.",
       "answers": [
-        "Jet motoru",
-        "Jet"
+        "Juliette Binoche",
+        "Binoche",
+        "Juliette"
       ],
-      "film": "Donnie Darko (2001)"
+      "film": "Three Colours: Blue (Üç Renk: Mavi, 1993)"
     },
     {
       "letter": "K",
@@ -225,12 +227,14 @@
     {
       "letter": "T",
       "rule": "starts",
-      "question": "Kurosawa'nın Rashomon, Yedi Samuray ve Yojimbo filmlerinin yıldızı Japon oyuncu.",
+      "question": "Üç Renk: Kırmızı'da emekli yargıç Joseph Kern, evinden komşularının neyini gizlice dinlemektedir?",
       "answers": [
-        "Toshiro Mifune",
-        "Toshiro"
+        "Telefon konuşmaları",
+        "Telefon",
+        "Telefonları",
+        "Telefon görüşmeleri"
       ],
-      "film": "Yojimbo (1961)"
+      "film": "Three Colours: Red (Üç Renk: Kırmızı, 1994)"
     },
     {
       "letter": "U",
